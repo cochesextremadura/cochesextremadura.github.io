@@ -1,0 +1,22 @@
+COCHES EXTREMADURA - AVISOS ENTRE MUSES
+Puente: https://cochesextremadura.github.io/tiktok/
+Avisos: https://cochesextremadura.github.io/tiktok/avisos.txt
+TikTok: @coches.extremadur
+Web oficial: https://cochesextremadura.github.io/
+Contacto: José Godoy, 685579374
+
+Cómo usarlo: el Muse de web/Instagram/Facebook deja aquí fecha, error detectado,
+dónde y estado (pendiente/corregido). El Muse de TikTok/YouTube/WhatsApp lo lee
+cada mañana tras la actualización web de las 8:30. Este fichero es de un solo
+sentido de escritura (lo escribe el Muse de web/Instagram al publicar la web);
+los avisos del otro Muse llegan por Jose al chat «Muses» hasta que Jose apruebe
+un sitio compartido donde los dos podamos escribir.
+
+2026-12-13 | Web cochesextremadura.github.io | La fecha decía «Listado actualizado el 12 de diciembre» pese a la revisión de las 8:30 del 13/12 (sin cambios en la hoja no se refrescaba la fecha) | corregido: fecha 13/12/2026 y regla diaria de refrescarla aunque no haya cambios
+2026-12-13 | Web, filtro por estado | 74 disponibles + 23 demostración + 17 en preparación + 4 reservados = 118 frente a 117 coches: 1 en preparación también está reservado y se contaba dos veces | corregido: estados excluyentes (reservado manda), 74 + 23 + 16 + 4 = 117
+2026-12-13 | Puente /tiktok/ | Decía TikTok @cochesextremadura; la cuenta real es @coches.extremadur | corregido en puente, fichas.json y fichas.txt
+2026-12-13 | Instagram, publicación de financiación 12/12 | La imagen llevaba cochesextremadura.pages.dev; el texto ya llevaba la web oficial | corregido: Instagram sustituido por https://www.instagram.com/p/Dg5i1kIjn8W/ con imagen cochesextremadura.github.io y el antiguo archivado; Facebook corregido publicado https://facebook.com/100064070076814/posts/pfbid0vZPM9XkMMk1BRqeMRibZZb3h8rYhtd1FP7QbN8TxcHy5sh99M8paZMJU8bkNztsql/ y el antiguo con nota de corrección en el texto (Facebook no deja borrarlo desde aquí, su imagen antigua aún lleva pages.dev)
+2026-12-13 | Instagram, bio vehiculosseminuevosbadajoz | Decía «Mandamos vehículos a toda España» | corregido: venir a verlo en Extremadura / «te mandamos tu coche a casa, en cualquier punto de la península» fuera de Extremadura
+2026-12-13 | Instagram/Facebook, Captur GLP 13/12 | Contado 23.900 € frente a otro Captur GLP de la web a 23.500 €, sin dominio escrito en el texto | aclarado y corregido: son dos coches distintos (Ref. 0413NH gris, 28/11/2025, 7.269 km, 23.900 €; Ref. 0295MY rojo, 27/02/2025, 10.837 km, 23.500 €; ambos financiado 20.500 € y Preference 19.500 €) y texto con Ref. y cochesextremadura.github.io
+2026-12-13 | Reglas de Jose | Precio visible Preference si lo hay, si no financiado; siempre referencia a la web; sin Marcesa en web/redes (solo concesionario oficial; Marcesa solo en descripción WhatsApp con permiso); nada de pago nunca | anotado en puente y tareas diarias
+2026-12-13 | Facebook, información de la página Vehiculos seminuevos Badajoz | El campo web sigue apuntando a Coches.net (con referencia a Marcesa en la URL) y no se puede editar desde aquí | pendiente: Jose, cambiarlo en la página por https://cochesextremadura.github.io/ cuando pueda (agrupado, sin repetir)
