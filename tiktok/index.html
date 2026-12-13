@@ -10,9 +10,9 @@ code{font-size:.82em;word-break:break-all}</style></head><body>
 <script>
 const eur=n=>n==null?"consultar":n.toLocaleString("es-ES")+" €";
 fetch("fichas.json").then(r=>r.json()).then(d=>{
-  let h=`<p>Para el Muse que lleva TikTok <strong>@cochesextremadura</strong>, sin acceso a Instagram.
+  let h=`<p>Para el Muse que lleva TikTok <strong>${d.tiktok}</strong>, sin acceso a Instagram.
   Actualizado: ${d.actualizado}.<br>Web: <a href="${d.web}">${d.web}</a> · Contacto: ${d.contacto}<br>
-  Datos para leer por programa: <a href="fichas.json">fichas.json</a> · Resumen: <a href="fichas.txt">fichas.txt</a></p>
+  Datos para leer por programa: <a href="fichas.json">fichas.json</a> · Resumen: <a href="fichas.txt">fichas.txt</a> · Avisos entre Muses: <a href="avisos.txt">avisos.txt</a></p>
   <h2>Reglas</h2><ul>${d.reglas.map(r=>`<li>${r}</li>`).join("")}</ul>
   <h2>Instrucciones para el Muse de TikTok</h2><ul>${d.instrucciones_para_el_otro_muse.map(r=>`<li>${r}</li>`).join("")}</ul>`;
   for(const f of d.fichas){const p=f.precios_eur;

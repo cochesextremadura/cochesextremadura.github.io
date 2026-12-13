@@ -1,17 +1,20 @@
 {
  "canal": "Puente TikTok de Coches Extremadura",
- "tiktok": "@cochesextremadura",
+ "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2026-12-13 14:20 (Europe/Madrid)",
+ "actualizado": "2026-12-13 22:16 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
-  "Transporte a cualquier punto de la península española, coste a consultar.",
+  "En Extremadura, invitar a venir a verlo a Badajoz; fuera de Extremadura, te mandamos tu coche a casa, en cualquier punto de la península, coste a consultar.",
   "Nada de pago: no contratar publicidad ni extras de pago en TikTok.",
   "Precios siempre los tres: contado, financiado (financiando un mínimo de 6.000 €) y compra flexible Preference.",
   "Si km pone consultar kilómetros, es vehículo de demostración: nunca publicar 1 km.",
-  "Web oficial: https://cochesextremadura.github.io/ (en TikTok, enlace en la bio). Nunca pages.dev ni direcciones antiguas."
+  "Web oficial: https://cochesextremadura.github.io/ (en TikTok, enlace en la bio). Nunca pages.dev ni direcciones antiguas.",
+  "Precio visible principal: Preference si el coche lo tiene; si no, financiado. En la ficha van también contado y financiado (financiado mínimo 6.000 €).",
+  "Siempre referencia a la web https://cochesextremadura.github.io/ en cada publicación (en TikTok/Instagram: enlace en la bio), donde está todo el stock actualizado cada mañana.",
+  "Avisos entre Muses: leer https://cochesextremadura.github.io/tiktok/avisos.txt cada mañana tras la actualización de las 8:30; ahí quedan fecha, error, dónde y estado pendiente/corregido."
  ],
  "instrucciones_para_el_otro_muse": [
   "Lee fichas.json antes de publicar cada TikTok y comprueba estado y aviso de esa ficha: si pone reservado o vendido, no lo anuncies como disponible.",
@@ -19,7 +22,8 @@
   "Fotos reales del coche, sin portada/póster apaisado de Instagram: usa galeria_original_url (galería completa) y foto_web_url (foto principal de la web, JPG en base64: curl -s URL | base64 -d > foto.jpg). Las fichas antiguas pueden traer además fotos[].url_b64 con el mismo sistema de descarga.",
   "Adapta el texto de la publicación a TikTok sin cambiar datos, precios ni equipamiento; no añadas extras que no estén en la ficha.",
   "Cuota de ejemplo solo si la ficha la trae, con su entrada y plazo; si pone null, no inventes cuota.",
-  "No necesitas acceso a Instagram: fecha, enlace, texto y fotos de cada publicación están en su ficha."
+  "No necesitas acceso a Instagram: fecha, enlace, texto y fotos de cada publicación están en su ficha.",
+  "Antes de publicar, lee avisos.txt y no repitas un error marcado corregido; si detectas uno nuevo en web/Instagram/Facebook, pásalo a Jose para que lo deje en este chat «Muses» hasta que haya un sitio compartido de escritura aprobado."
  ],
  "fichas": [
   {
@@ -674,6 +678,33 @@
    "foto_web_url": "https://cochesextremadura.github.io/assets/cars/vo-cfbcf.jpg.b64",
    "fotos": [],
    "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
+  },
+  {
+   "ref": "0079NB",
+   "estado": "disponible",
+   "aviso": null,
+   "fecha_publicacion_instagram": "13/12/2026 20:00",
+   "instagram_url": "https://www.instagram.com/p/Dg5lctvDq38/",
+   "coche": "Renault Clio Techno E-Tech Full Hybrid 145 CV",
+   "color": "Rojo Deseo",
+   "matriculacion": "29/04/2025",
+   "km_texto": "15.180 km",
+   "km": 15180,
+   "combustible": "Híbrido completo gasolina-eléctrico (sin enchufe)",
+   "etiqueta": "ECO",
+   "precios_eur": {
+    "contado": 22900,
+    "financiado": 19900,
+    "preference": 18900,
+    "financiado_minimo": 6000
+   },
+   "cuota_ejemplo": null,
+   "galeria_original_url": "https://www.wrap360.eu/public-access/codes/4512/sets/13614/export/gallery?api_key=096ac660908e62cd388edb8389fb7bc6f59420b9d8445fb353bdec7654c06f18",
+   "texto_publicacion": "Renault Clio Techno E-Tech Full Hybrid 145 CV, en Rojo Deseo.\nMatriculado el 29/04/2025, con 15.180 km. Ref. 0079NB\n\nHíbrido completo de 145 CV: arranca y se mueve en eléctrico en ciudad sin que tengas que enchufarlo, y el motor de gasolina entra cuando hace falta en carretera. Automático, suave y con etiqueta ECO, para gastar poco sin cambiar tu forma de conducir.\n\nSu equipamiento, explicado en claro:\nAcabado Techno: el acabado alto del Clio, con pantalla multimedia central vertical y cuadro de instrumentos digital, como se ve en las fotos.\nCámara de aparcamiento: al maniobrar ves en la pantalla lo que hay alrededor del coche, para aparcar sin sustos.\nCambio automático: sin pedal de embrague, el coche gestiona solo el motor eléctrico y el de gasolina.\nLlantas de aleación y faros LED: el diseño que se ve en las fotos, con buena luz de noche.\n\nGarantía Renault de 4 años desde la matriculación, ampliable 3 años más. Y en diciembre, seguro a todo riesgo con franquicia de 300 €, 1 año gratis, al ser seminuevo de menos de 3 años.\n\nContado: 22.900 €\nFinanciado: 19.900 €, financiando un mínimo de 6.000 €\nCompra flexible Preference: 18.900 €\n\nLo tienes en nuestro concesionario oficial en Badajoz. Si no eres de Badajoz, también te lo podemos llevar a cualquier punto de la península española, consúltanos el coste del transporte.\n\n¿Quieres verlo en persona o que te hagamos un vídeo del coche? Escríbenos y te lo enseñamos sin compromiso.\n\nJosé Godoy, 685579374\n\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#Renault #Clio #Hibrido #EtiquetaECO #OcasionBadajoz #CocheOcasion #SeminuevosBadajoz",
+   "actualizado": "13/12/2026 (publicado a las 20:00; comprobado en el listado: disponible, sin reserva; km 15.180 confirmado por Jose)",
+   "fotos": [],
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   }
- ]
+ ],
+ "avisos_url": "https://cochesextremadura.github.io/tiktok/avisos.txt"
 }

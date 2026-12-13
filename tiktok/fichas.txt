@@ -1,16 +1,19 @@
-COCHES EXTREMADURA - PUENTE TIKTOK (@cochesextremadura)
-Actualizado: 2026-12-13 14:20 (Europe/Madrid)
+COCHES EXTREMADURA - PUENTE TIKTOK (@coches.extremadur)
+Actualizado: 2026-12-13 22:16 (Europe/Madrid)
 Web: https://cochesextremadura.github.io/  Contacto: José Godoy, 685579374
 Fichas completas en JSON: https://cochesextremadura.github.io/tiktok/fichas.json
 
 REGLAS:
 - Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).
 - Contacto en todo el contenido: José Godoy, 685579374.
-- Transporte a cualquier punto de la península española, coste a consultar.
+- En Extremadura, invitar a venir a verlo a Badajoz; fuera de Extremadura, te mandamos tu coche a casa, en cualquier punto de la península, coste a consultar.
 - Nada de pago: no contratar publicidad ni extras de pago en TikTok.
 - Precios siempre los tres: contado, financiado (financiando un mínimo de 6.000 €) y compra flexible Preference.
 - Si km pone consultar kilómetros, es vehículo de demostración: nunca publicar 1 km.
 - Web oficial: https://cochesextremadura.github.io/ (en TikTok, enlace en la bio). Nunca pages.dev ni direcciones antiguas.
+- Precio visible principal: Preference si el coche lo tiene; si no, financiado. En la ficha van también contado y financiado (financiado mínimo 6.000 €).
+- Siempre referencia a la web https://cochesextremadura.github.io/ en cada publicación (en TikTok/Instagram: enlace en la bio), donde está todo el stock actualizado cada mañana.
+- Avisos entre Muses: leer https://cochesextremadura.github.io/tiktok/avisos.txt cada mañana tras la actualización de las 8:30; ahí quedan fecha, error, dónde y estado pendiente/corregido.
 
 INSTRUCCIONES PARA EL MUSE DE TIKTOK:
 - Lee fichas.json antes de publicar cada TikTok y comprueba estado y aviso de esa ficha: si pone reservado o vendido, no lo anuncies como disponible.
@@ -19,6 +22,7 @@ INSTRUCCIONES PARA EL MUSE DE TIKTOK:
 - Adapta el texto de la publicación a TikTok sin cambiar datos, precios ni equipamiento; no añadas extras que no estén en la ficha.
 - Cuota de ejemplo solo si la ficha la trae, con su entrada y plazo; si pone null, no inventes cuota.
 - No necesitas acceso a Instagram: fecha, enlace, texto y fotos de cada publicación están en su ficha.
+- Antes de publicar, lee avisos.txt y no repitas un error marcado corregido; si detectas uno nuevo en web/Instagram/Facebook, pásalo a Jose para que lo deje en este chat «Muses» hasta que haya un sitio compartido de escritura aprobado.
 
 FICHAS:
 - Ref. 6767NC | DISPONIBLE | Renault Clio Evolution dCi 100 CV Azul Rayo | 27/05/2025 | 23.725 km | Diésel etiqueta C | contado 19.900 €, financiado 16.900 € (min. 6.000 EUR), Preference 15.900 € | IG 11/12/2026 https://www.instagram.com/p/Dgzb3iTD1f1/
@@ -30,3 +34,4 @@ FICHAS:
 - Ref. 8967NK | DISPONIBLE | Renault R5 Techno E-Tech 100% eléctrico 150 CV Verde Pop con techo negro | 26/02/2026 | consultar kilómetros (demostración) | 100% eléctrico etiqueta CERO | contado 32.900 €, financiado 28.900 € (min. 6.000 EUR), Preference 27.900 € | IG 12/12/2026 20:00 https://www.instagram.com/p/Dg3Aju-j-eI/
 - Ref. 0048MY | DISPONIBLE | Renault Clio Techno E-Tech Full Hybrid 145 CV Azul Rayo | 27/02/2025 | 9.275 km | Híbrido completo gasolina-eléctrico (sin enchufe) etiqueta ECO | contado 22.900 €, financiado 19.900 € (min. 6.000 EUR), Preference 18.900 € | IG 13/12/2026 9:00 https://www.instagram.com/p/Dg4eaPGE0EK/
 - Ref. 2575NF | DISPONIBLE | Renault Symbioz Evolution E-Tech Full Hybrid 145 CV Azul Mercurio | 29/08/2025 | 13.271 km | Híbrido completo gasolina-eléctrico (sin enchufe) etiqueta ECO | contado 26.500 €, financiado 22.500 € (min. 6.000 EUR), Preference 20.900 € | IG 13/12/2026 14:00 https://www.instagram.com/p/Dg48SJZDBd0/
+- Ref. 0079NB | DISPONIBLE | Renault Clio Techno E-Tech Full Hybrid 145 CV Rojo Deseo | 29/04/2025 | 15.180 km | Híbrido completo gasolina-eléctrico (sin enchufe) etiqueta ECO | contado 22.900 €, financiado 19.900 € (min. 6.000 EUR), Preference 18.900 € | IG 13/12/2026 20:00 https://www.instagram.com/p/Dg5lctvDq38/
