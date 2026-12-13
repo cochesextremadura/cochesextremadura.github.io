@@ -3,7 +3,7 @@
  "tiktok": "@cochesextremadura",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2026-12-13 13:17 (Europe/Madrid)",
+ "actualizado": "2026-12-13 14:20 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -16,7 +16,7 @@
  "instrucciones_para_el_otro_muse": [
   "Lee fichas.json antes de publicar cada TikTok y comprueba estado y aviso de esa ficha: si pone reservado o vendido, no lo anuncies como disponible.",
   "Este puente se actualiza cada vez que se publica un coche en Instagram y en la revisión diaria de la web (8:30): si un coche se vende, se reserva o cambia de precio, su ficha se actualiza ese mismo día. Vuelve a leerlo el día que publiques, no uses una copia antigua.",
-  "Las fotos son las reales del coche, sin portada/póster apaisado de Instagram. Cada url_b64 es el JPG en base64: descárgalo con el comando descarga de cada foto (curl | base64 -d).",
+  "Fotos reales del coche, sin portada/póster apaisado de Instagram: usa galeria_original_url (galería completa) y foto_web_url (foto principal de la web, JPG en base64: curl -s URL | base64 -d > foto.jpg). Las fichas antiguas pueden traer además fotos[].url_b64 con el mismo sistema de descarga.",
   "Adapta el texto de la publicación a TikTok sin cambiar datos, precios ni equipamiento; no añadas extras que no estén en la ficha.",
   "Cuota de ejemplo solo si la ficha la trae, con su entrada y plazo; si pone null, no inventes cuota.",
   "No necesitas acceso a Instagram: fecha, enlace, texto y fotos de cada publicación están en su ficha."
@@ -45,6 +45,7 @@
    "galeria_original_url": "https://drive.google.com/file/d/1kZbtkjQRAnf7Z398Qzey1N6cqsp2mDoh/view?usp=sharing",
    "texto_publicacion": "Renault Clio Evolution dCi 100 CV, en Azul Rayo.\nMatriculado el 27/05/2025, con 23.725 km. Diésel, cambio manual.\n\nEs un Clio casi nuevo, con muy pocos kilómetros para su año, y un consumo diésel muy bajo para el día a día, para ir a trabajar o para viajar sin estar pendiente del depósito.\n\nExtras, explicados:\nPack Look Plus: le da un aspecto más cuidado y deportivo, con llantas de aleación que se ven en las fotos y detalles exteriores que lo diferencian del acabado básico.\nPack Navi: pantalla multimedia con navegación integrada. Llevas el mapa en la pantalla del coche, sin depender del móvil, y controlas la música y las llamadas desde ahí.\nFaros LED: alumbran mejor de noche y se ven en las fotos delanteras, con una firma luminosa moderna.\n\nContado: 19.900 €\nFinanciado: 16.900 €, mínimo 6.000 €\nCompra flexible Preference: 15.900 €\n\nLo tienes en nuestro concesionario oficial en Badajoz. Si no eres de Badajoz, también te lo podemos llevar a cualquier punto de la península, consúltanos el transporte.\n\n¿Quieres verlo en persona o que te hagamos un vídeo del coche? Escríbenos y te lo enseñamos sin compromiso.\n\nJosé Godoy, 685579374\n\nAccede a nuestra web: https://cochesextremadura.github.io/\n\n#Renault #Clio #OcasionBadajoz #CocheOcasion",
    "actualizado": "13/12/2026 (comprobado en el listado de las 9:00: sigue listado, sin cambio de precio ni km)",
+   "foto_web_url": "https://cochesextremadura.github.io/assets/cars/vo-2ab5a.jpg.b64",
    "fotos": [
     {
      "orden": 1,
@@ -71,7 +72,7 @@
      "descarga": "curl -s https://cochesextremadura.github.io/tiktok/fotos/6767NC/04.jpg.b64 | base64 -d > 6767NC-04.jpg"
     }
    ],
-   "fotos_nota": "Fotos reales del coche, sin portada/poster. Cada url_b64 es el JPG en base64: decodificar con el comando de descarga."
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   },
   {
    "ref": "0413NH",
@@ -96,6 +97,7 @@
    "galeria_original_url": "https://auto.nextlane.com/public/player/61e8b80de1fe482d77bc9a652b39a2893ef81b95e2ae89195989475e15fe76a872ff9ab28ee4bbeeebaf2c0b24ecd0ddf66f4fafb2b2d9209a7ef6226be91097",
    "texto_publicacion": "Renault Captur Techno Eco-G GLP 100 CV, en Gris Casiopea con techo negro.\nMatriculado el 28/11/2025, con 7.269 km. GLP, con etiqueta ECO.\n\nEs un SUV compacto casi nuevo, con muy pocos kilómetros, y con GLP gastas menos en combustible y tienes etiqueta ECO para entrar en las zonas de bajas emisiones.\n\nExtras, explicados:\nPack Safety: ayudas a la conducción para ir más seguro en carretera y en ciudad.\nCarrocería bitono: el techo negro contrasta con el gris del resto del coche, se ve en las fotos y le da un aspecto más moderno.\nRetrovisores exteriores negros y eléctricos, plegables, que se ajustan desde dentro y se pliegan al aparcar.\nFaros LED, llantas de aleación y pantalla multimedia con navegación, que se ven en las fotos.\n\nContado: 23.900 €\nFinanciado: 20.500 €, mínimo 6.000 €\nCompra flexible Preference: 19.500 €\n\nLo tienes en nuestro concesionario oficial en Badajoz. Si no eres de Badajoz, también te lo podemos llevar a cualquier punto de la península, consúltanos el transporte.\n\n¿Quieres verlo en persona o que te hagamos un vídeo del coche? Escríbenos y te lo enseñamos sin compromiso.\n\nJosé Godoy, 685579374\n\nAccede a nuestra web: https://cochesextremadura.github.io/\n\n#Renault #Captur #OcasionBadajoz #CocheOcasion",
    "actualizado": "13/12/2026 (comprobado en el listado de las 9:00: sigue listado, sin cambio de precio ni km)",
+   "foto_web_url": "https://cochesextremadura.github.io/assets/cars/vo-44603.jpg.b64",
    "fotos": [
     {
      "orden": 1,
@@ -152,7 +154,7 @@
      "descarga": "curl -s https://cochesextremadura.github.io/tiktok/fotos/0413NH/09.jpg.b64 | base64 -d > 0413NH-09.jpg"
     }
    ],
-   "fotos_nota": "Fotos reales del coche, sin portada/poster. Cada url_b64 es el JPG en base64: decodificar con el comando de descarga."
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   },
   {
    "ref": "0295MY",
@@ -177,6 +179,7 @@
    "galeria_original_url": "https://auto.nextlane.com/public/player/bcf1f2078acb464e5205bff04e678d703637cfbc65998b16eb0a2bfa7623936fb0016f4b6d24e5c65f0567353cfed0d30aef1cf6f06fd1f3dbbf87baf72e03a8",
    "texto_publicacion": "Renault Captur Techno Eco-G GLP 100 CV, en Rojo Deseo con techo negro.\nMatriculado el 27/02/2025, con 10.837 km. GLP, con etiqueta ECO.\n\nEs un SUV compacto casi nuevo, con muy pocos kilómetros, y con GLP gastas menos en combustible y tienes etiqueta ECO para entrar en las zonas de bajas emisiones.\n\nExtras, explicados:\nCarrocería bitono: el techo negro contrasta con el rojo del resto del coche, se ve en las fotos y le da un aspecto más moderno.\nFaros LED: alumbran mejor de noche y se ven en las fotos delanteras, con una firma luminosa moderna.\nLlantas de aleación: se ven en las fotos y le dan un aspecto más deportivo.\nPantalla multimedia con navegación: llevas el mapa en la pantalla del coche, sin depender del móvil, y controlas la música y las llamadas desde ahí. Se ve en las fotos del interior.\nMaletero amplio: se ve en las fotos, con espacio de sobra para el día a día y para viajar.\n\nContado: 23.500 €\nFinanciado: 20.500 €, mínimo 6.000 €\nCompra flexible Preference: 19.500 €\n\nLo tienes en nuestro concesionario oficial en Badajoz. Si no eres de Badajoz, también te lo podemos llevar a cualquier punto de la península, consúltanos el transporte.\n\n¿Quieres verlo en persona o que te hagamos un vídeo del coche? Escríbenos y te lo enseñamos sin compromiso.\n\nJosé Godoy, 685579374\n\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#Renault #Captur #OcasionBadajoz #CocheOcasion",
    "actualizado": "13/12/2026 (comprobado en el listado de las 9:00: sigue listado, sin cambio de precio ni km)",
+   "foto_web_url": "https://cochesextremadura.github.io/assets/cars/vo-ff1a7.jpg.b64",
    "fotos": [
     {
      "orden": 1,
@@ -233,7 +236,7 @@
      "descarga": "curl -s https://cochesextremadura.github.io/tiktok/fotos/0295MY/09.jpg.b64 | base64 -d > 0295MY-09.jpg"
     }
    ],
-   "fotos_nota": "Fotos reales del coche, sin portada/poster. Cada url_b64 es el JPG en base64: decodificar con el comando de descarga."
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   },
   {
    "ref": "5759NR",
@@ -258,6 +261,7 @@
    "galeria_original_url": "https://auto.nextlane.com/public/player/662899c6776adcec41e20ed350d7b34b4c7045d65efc2a9526aba8cf6420cfc17d81e5fedad0662ae9951f00fa48fc2951321baf782d807c1cefa26df2b6829c",
    "texto_publicacion": "Renault Captur Techno Eco-G GLP 100 CV, en Rojo Deseo con techo negro.\nMatriculado el 31/07/2026, KM0, prácticamente a estrenar. Consulta los kilómetros con nosotros. GLP, con etiqueta ECO.\n\nEs un SUV compacto a estrenar, con GLP gastas menos en combustible y tienes etiqueta ECO para entrar en las zonas de bajas emisiones.\n\nExtras, explicados:\nCarrocería bitono: el techo negro contrasta con el rojo del resto del coche, se ve en las fotos y le da un aspecto más moderno.\nBarras de techo longitudinales: para poner un cofre o portabicis cuando lo necesites, sin renunciar al diseño.\nPack Navigation: llevas el mapa en la pantalla del coche, sin depender del móvil, y controlas la música y las llamadas desde ahí. Se ve en las fotos del interior.\nPack Winter Comfort: equipamiento pensado para viajar cómodo también en invierno.\nNeumáticos All Season: valen para todo el año, sin tener que cambiar de neumáticos según la estación.\nRetrovisores exteriores en negro brillante y volante de TEP 2: detalles que se ven en las fotos y le dan un acabado más cuidado.\nMaletero amplio: se ve en las fotos, con espacio de sobra para el día a día y para viajar.\n\nContado: 26.500 €\nFinanciado: 23.500 €, mínimo 6.000 €\nCompra flexible Preference: 22.500 €\n\nLo tienes en nuestro concesionario oficial en Badajoz. Si no eres de Badajoz, también te lo podemos llevar a cualquier punto de la península, consúltanos el transporte.\n\n¿Quieres verlo en persona o que te hagamos un vídeo del coche? Escríbenos y te lo enseñamos sin compromiso.\n\nJosé Godoy, 685579374\n\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#Renault #Captur #OcasionBadajoz #CocheOcasion #GLP",
    "actualizado": "13/12/2026 (comprobado en el listado de las 9:00: sigue listado, sin cambio de precio ni km)",
+   "foto_web_url": "https://cochesextremadura.github.io/assets/cars/vo-2b372.jpg.b64",
    "fotos": [
     {
      "orden": 1,
@@ -314,7 +318,7 @@
      "descarga": "curl -s https://cochesextremadura.github.io/tiktok/fotos/5759NR/09.jpg.b64 | base64 -d > 5759NR-09.jpg"
     }
    ],
-   "fotos_nota": "Fotos reales del coche, sin portada/poster. Cada url_b64 es el JPG en base64: decodificar con el comando de descarga."
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   },
   {
    "ref": "2150NL",
@@ -339,6 +343,7 @@
    "galeria_original_url": "https://tinyurl.com/53vd6yab",
    "texto_publicacion": "Renault Captur Techno TCe 90 CV, en Gris Casiopea con techo negro.\nMatriculado el 31/03/2026, KM0, prácticamente a estrenar. Consulta los kilómetros con nosotros.\n\nEs un SUV compacto a estrenar, con garantía oficial Renault, ideal para el día a día y para viajar con el maletero amplio que se ve en las fotos.\n\nExtras, explicados:\nCarrocería bitono: el techo negro contrasta con el gris del resto del coche, se ve en las fotos y le da un aspecto más moderno.\nBarras de techo longitudinales: para poner un cofre o portabicis cuando lo necesites, sin renunciar al diseño.\nPack Navigation: llevas el mapa en la pantalla del coche, sin depender del móvil, y controlas la música y las llamadas desde ahí. Se ve en las fotos del interior.\nPack Winter Comfort: equipamiento pensado para viajar cómodo también en invierno.\nNeumáticos All Season: valen para todo el año, sin tener que cambiar de neumáticos según la estación.\nRetrovisores exteriores negros y volante de TEP 2: detalles que se ven en las fotos y le dan un acabado más cuidado.\nMaletero amplio: se ve en las fotos, con espacio de sobra para el día a día y para viajar.\n\nContado: 23.900 €\nFinanciado: 21.500 €, mínimo 6.000 €\nCompra flexible Preference: 20.000 €\n\nLo tienes en nuestro concesionario oficial en Badajoz. Si no eres de Badajoz, también te lo podemos llevar a cualquier punto de la península, consúltanos el transporte.\n\n¿Quieres verlo en persona o que te hagamos un vídeo del coche? Escríbenos y te lo enseñamos sin compromiso.\n\nJosé Godoy, 685579374\n\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#Renault #Captur #OcasionBadajoz #CocheOcasion #KM0",
    "actualizado": "13/12/2026 (comprobado en el listado de las 9:00: sigue listado, sin cambio de precio ni km)",
+   "foto_web_url": "https://cochesextremadura.github.io/assets/cars/vo-1fd43.jpg.b64",
    "fotos": [
     {
      "orden": 1,
@@ -395,7 +400,7 @@
      "descarga": "curl -s https://cochesextremadura.github.io/tiktok/fotos/2150NL/09.jpg.b64 | base64 -d > 2150NL-09.jpg"
     }
    ],
-   "fotos_nota": "Fotos reales del coche, sin portada/poster. Cada url_b64 es el JPG en base64: decodificar con el comando de descarga."
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   },
   {
    "ref": "6730NL",
@@ -420,6 +425,7 @@
    "galeria_original_url": "https://tinyurl.com/yfjpzphc",
    "texto_publicacion": "Dacia Spring Extreme 100% eléctrico 100 CV, en Azul Pizarra.\nMatriculado el 31/03/2026, vehículo de demostración, prácticamente a estrenar. Consulta los kilómetros con nosotros. Ref. 6730NL\n\nEs el eléctrico perfecto para moverte por ciudad y alrededores sin gastar en combustible: lo cargas en casa o en un punto de carga y te olvidas de la gasolinera. Con etiqueta ECO de enchufable, ideal para el día a día.\n\nLo que se ve en las fotos, explicado:\nAcabado Extreme: es la versión más equipada y con el aspecto más llamativo del Spring, con los detalles en cobre que se ven en los espejos y el interior.\nPantalla multimedia central: desde ahí controlas la música, las llamadas y la información del coche, sin depender del móvil.\nCuadro digital: ves de un vistazo la carga de la batería y la autonomía que te queda.\nMaletero amplio para su tamaño: se ve en las fotos, con espacio de sobra para la compra y el día a día.\nPlazas traseras: espacio para llevar a la familia o amigos en los trayectos diarios.\n\nGarantía Dacia de 7 años desde la matriculación, haciendo los mantenimientos en el servicio oficial. Y en diciembre, seguro a todo riesgo con franquicia de 300 €, 1 año gratis, al ser seminuevo de menos de 3 años.\n\nContado: 19.500 €\nFinanciado: 17.500 €, financiando un mínimo de 6.000 €\nCompra flexible Preference: 16.500 €\n\nLo tienes en nuestro concesionario oficial en Badajoz. Si no eres de Badajoz, también te lo podemos llevar a cualquier punto de la península española, consúltanos el coste del transporte.\n\n¿Quieres verlo en persona o que te hagamos un vídeo del coche? Escríbenos y te lo enseñamos sin compromiso.\n\nJosé Godoy, 685579374\n\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#Dacia #Spring #Electrico #OcasionBadajoz #CocheOcasion #KM0",
    "actualizado": "13/12/2026 (comprobado en el listado de las 9:00: sigue listado, sin cambio de precio ni km)",
+   "foto_web_url": "https://cochesextremadura.github.io/assets/cars/vo-6730nl.jpg.b64",
    "fotos": [
     {
      "orden": 1,
@@ -476,7 +482,7 @@
      "descarga": "curl -s https://cochesextremadura.github.io/tiktok/fotos/6730NL/09.jpg.b64 | base64 -d > 6730NL-09.jpg"
     }
    ],
-   "fotos_nota": "Fotos reales del coche, sin portada/poster. Cada url_b64 es el JPG en base64: decodificar con el comando de descarga."
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   },
   {
    "ref": "8967NK",
@@ -501,6 +507,7 @@
    "galeria_original_url": "https://tinyurl.com/h5rna68y",
    "texto_publicacion": "Renault R5 Techno 100% eléctrico 150 CV, en Verde Pop con techo negro.\nMatriculado el 26/02/2026, vehículo de demostración, prácticamente a estrenar. Consulta los kilómetros con nosotros. Ref. 8967NK\n\nEl nuevo R5 eléctrico, con el diseño que todo el mundo mira y 150 CV para moverte por ciudad y carretera sin gastar en combustible: lo cargas en casa o en un punto de carga y te olvidas de la gasolinera. Etiqueta ECO de enchufable.\n\nSus extras, explicados en claro:\nPack Full ADAS: el paquete completo de ayudas a la conducción y a la seguridad, para que el coche te ayude a vigilar el entorno y a conducir con más tranquilidad.\nPintura bitono con techo negro: el contraste verde y negro que se ve en las fotos, con el embellecedor rojo como toque deportivo.\nCable de carga doméstica: viene con el coche, se ve en el maletero, para que puedas cargarlo en casa desde el primer día.\nAcabado Techno: pantalla multimedia central y cuadro digital, como se ve en las fotos, con toda la información de carga y autonomía de un vistazo.\n\nGarantía Renault de 3 años desde la matriculación, ampliable 3 años más. Y en diciembre, seguro a todo riesgo con franquicia de 300 €, 1 año gratis, al ser seminuevo de menos de 3 años.\n\nContado: 32.900 €\nFinanciado: 28.900 €, financiando un mínimo de 6.000 €\nCompra flexible Preference: 27.900 €\n\nLo tienes en nuestro concesionario oficial en Badajoz. Si no eres de Badajoz, también te lo podemos llevar a cualquier punto de la península española, consúltanos el coste del transporte.\n\n¿Quieres verlo en persona o que te hagamos un vídeo del coche? Escríbenos y te lo enseñamos sin compromiso.\n\nJosé Godoy, 685579374\n\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#Renault #R5 #Electrico #OcasionBadajoz #CocheOcasion #KM0",
    "actualizado": "13/12/2026 (comprobado en el listado de las 9:00: sigue listado, sin cambio de precio ni km)",
+   "foto_web_url": "https://cochesextremadura.github.io/assets/cars/vo-8967nk.jpg.b64",
    "fotos": [
     {
      "orden": 1,
@@ -557,7 +564,7 @@
      "descarga": "curl -s https://cochesextremadura.github.io/tiktok/fotos/8967NK/09.jpg.b64 | base64 -d > 8967NK-09.jpg"
     }
    ],
-   "fotos_nota": "Fotos reales del coche, sin portada/poster. Cada url_b64 es el JPG en base64: decodificar con el comando de descarga."
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   },
   {
    "ref": "0048MY",
@@ -582,6 +589,7 @@
    "galeria_original_url": "https://drive.google.com/file/d/1XlZjJkr_Uq9m8Dbmly7ZS_XaI6Y3uZj5/view?usp=sharing",
    "texto_publicacion": "Renault Clio Techno E-Tech Full Hybrid 145 CV, en Azul Rayo.\nMatriculado el 27/02/2025, con 9.275 km. Ref. 0048MY\n\nHíbrido completo de 145 CV: arranca y se mueve en eléctrico en ciudad sin que tengas que enchufarlo, y el motor de gasolina entra cuando hace falta en carretera. Automático, suave y con etiqueta ECO, para gastar poco sin cambiar tu forma de conducir.\n\nSu equipamiento, explicado en claro:\nAcabado Techno: el acabado alto del Clio, con pantalla multimedia central vertical y cuadro de instrumentos digital, como se ve en las fotos.\nCámara trasera: al meter marcha atrás ves en la pantalla lo que hay detrás, con las guías de aparcamiento, para aparcar sin sustos.\nCambio automático: sin pedal de embrague, el coche gestiona solo el motor eléctrico y el de gasolina.\nLlantas de aleación y faros LED: el diseño que se ve en las fotos, con buena luz de noche.\n\nGarantía Renault de 4 años desde la matriculación, ampliable 3 años más. Y en diciembre, seguro a todo riesgo con franquicia de 300 €, 1 año gratis, al ser seminuevo de menos de 3 años.\n\nContado: 22.900 €\nFinanciado: 19.900 €, financiando un mínimo de 6.000 €\nCompra flexible Preference: 18.900 €\n\nLo tienes en nuestro concesionario oficial en Badajoz. Si no eres de Badajoz, también te lo podemos llevar a cualquier punto de la península española, consúltanos el coste del transporte.\n\n¿Quieres verlo en persona o que te hagamos un vídeo del coche? Escríbenos y te lo enseñamos sin compromiso.\n\nJosé Godoy, 685579374\n\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#Renault #Clio #Hibrido #EtiquetaECO #OcasionBadajoz #CocheOcasion #SeminuevosBadajoz",
    "actualizado": "13/12/2026 (comprobado en el listado de las 9:00: sigue listado, sin cambio de precio ni km)",
+   "foto_web_url": "https://cochesextremadura.github.io/assets/cars/vo-47faf.jpg.b64",
    "fotos": [
     {
      "orden": 1,
@@ -638,7 +646,34 @@
      "descarga": "curl -s https://cochesextremadura.github.io/tiktok/fotos/0048MY/09.jpg.b64 | base64 -d > 0048MY-09.jpg"
     }
    ],
-   "fotos_nota": "Fotos reales del coche, sin portada/poster. Cada url_b64 es el JPG en base64: decodificar con el comando de descarga."
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
+  },
+  {
+   "ref": "2575NF",
+   "estado": "disponible",
+   "aviso": null,
+   "fecha_publicacion_instagram": "13/12/2026 14:00",
+   "instagram_url": "https://www.instagram.com/p/Dg48SJZDBd0/",
+   "coche": "Renault Symbioz Evolution E-Tech Full Hybrid 145 CV",
+   "color": "Azul Mercurio",
+   "matriculacion": "29/08/2025",
+   "km_texto": "13.271 km",
+   "km": 13271,
+   "combustible": "Híbrido completo gasolina-eléctrico (sin enchufe)",
+   "etiqueta": "ECO",
+   "precios_eur": {
+    "contado": 26500,
+    "financiado": 22500,
+    "preference": 20900,
+    "financiado_minimo": 6000
+   },
+   "cuota_ejemplo": null,
+   "galeria_original_url": "https://auto.nextlane.com/public/player/29d1d46b663e8a9f31f82693dced4b69734b8331fd172fb983b367df36dac3625c0013dce95adcee5d1131f977ebb59df5f13c0a9b4908c9c6097d3ee3922630",
+   "texto_publicacion": "Renault Symbioz Evolution E-Tech Full Hybrid 145 CV, en Azul Mercurio.\nMatriculado el 29/08/2025, con 13.271 km. Ref. 2575NF\n\nHíbrido completo de 145 CV: arranca y se mueve en eléctrico en ciudad sin que tengas que enchufarlo, y el motor de gasolina entra cuando hace falta en carretera. Automático, suave y con etiqueta ECO, para gastar poco sin cambiar tu forma de conducir. Y con un maletero de SUV familiar, para el día a día y para viajar.\n\nSu equipamiento, explicado en claro:\nAcabado Evolution: pantalla multimedia central vertical y cuadro de instrumentos digital, como se ve en las fotos.\nPack Maletero: el extra de maletero de este coche, con el espacio y la rueda que se ven en la foto del maletero.\nCámara trasera: al meter marcha atrás ves en la pantalla lo que hay detrás, con las guías de aparcamiento, para aparcar sin sustos.\nCambio automático: sin pedal de embrague, el coche gestiona solo el motor eléctrico y el de gasolina.\nFaros LED: buena luz de noche, como se ve en las fotos.\n\nGarantía Renault de 3 años desde la matriculación, ampliable 3 años más. Y en diciembre, seguro a todo riesgo con franquicia de 300 €, 1 año gratis, al ser seminuevo de menos de 3 años.\n\nContado: 26.500 €\nFinanciado: 22.500 €, financiando un mínimo de 6.000 €\nCompra flexible Preference: 20.900 €\n\nLo tienes en nuestro concesionario oficial en Badajoz. Si no eres de Badajoz, también te lo podemos llevar a cualquier punto de la península española, consúltanos el coste del transporte.\n\n¿Quieres verlo en persona o que te hagamos un vídeo del coche? Escríbenos y te lo enseñamos sin compromiso.\n\nJosé Godoy, 685579374\n\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#Renault #Symbioz #Hibrido #EtiquetaECO #OcasionBadajoz #CocheOcasion #SeminuevosBadajoz",
+   "actualizado": "13/12/2026 (publicado a las 14:00; comprobado en el listado: disponible, sin reserva)",
+   "foto_web_url": "https://cochesextremadura.github.io/assets/cars/vo-cfbcf.jpg.b64",
+   "fotos": [],
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   }
  ]
 }
