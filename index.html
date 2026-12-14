@@ -1124,7 +1124,7 @@ footer .wrap{border-top:1px solid var(--line);padding-top:18px}
           <input id="r-difusion" type="checkbox" style="margin-top:.2rem">
           <span>Quiero recibir por correo coches parecidos y bajadas de precio. Opcional, puedes darte de baja cuando quieras.</span>
         </label>
-        <p class="note">Tus datos los usa solo José Godoy para contactarte sobre el coche que simules. Sin spam y sin cederlos a terceros.</p>
+        <p class="note">Tus datos los usa solo José Godoy para contactarte sobre el coche que simules. Sin spam y sin cederlos a terceros. <b>Importante:</b> el correo con el código puede llegar a la carpeta de <b>spam</b> o correo no deseado; si no lo ves en la bandeja de entrada, revisa ahí.</p>
         <button type="button" class="btn sim" id="r-pedir">Enviarme el código por correo</button>
       </div>
       <div id="reg-step-code" hidden>
@@ -2905,7 +2905,7 @@ document.getElementById("r-pedir").addEventListener("click", function(){
     if (!res.ok) { simError(res.error); return; }
     document.getElementById("reg-step-form").hidden = true;
     document.getElementById("reg-step-code").hidden = false;
-    document.getElementById("r-code-msg").textContent = res.mensaje + " Escríbelo aquí:";
+    document.getElementById("r-code-msg").textContent = res.mensaje + " Si no lo ves en tu bandeja de entrada, revisa la carpeta de spam o correo no deseado, porque a veces llega ahí. Escríbelo aquí:";
     document.getElementById("r-codigo").focus();
   }).catch(function(err){ btn.disabled = false; simError(err.message); });
 });
