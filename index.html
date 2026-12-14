@@ -2861,7 +2861,7 @@ document.querySelectorAll("[data-q]").forEach(function(btn){
   });
 });
 /* ---- Registro y simulador (cálculo en servidor Apps Script; sin baremos en la web) ---- */
-var SIM_API_URL = "https://script.google.com/macros/s/AKfycbzI1rbplcPvaxvJMvu8Rw8RBoMd6SBsA0r8clBUpPY1C-XYUYSRVEpJCA_x2f-pXNrRwA/exec";
+var SIM_API_URL = "https://script.google.com/macros/s/AKfycbxyC53wFuz1p6jg5rtU-Yl_OjKIiug_Me8bwbYmFdOK6WSmLNd3J2voJLCLtshVSnGK/exec";
 var simCorreo = "";
 function simToken(){ try { return localStorage.getItem("ce_sim_token") || ""; } catch(e){ return ""; } }
 function simError(msg){ document.getElementById("r-error").textContent = msg || ""; }
