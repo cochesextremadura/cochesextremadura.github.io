@@ -1,5 +1,5 @@
 COCHES EXTREMADURA - PUENTE TIKTOK (@coches.extremadur)
-Actualizado: 2026-12-14 08:29 (Europe/Madrid)
+Actualizado: 2026-12-14 09:14 (Europe/Madrid)
 Web: https://cochesextremadura.github.io/  Contacto: José Godoy, 685579374
 Fichas completas en JSON: https://cochesextremadura.github.io/tiktok/fichas.json
 
@@ -35,3 +35,4 @@ FICHAS:
 - Ref. 0048MY | DISPONIBLE | Renault Clio Techno E-Tech Full Hybrid 145 CV Azul Rayo | 27/02/2025 | 9.275 km | Híbrido completo gasolina-eléctrico (sin enchufe) etiqueta ECO | contado 22.900 €, financiado 19.900 € (min. 6.000 EUR), Preference 18.900 € | IG 13/12/2026 9:00 https://www.instagram.com/p/Dg4eaPGE0EK/
 - Ref. 2575NF | DISPONIBLE | Renault Symbioz Evolution E-Tech Full Hybrid 145 CV Azul Mercurio | 29/08/2025 | 13.271 km | Híbrido completo gasolina-eléctrico (sin enchufe) etiqueta ECO | contado 26.500 €, financiado 22.500 € (min. 6.000 EUR), Preference 20.900 € | IG 13/12/2026 14:00 https://www.instagram.com/p/Dg48SJZDBd0/
 - Ref. 0079NB | DISPONIBLE | Renault Clio Techno E-Tech Full Hybrid 145 CV Rojo Deseo | 29/04/2025 | 15.180 km | Híbrido completo gasolina-eléctrico (sin enchufe) etiqueta ECO | contado 22.900 €, financiado 19.900 € (min. 6.000 EUR), Preference 18.900 € | IG 13/12/2026 20:00 https://www.instagram.com/p/Dg5lctvDq38/
+- Ref. 1783NL | DISPONIBLE | Renault Symbioz Techno TCe Microhíbrido 140 CV Azul Rayo | 31/03/2026 | consultar kilómetros (vehículo de demostración) | Gasolina microhíbrido (sin enchufe) etiqueta None | contado 30.900 €, financiado 26.900 € (min. 6.000 EUR), Preference 25.900 € | IG 14/12/2026 09:00 https://www.instagram.com/p/Dg6-Chhj1bP/
