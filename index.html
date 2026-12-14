@@ -371,6 +371,10 @@ footer .wrap{border-top:1px solid var(--line);padding-top:18px}
 .equip-list b{display:block;font-size:15px;margin-bottom:2px}
 .equip-list span{color:var(--muted);line-height:1.6;font-size:14.5px;display:block}
 .price-note{margin-top:10px}
+.price-save{margin:10px 0 0;font-size:16px}
+.price-example{margin:8px 0 0;font-size:16px}
+.price-ins{margin:8px 0 0;font-size:14.5px;color:var(--muted,#5b6068)}
+#d-price-extra .btn.sim{margin-top:14px;padding:13px 22px;font-size:16px}
 .calc{background:var(--chip);border-radius:16px;padding:16px;display:grid;gap:12px}
 .calc label{font-weight:700;font-size:14px;display:grid;gap:6px}
 .calc select,.calc input{width:100%;border:1.5px solid var(--line);background-color:var(--surface);color:var(--ink);border-radius:10px;padding:10px 12px;font-weight:700;font-size:16px;min-height:48px}
@@ -1076,8 +1080,7 @@ footer .wrap{border-top:1px solid var(--line);padding-top:18px}
     <div class="price-box">
       <h3>Precios según forma de pago</h3>
       <div class="prices" style="border:0;padding:0;margin:0" id="d-prices"></div>
-      <p class="price-note" id="d-price-note"></p>
-      <div id="d-min6000" style="margin-top:14px"></div>
+      <div id="d-price-extra"></div>
     </div>
     <div class="explain" id="d-explain"></div>
     <div class="gar-box"><p id="d-gar"></p></div>
@@ -1270,20 +1273,29 @@ function min6000Info(c){
   if (!e || !e.m) return null;
   return { diff:e.m.df, down:e.m.d, sim:{ cuota:e.m.q, total:e.m.t }, net:e.m.n };
 }
-function min6000Callout(c){
-  var info = min6000Info(c);
-  if (!info) return "";
-  return '<div class="min6000-callout">' +
-    '<span class="kicker">Financiación mínima · 6.000 €</span>' +
-    '<h3>Págalo casi al contado, pero <em>' + eur(info.diff) + ' más barato</em></h3>' +
-    '<p>El precio financiado de este coche es ' + eur(c.fin) + ', <b>' + eur(info.diff) +
-    ' menos que al contado</b> (' + eur(c.contado) + '). Y no tienes que financiarlo entero: ' +
-    'pagas <b>' + eur(info.down) + ' de entrada</b> y financias <b>solo 6.000 €</b>, el mínimo, ' +
-    'en 36 cuotas de ' + eur2(info.sim.cuota) + ' con protección de pagos incluida. ' +
-    'En total pagas unos ' + eur(Math.round(info.sim.total)) + ': <b>' + eur(Math.round(info.net)) +
-    ' menos que al contado</b>.</p>' +
-    '<button type="button" class="btn min6000-cta" id="d-min6000-btn">Regístrate para simular tu cuota</button>' +
-    '</div>';
+function priceExtraHtml(c){
+  /* Ficha clara y sencilla (Jose 14/12/2026): precios en grande, una
+     línea de ahorro, ejemplo atractivo en una línea si lo hay y botón
+     de registro. Sin párrafos ni repeticiones. */
+  var out = "";
+  var best = c.pref || c.fin;
+  if (best && c.contado > best)
+    out += '<p class="price-save">Te ahorras <b>' + eur(c.contado - best) +
+      '</b> frente al contado financiando con nosotros.</p>';
+  var e = EJEMPLOS[c.ref];
+  if (e && e.p)
+    out += '<p class="price-example">Ejemplo: ' +
+      (e.p.e ? 'entrada ' + eur(e.p.e) : 'sin entrada') + ' · ' + e.p.n +
+      ' cuotas de <b>' + eur2(e.p.q) + '/mes</b> · cuota final ' + eur(e.p.f) +
+      '. Protección de pagos incluida.</p>';
+  else if (e && e.m)
+    out += '<p class="price-example">Ejemplo: entrada ' + eur(e.m.d) +
+      ' · 36 cuotas de <b>' + eur2(e.m.q) + '/mes</b>. Protección de pagos incluida.</p>';
+  if (isSeminuevo(c))
+    out += '<p class="price-ins">Seguro a todo riesgo 1 año gratis · franquicia 600 € (300 € en concesionario oficial).</p>';
+  if (c.pref || c.fin)
+    out += '<button type="button" class="btn sim" id="d-sim-btn">Regístrate para simular tu cuota</button>';
+  return out;
 }
 /* Estado en el listado: vtas = disponible en ventas, demo = vehículo de
    demostración, prep = en preparación. Los «5. No Disp.» no se suben a la web.
@@ -1631,15 +1643,10 @@ var current = null;
 function setupRegistro(c){
   var e = EJEMPLOS[c.ref];
   var nota = "";
-  if (e && e.p) nota = "Ejemplo Preference de este coche: " + eur2(e.p.q) + "/mes con " +
-    (e.p.e ? "entrada de " + eur(e.p.e) : "sin entrada") +
-    ", " + e.p.n + " cuotas, 10.000 km/año y cuota final de " + eur(e.p.f) +
-    ", con protección de pagos incluida. ";
-  else if (e && e.m) nota = "Ejemplo financiando solo 6.000 €: entrada de " + eur(e.m.d) +
-    " y 36 cuotas de " + eur2(e.m.q) + ", con protección de pagos incluida. ";
-  else if (c.pref || c.fin) nota = "Regístrate para simular tu cuota con tu entrada y tu plazo. ";
-  if (isSeminuevo(c)) nota += "Por ser seminuevo, el seguro a todo riesgo con franquicia de 600 € " +
-    "(300 € si se arregla en concesionario oficial) es gratis durante 1 año con la financiación.";
+  if (e && e.p) nota = "Ejemplo: " + (e.p.e ? "entrada " + eur(e.p.e) : "sin entrada") +
+    " · " + e.p.n + " cuotas de " + eur2(e.p.q) + "/mes · cuota final " + eur(e.p.f) + ".";
+  else if (e && e.m) nota = "Ejemplo: entrada " + eur(e.m.d) + " · 36 cuotas de " + eur2(e.m.q) + "/mes.";
+  else if (c.pref || c.fin) nota = "Regístrate para simular tu cuota con tu entrada y tu plazo.";
   document.getElementById("c-note").textContent = nota;
   document.getElementById("c-wa").href =
     waLink(c, "Quiero simular mi cuota para este coche. ¿Me la preparas con mi entrada y mi plazo?");
@@ -1870,21 +1877,6 @@ function equipItems(c){
      está vacía, explainHtml usa el equipamiento de serie verificado de la
      versión (STD_EQUIP). */
   return items;
-}
-function priceNote(c){
-  var parts = [];
-  if (c.pref) parts.push("El precio Preference (" + eur(c.pref) + ") es el más bajo de los tres" +
-    (c.contado > c.pref ? ", " + eur(c.contado - c.pref) + " menos que al contado" : "") +
-    ": es compra flexible, pagas una entrada, cuotas reducidas durante 24, 36 o 48 meses y dejas una cuota final para el final, momento en el que decides si te lo quedas, lo cambias o lo devuelves. En el botón «Simular cuota» puedes registrarte para simularlo con tu entrada, tu plazo y tus kilómetros al año.");
-  if (c.fin) parts.push("El precio financiado (" + eur(c.fin) + ")" +
-    (c.contado > c.fin ? " te ahorra " + eur(c.contado - c.fin) + " frente al contado" : "") +
-    " financiando con nosotros el crédito clásico, desde 6.000 € a financiar: entrada y cuotas fijas hasta que el coche es 100 % tuyo, sin cuota final." +
-    (min6000Info(c) ? " Si pensabas pagarlo al contado, paga " + eur(c.fin - 6000) + " de entrada y financia solo 6.000 €, el mínimo: te llevas este precio menor pagando casi como al contado." : ""));
-  parts.push("Al contado son " + eur(c.contado) + ", sin financiación.");
-  if (!c.pref && c.fin) parts.push("Este coche no tiene precio Preference en el listado, así que las opciones son contado o financiación normal.");
-  if (isSeminuevo(c) && (c.fin || c.pref)) parts.push("Por ser seminuevo, el seguro a todo riesgo con franquicia de 600 € (300 € si se arregla en concesionario oficial) es gratis durante 1 año con la financiación.");
-  if (!c.fin && !c.pref) parts.push(c.model === "Twizy" ? "Se vende solo al contado." : "Este coche solo sale con precio al contado en el listado; si quieres financiarlo, pregúntame y te preparo la financiación.");
-  return parts.join(" ");
 }
 function equipGroup(title){
   if (/ángulo muerto|Safe Exit|Alerta de tráfico|Prevención|Pack Safety|Full ADAS|Safety & Driving|alarma/i.test(title)) return "Seguridad";
@@ -2281,9 +2273,8 @@ function openDetail(c, view, push, preset6000){
   document.getElementById("d-similares").innerHTML = similaresHtml(c);
   document.getElementById("d-explain").innerHTML = explainHtml(c);
   document.getElementById("d-prices").innerHTML = priceRows(c);
-  document.getElementById("d-price-note").textContent = priceNote(c);
-  document.getElementById("d-min6000").innerHTML = min6000Callout(c);
-  var minBtn = document.getElementById("d-min6000-btn");
+  document.getElementById("d-price-extra").innerHTML = priceExtraHtml(c);
+  var minBtn = document.getElementById("d-sim-btn");
   if (minBtn) minBtn.addEventListener("click", function(){
     setView("sim"); showDetailTop();
   });
