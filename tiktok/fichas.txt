@@ -1,5 +1,5 @@
 COCHES EXTREMADURA - PUENTE TIKTOK (@coches.extremadur)
-Actualizado: 2026-12-15 08:18 (Europe/Madrid)
+Actualizado: 2026-12-15 09:24 (Europe/Madrid)
 Web: https://cochesextremadura.github.io/  Contacto: José Godoy, 685579374
 Fichas completas en JSON: https://cochesextremadura.github.io/tiktok/fichas.json
 
@@ -38,3 +38,4 @@ FICHAS:
 - Ref. 1783NL | DISPONIBLE | Renault Symbioz Techno TCe Microhíbrido 140 CV Azul Rayo | 31/03/2026 | consultar kilómetros (vehículo de demostración) | Gasolina microhíbrido (sin enchufe) etiqueta None | contado 30.900 €, financiado 26.900 € (min. 6.000 EUR), Preference 25.900 € | IG 14/12/2026 09:00 https://www.instagram.com/p/Dg6-Chhj1bP/
 - Ref. 6788NN | DISPONIBLE | Renault Austral Techno E-Tech Full Hybrid 200 CV Rojo Deseo con techo negro | 29/05/2026 | consultar kilómetros (vehículo de demostración) | Híbrido gasolina (sin enchufe) etiqueta ECO | contado 34.500 €, financiado 30.500 € (min. 6.000 EUR), Preference 29.000 € | IG 14/12/2026 14:00 https://www.instagram.com/p/Dg7g65Xk6LI/
 - Ref. 9138MR | DISPONIBLE | Renault Austral Techno E-Tech Full Hybrid 200 CV Gris Pizarra | 29/04/2024 | 28.717 km | Híbrido gasolina (sin enchufe) etiqueta ECO | contado 34.000 €, financiado 29.900 € (min. 6.000 EUR), Preference 28.900 € | IG 14/12/2026 20:00 https://www.instagram.com/p/Dg8KUIfD-2s/
+- Ref. 1404MT | DISPONIBLE | Renault Austral Techno E-Tech Full Hybrid 200 CV Blanco Nacarado con techo negro | 04/09/2024 | 23.300 km | Híbrido gasolina (sin enchufe) etiqueta ECO | contado 33.000 €, financiado 28.500 € (min. 6.000 EUR), Preference 27.500 € | IG 15/12/2026 09:00 https://www.instagram.com/p/Dg9jMAhE3Zd/
