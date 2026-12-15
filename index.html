@@ -702,6 +702,21 @@ footer .wrap{border-top:1px solid var(--line);padding-top:18px}
 .tas-result{border:2px solid #1faa55;border-radius:14px;padding:16px;background:var(--surface)}
 .tas-result b{font-size:26px}
 @media(max-width:640px){.tas-form .row{grid-template-columns:1fr}}
+
+/* Busca por cuota */
+.bc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:14px 0}
+.bc-grid label{display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:14px}
+.bc-grid select,.bc-grid input{padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);width:100%}
+.bc-chips{display:flex;flex-wrap:wrap;gap:8px}
+.bc-chip{border:1.5px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:9px 14px;font-weight:800;cursor:pointer;min-height:44px}
+.bc-chip[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.bc-results{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-top:14px}
+.bc-result{border:1px solid var(--line);border-radius:16px;padding:16px;background:var(--surface)}
+.bc-result h4{margin:0 0 6px;font-size:16px}
+.bc-result .bc-cuota{font-size:24px;font-weight:900}
+.bc-result p{margin:4px 0;color:var(--muted);font-size:14px}
+.bc-result .btn{margin-top:10px}
+#bc-msg{font-weight:700;margin-top:10px}
 </style>
 <script>
 /* Fotos: en GitHub Pages las fotos viajan como texto (.jpg.b64) porque el
@@ -885,19 +900,19 @@ footer .wrap{border-top:1px solid var(--line);padding-top:18px}
         <div class="tag">Precio financiado</div>
         <h3>Crédito clásico</h3>
         <p>Precio especial financiando con nosotros, desde 6.000 € a financiar. Pagas entrada y cuotas fijas hasta que el coche es 100 % tuyo, sin cuota final.</p>
-        <ul><li>Financia solo el mínimo, 6.000 €, paga el resto de entrada y ahorra frente al contado</li><li>Plazos según la antigüedad del coche</li><li>Protección de pagos incluida en los ejemplos de cuota</li><li>En seminuevos, seguro a todo riesgo con franquicia de 600 € (300 € si se arregla en concesionario oficial) gratis durante 1 año</li><li>Posibilidad de amortizar antes</li></ul>
+        <ul><li>Financia solo el mínimo, 6.000 €, paga el resto de entrada y ahorra frente al contado</li><li>Plazos según la antigüedad del coche</li><li>Protección de pagos incluida en los ejemplos de cuota</li><li>En seminuevos, seguro a todo riesgo con franquicia gratis durante 1 año</li><li>Posibilidad de amortizar antes</li></ul>
       </article>
       <article class="pay-card hl">
         <div class="tag">Precio Preference</div>
         <h3>Compra flexible</h3>
         <p>El precio más bajo de los tres, y no funciona como un crédito normal: pagas una entrada, cuotas reducidas durante 24, 36 o 48 meses y dejas una última cuota, el valor futuro garantizado, para el final.</p>
-        <ul><li>La cuota es baja porque no pagas todo el coche mes a mes</li><li>Al final decides: lo devuelves, lo cambias por otro o te lo quedas pagando (o refinanciando) esa cuota final</li><li>El valor futuro depende del plazo y de los km al año que contrates (10.000 o 15.000) y se fija por contrato desde el primer día</li><li>Cuota de ejemplo con protección de pagos incluida</li><li>En seminuevos, seguro a todo riesgo con franquicia de 600 € (300 € si se arregla en concesionario oficial) gratis durante 1 año</li><li>Para simular tu cuota con tu entrada y tu plazo, regístrate con tu correo en la ficha de cada coche</li></ul>
+        <ul><li>La cuota es baja porque no pagas todo el coche mes a mes</li><li>Al final decides: lo devuelves, lo cambias por otro o te lo quedas pagando (o refinanciando) esa cuota final</li><li>El valor futuro depende del plazo y de los km al año que contrates (10.000 o 15.000) y se fija por contrato desde el primer día</li><li>Cuota de ejemplo con protección de pagos incluida</li><li>En seminuevos, seguro a todo riesgo con franquicia gratis durante 1 año</li><li>Para simular tu cuota con tu entrada y tu plazo, regístrate con tu correo en la ficha de cada coche</li></ul>
       </article>
     </div>
     <div class="pay-card" style="margin-top:14px">
       <div class="tag">Acciones de diciembre</div>
       <h3>Este mes, con tu financiación</h3>
-      <p>En seminuevos, el seguro a todo riesgo con franquicia de 600 € (300 € si se arregla en concesionario oficial) es gratis durante 1 año, tanto en financiación normal como en Preference, y no suma nada a la cuota. Los ejemplos de cuota llevan la protección de pagos incluida. Y puedes añadir a tu cuota, solo si quieres, los servicios de ocasión: vehículo de sustitución, taller puerta a puerta, seguro de neumáticos y mantenimiento (24 meses), seguro de averías (24 meses) y CompensAuto; en eléctricos, también Switch Drive.</p>
+      <p>En seminuevos, el seguro a todo riesgo con franquicia es gratis durante 1 año, tanto en financiación normal como en Preference, y no suma nada a la cuota. Los ejemplos de cuota llevan la protección de pagos incluida. Y puedes añadir a tu cuota, solo si quieres, los servicios de ocasión: vehículo de sustitución, taller puerta a puerta, seguro de neumáticos y mantenimiento (24 meses), seguro de averías (24 meses) y CompensAuto; en eléctricos, también Switch Drive.</p>
     </div>
     <div class="pay-card" style="margin-top:14px">
       <div class="tag">Garantía</div>
@@ -918,6 +933,54 @@ footer .wrap{border-top:1px solid var(--line);padding-top:18px}
     </div>
   </section>
 
+
+
+  <section class="pay" id="busca-por-cuota" aria-labelledby="bc-title">
+    <h2 id="bc-title">Busca por cuota</h2>
+    <p class="sub">Dinos tu cuota máxima al mes y te enseñamos los coches que encajan, en Preference, financiación normal o ambas. El cálculo se hace en nuestro servidor con tu sesión registrada del simulador; la cuota final exacta de Preference la ves al simular en la ficha de cada coche.</p>
+    <div class="pay-card" style="margin-top:16px">
+      <div class="tag">Tu cuota, tu entrada</div>
+      <h3>¿Cuánto quieres pagar al mes?</h3>
+      <div class="bc-grid">
+        <label>Modalidad
+          <select id="bc-modalidad">
+            <option value="ambas" selected>Ambas</option>
+            <option value="preference">Preference</option>
+            <option value="credito">Financiación normal</option>
+          </select>
+        </label>
+        <label>Cuota máxima (€/mes)
+          <input id="bc-cuota-max" type="number" min="50" max="3000" step="10" value="250" inputmode="numeric">
+        </label>
+        <label>Plazo Preference
+          <select id="bc-plazo-pref"><option value="24">24 meses</option><option value="36" selected>36 meses</option><option value="48">48 meses</option></select>
+        </label>
+        <label>Km al año (Preference)
+          <select id="bc-km"><option value="10000" selected>10.000 km/año</option><option value="15000">15.000 km/año</option></select>
+        </label>
+        <label>Plazo financiación normal
+          <select id="bc-plazo-normal"><option value="36">36 meses</option><option value="48">48 meses</option><option value="60" selected>60 meses</option><option value="72">72 meses</option></select>
+        </label>
+      </div>
+      <p style="font-weight:700;margin:10px 0 6px">Entrada</p>
+      <div class="bc-chips" id="bc-entrada-chips" role="group" aria-label="Entrada">
+        <button type="button" class="bc-chip" data-entrada="0" aria-pressed="false">Sin entrada</button>
+        <button type="button" class="bc-chip" data-entrada="1000" aria-pressed="false">1.000 €</button>
+        <button type="button" class="bc-chip" data-entrada="2000" aria-pressed="false">2.000 €</button>
+        <button type="button" class="bc-chip" data-entrada="3000" aria-pressed="true">3.000 €</button>
+        <button type="button" class="bc-chip" data-entrada="otra" aria-pressed="false">Otra cantidad</button>
+      </div>
+      <div class="bc-grid" id="bc-otra-wrap" hidden>
+        <label>Otra entrada (€)
+          <input id="bc-entrada-otra" type="number" min="0" step="100" value="5000" inputmode="numeric">
+        </label>
+      </div>
+      <button type="button" class="btn" id="bc-buscar" style="margin-top:14px">Buscar coches por mi cuota</button>
+      <p id="bc-msg" role="status"></p>
+      <div class="bc-results" id="bc-resultados"></div>
+      <p class="sub" style="margin-top:12px">Cuotas orientativas con protección de pagos incluida, sujetas a aprobación de la financiera. En Preference hay cuota final al terminar el plazo; su importe exacto se ve simulando en la ficha del coche. Financiación mínima 6.000 €.</p>
+    </div>
+  </section>
 
   <section class="pay" id="tasamos" aria-labelledby="tasamos-title">
     <h2 id="tasamos-title">Tasamos tu coche</h2>
@@ -1007,20 +1070,20 @@ footer .wrap{border-top:1px solid var(--line);padding-top:18px}
         <a class="blog-cta" href="#grid">Ver los eléctricos del listado <span>→</span></a>
       </article>
       <article class="blog-card featured" id="blog-coche-semana">
-        <div class="blog-week-photo"><a id="blog-week-photo-link" href="#0413NH" aria-label="Ver la ficha del coche de la semana"><img id="blog-week-img" src="assets/cars/vo-44603.jpg" alt="Renault Captur Techno ECO-G GLP 100 Gris Casiopea - Techo Negro" width="960" height="720" loading="lazy" decoding="async"></a></div>
+        <div class="blog-week-photo"><a id="blog-week-photo-link" href="#1404MT" aria-label="Ver la ficha del coche de la semana"><img id="blog-week-img" src="assets/cars/vo-676c6.jpg" alt="Renault Austral Techno E-Tech Full Hybrid 200 Blanco Nacarado - Techo Negro" width="960" height="720" loading="lazy" decoding="async"></a></div>
         <div class="blog-week-body">
           <div class="tag">Coche de la semana</div>
-          <h3 id="blog-week-name">Renault Captur Techno ECO-G GLP 100</h3>
-          <p class="week-deadline" id="blog-week-deadline">Destacado hasta el domingo 13 de diciembre de 2026</p>
-          <div class="week-specs" id="blog-week-specs"><span>Matriculado 28/11/2025</span><span>7.269 km</span><span>GLP · etiqueta ECO</span><span>Gris Casiopea - Techo Negro</span></div>
+          <h3 id="blog-week-name">Renault Austral Techno E-Tech Full Hybrid 200</h3>
+          <p class="week-deadline" id="blog-week-deadline">Destacado hasta el domingo 20 de diciembre de 2026</p>
+          <div class="week-specs" id="blog-week-specs"><span>Matriculado 04/09/2024</span><span>23.300 km</span><span>Híbrido · etiqueta ECO</span><span>Blanco Nacarado - Techo Negro</span></div>
           <div class="week-prices" id="blog-week-prices">
-            <div class="best"><small>Preference</small><b>19.500 €</b></div>
-            <div><small>Financiado</small><b>20.500 €</b></div>
-            <div><small>Al contado</small><b>23.900 €</b></div>
+            <div class="best"><small>Preference</small><b>27.500 €</b></div>
+            <div><small>Financiado</small><b>28.500 €</b></div>
+            <div><small>Al contado</small><b>33.000 €</b></div>
           </div>
           <p>Es el coche que destacamos esta semana del listado. En su ficha tienes las fotos, el equipamiento explicado, la garantía y los precios. El listado cambia a diario y puede reservarse en cualquier momento: si te encaja, pregúntame antes de la fecha límite y te confirmo si sigue disponible, sin compromiso.</p>
           <div class="blog-week-actions">
-            <a class="btn detail" id="blog-week-ficha" href="#0413NH">Ver su ficha</a>
+            <a class="btn detail" id="blog-week-ficha" href="#1404MT">Ver su ficha</a>
             <a class="btn wa" id="blog-week-wa" href="https://wa.me/34685579374?text=Hola%20Jos%C3%A9%2C%20me%20interesa%20el%20coche%20de%20la%20semana%20del%20blog.%20%C2%BFSigue%20disponible%3F" target="_blank" rel="noopener">Preguntar por WhatsApp</a>
           </div>
         </div>
@@ -1044,7 +1107,7 @@ footer .wrap{border-top:1px solid var(--line);padding-top:18px}
           </a>
         </div>
         <p><b>Resumen rápido:</b> presupuesto y kilómetros, el Clio GLP; ciudad y cambio automático, el Clio híbrido; familia y espacio, el Captur GLP. Y si dudas entre dos, llámame y los comparamos con tu uso real.</p>
-        <p class="blog-note">Precios Preference del listado del 11 de diciembre de 2026, sujetos a disponibilidad: el listado se actualiza a diario.</p>
+        <p class="blog-note">Precios Preference del listado actual, sujetos a disponibilidad: el listado se actualiza a diario.</p>
       </article>
     </div>
   </section>
@@ -1231,7 +1294,7 @@ footer .wrap{border-top:1px solid var(--line);padding-top:18px}
 
 <footer>
   <div class="wrap">
-    <p>Precios con IVA incluido donde aplica, sujetos a disponibilidad: el listado se actualiza a diario y un coche puede venderse o reservarse en cualquier momento. Los precios financiado y Preference requieren financiación aprobada. En Preference, el valor futuro garantizado exacto se fija en contrato según plazo y kilómetros contratados. Las condiciones concretas se confirman en el concesionario antes de firmar. El botón «Ver más fotos» abre la galería de fotos del coche. Las fotos marcadas como «foto orientativa · pide más fotografías» son del mismo modelo y color, pero no del coche exacto: en su ficha, pide más fotografías por WhatsApp y te las mando al momento. Los ejemplos de cuota llevan la protección de pagos incluida; en seminuevos, el seguro a todo riesgo con franquicia de 600 € (300 € si se arregla en concesionario oficial) es gratis durante 1 año. Para simular la cuota de una matrícula concreta, regístrate con tu correo: José Godoy usa tus datos solo para contactarte sobre ese coche. La garantía de cada coche es la indicada en su ficha: en los Renault señalados, 4 años desde la matriculación (mínimo 1 año), ampliable 3 años más como opción sobre lo que quede; en Dacia, 7 años desde la matriculación con los mantenimientos en el servicio oficial; en el resto, la de su ficha, con un mínimo de 1 año por ley. El Twizy es nuevo, con garantía de fábrica. Kilómetros y equipamiento según ficha de cada vehículo; consúltame cualquier detalle y te lo confirmo sobre el coche.</p>
+    <p>Precios con IVA incluido donde aplica, sujetos a disponibilidad: el listado se actualiza a diario y un coche puede venderse o reservarse en cualquier momento. Los precios financiado y Preference requieren financiación aprobada. En Preference, el valor futuro garantizado exacto se fija en contrato según plazo y kilómetros contratados. Las condiciones concretas se confirman en el concesionario antes de firmar. El botón «Ver más fotos» abre la galería de fotos del coche. Las fotos marcadas como «foto orientativa · pide más fotografías» son del mismo modelo y color, pero no del coche exacto: en su ficha, pide más fotografías por WhatsApp y te las mando al momento. Los ejemplos de cuota llevan la protección de pagos incluida; en seminuevos, el seguro a todo riesgo con franquicia es gratis durante 1 año. Para simular la cuota de una matrícula concreta, regístrate con tu correo: José Godoy usa tus datos solo para contactarte sobre ese coche. La garantía de cada coche es la indicada en su ficha: en los Renault señalados, 4 años desde la matriculación (mínimo 1 año), ampliable 3 años más como opción sobre lo que quede; en Dacia, 7 años desde la matriculación con los mantenimientos en el servicio oficial; en el resto, la de su ficha, con un mínimo de 1 año por ley. El Twizy es nuevo, con garantía de fábrica. Kilómetros y equipamiento según ficha de cada vehículo; consúltame cualquier detalle y te lo confirmo sobre el coche.</p>
     <p class="foot-seo">Coches Extremadura, tu concesionario oficial Renault y Dacia de ocasión en Badajoz. Coches de segunda mano y seminuevos en Extremadura: Renault Captur GLP, Clio híbrido, Dacia Sandero GLP y Duster de ocasión, con etiqueta ECO, financiación, compra flexible Preference y envío a domicilio en toda la península.</p>
     <p id="foot-updated"></p>
     <p class="foot-social">
@@ -2848,7 +2911,7 @@ window.addEventListener("popstate", routeFromHash);
   var day = (now.getDay() + 6) % 7; /* lunes = 0 */
   var monday = new Date(now.getFullYear(), now.getMonth(), now.getDate() - day);
   var weekNo = Math.floor((monday - new Date(monday.getFullYear(), 0, 1)) / 604800000);
-  var c = pool[weekNo % pool.length];
+  var c = pool.filter(function(x){ return x.ref === "1404MT"; })[0] || pool[weekNo % pool.length];
   var sunday = new Date(monday.getFullYear(), monday.getMonth(), monday.getDate() + 6);
   var meses = ["enero","febrero","marzo","abril","mayo","junio","julio","agosto","septiembre","octubre","noviembre","diciembre"];
   var eco = (c.fuel === "GLP" || c.fuel === "Híbrido") ? " · etiqueta ECO" : "";
@@ -3022,6 +3085,70 @@ document.getElementById("s-simular").addEventListener("click", function(){
       ". ¿Me la confirmas?");
     wa.hidden = false;
   }).catch(function(err){ btn.disabled = false; simError(err.message); });
+});
+
+
+/* ---- Busca por cuota (cálculo en servidor; sin baremos ni cuota final exacta en la web) ---- */
+var bcEntrada = 3000;
+document.querySelectorAll("#bc-entrada-chips .bc-chip").forEach(function(chip){
+  chip.addEventListener("click", function(){
+    document.querySelectorAll("#bc-entrada-chips .bc-chip").forEach(function(c){
+      c.setAttribute("aria-pressed", c === chip ? "true" : "false");
+    });
+    var v = chip.getAttribute("data-entrada");
+    document.getElementById("bc-otra-wrap").hidden = v !== "otra";
+    bcEntrada = v === "otra" ? null : Number(v);
+  });
+});
+document.getElementById("bc-buscar").addEventListener("click", function(){
+  var msg = document.getElementById("bc-msg");
+  var box = document.getElementById("bc-resultados");
+  box.innerHTML = "";
+  if (!simToken()){
+    msg.innerHTML = 'Para buscar por cuota necesitas la misma sesión registrada del simulador: regístrate con tu correo en la ficha de cualquier coche y vuelve aquí. <a href="#grid">Ver los coches</a>';
+    return;
+  }
+  var entrada = bcEntrada === null ? (Number(document.getElementById("bc-entrada-otra").value) || 0) : bcEntrada;
+  var datos = {accion:"buscarCuota", token: simToken(),
+    modalidad: document.getElementById("bc-modalidad").value,
+    entrada: entrada,
+    cuotaMax: Number(document.getElementById("bc-cuota-max").value) || 0,
+    plazoPreference: Number(document.getElementById("bc-plazo-pref").value),
+    plazoNormal: Number(document.getElementById("bc-plazo-normal").value),
+    km: Number(document.getElementById("bc-km").value),
+    proteccion: true};
+  var btn = this; btn.disabled = true; msg.textContent = "Buscando coches que encajan con tu cuota…";
+  simApi(datos).then(function(res){
+    btn.disabled = false;
+    if (!res.ok){
+      if (res.sesionCaducada){ try { localStorage.removeItem("ce_sim_token"); } catch(e){} }
+      msg.textContent = res.error || "No se ha podido buscar. Inténtalo de nuevo.";
+      return;
+    }
+    if (!res.resultados || !res.resultados.length){
+      msg.textContent = "Ningún coche encaja con esa cuota y entrada. Sube un poco la cuota máxima o la entrada y prueba otra vez, o escríbeme por WhatsApp y te busco alternativas.";
+      return;
+    }
+    msg.textContent = res.total > res.resultados.length
+      ? ("Te enseño las " + res.resultados.length + " cuotas más bajas de " + res.total + " opciones que encajan:")
+      : (res.total + (res.total === 1 ? " opción encaja" : " opciones encajan") + " con tu cuota:");
+    box.innerHTML = res.resultados.map(function(r){
+      var pref = r.modalidad === "preference";
+      var waTxt = "He buscado por cuota en la web: " + r.nombre + " (ref. " + r.ref + "), " +
+        (pref ? "Preference" : "financiación normal") + ", " + eur2(r.cuota) + "/mes, " + r.plazo +
+        " meses, entrada " + eur(r.entrada) + (pref ? ", " + Number(r.km).toLocaleString("es-ES") + " km/año, con cuota final" : "") +
+        ". ¿Me lo confirmas?";
+      return '<article class="bc-result"><h4>' + esc(r.nombre) + '</h4>' +
+        '<div class="bc-cuota">' + eur2(r.cuota) + '/mes</div>' +
+        '<p>' + (pref ? "Preference" : "Financiación normal") + " · " + r.plazo + " meses" +
+        (pref ? " · " + Number(r.km).toLocaleString("es-ES") + " km/año" : "") + '</p>' +
+        '<p>Precio ' + (pref ? "Preference" : "financiado") + " " + eur(r.precio) +
+        " · entrada " + eur(r.entrada) + " · a financiar " + eur(r.financiado) + '</p>' +
+        (pref ? '<p>Con cuota final al terminar el plazo: la exacta, al simular en su ficha.</p>' : '<p>Sin cuota final: al terminar, el coche es 100 % tuyo.</p>') +
+        '<a class="btn detail" href="#' + esc(r.ref) + '">Ver su ficha y simular</a> ' +
+        '<a class="btn wa" href="https://wa.me/34685579374?text=' + encodeURIComponent(waTxt) + '" target="_blank" rel="noopener">WhatsApp</a></article>';
+    }).join("");
+  }).catch(function(err){ btn.disabled = false; msg.textContent = err.message; });
 });
 
 render();
