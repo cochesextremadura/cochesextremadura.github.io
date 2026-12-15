@@ -3072,8 +3072,58 @@ routeFromHash();
       if(b.marca||b.modelo) msg.textContent="Hemos recuperado tu borrador guardado.";
     }).catch(function(){});
   }
+
+  // Validacion marca/modelo/combustible (Jose, 15/12/2026): si la
+  // combinacion no existe, error claro con el porque, sin enviar nada.
+  var MODELOS={
+    "clio":{marca:"Renault",fuels:["Gasolina","Diésel","Híbrido","GLP"],nota:"el Renault Clio no se fabrica eléctrico: existe en gasolina, diésel, híbrido y GLP. El eléctrico urbano de Renault es el Renault 5 E-Tech o el Zoe"},
+    "captur":{marca:"Renault",fuels:["Gasolina","Diésel","Híbrido","GLP"],nota:"el Renault Captur no se fabrica eléctrico puro: existe en gasolina, diésel, híbrido, híbrido enchufable (elige Híbrido) y GLP"},
+    "arkana":{marca:"Renault",fuels:["Gasolina","Híbrido"],nota:"el Renault Arkana solo existe en gasolina e híbrido, no eléctrico, diésel ni GLP"},
+    "austral":{marca:"Renault",fuels:["Gasolina","Híbrido"],nota:"el Renault Austral solo existe en gasolina (microhíbrido) e híbrido, no eléctrico, diésel ni GLP"},
+    "symbioz":{marca:"Renault",fuels:["Gasolina","Híbrido"],nota:"el Renault Symbioz solo existe en gasolina e híbrido, no eléctrico, diésel ni GLP"},
+    "rafale":{marca:"Renault",fuels:["Híbrido"],nota:"el Renault Rafale solo existe híbrido e híbrido enchufable (elige Híbrido)"},
+    "espace":{marca:"Renault",fuels:["Diésel","Gasolina","Híbrido"],nota:"el Renault Espace no se fabrica eléctrico ni GLP: existe en diésel, gasolina e híbrido según el año"},
+    "megane":{marca:"Renault",fuels:["Gasolina","Diésel","Híbrido","Eléctrico"],nota:"el Renault Mégane no existe en GLP: existe en gasolina, diésel, híbrido enchufable y eléctrico (Mégane E-Tech)"},
+    "scenic":{marca:"Renault",fuels:["Gasolina","Diésel","Híbrido","Eléctrico"],nota:"el Renault Scénic no existe en GLP: el actual es eléctrico y los anteriores gasolina, diésel o híbrido"},
+    "zoe":{marca:"Renault",fuels:["Eléctrico"],nota:"el Renault Zoe solo existe eléctrico"},
+    "twizy":{marca:"Renault",fuels:["Eléctrico"],nota:"el Renault Twizy solo existe eléctrico"},
+    "kangoo":{marca:"Renault",fuels:["Gasolina","Diésel","Eléctrico"],nota:"la Renault Kangoo no existe en GLP ni híbrida: gasolina, diésel o eléctrica"},
+    "trafic":{marca:"Renault",fuels:["Diésel","Eléctrico"],nota:"la Renault Trafic solo existe en diésel o eléctrica"},
+    "master":{marca:"Renault",fuels:["Diésel","Eléctrico"],nota:"la Renault Master solo existe en diésel o eléctrica"},
+    "sandero":{marca:"Dacia",fuels:["Gasolina","Diésel","GLP"],nota:"el Dacia Sandero no se fabrica eléctrico ni híbrido: existe en gasolina, diésel y GLP. El eléctrico de Dacia es el Spring"},
+    "jogger":{marca:"Dacia",fuels:["Gasolina","GLP","Híbrido"],nota:"el Dacia Jogger no se fabrica eléctrico ni diésel: existe en gasolina, GLP e híbrido"},
+    "duster":{marca:"Dacia",fuels:["Gasolina","Diésel","GLP","Híbrido"],nota:"el Dacia Duster no se fabrica eléctrico: existe en gasolina, diésel, GLP e híbrido"},
+    "bigster":{marca:"Dacia",fuels:["Gasolina","GLP","Híbrido"],nota:"el Dacia Bigster no se fabrica eléctrico ni diésel: existe en gasolina, GLP e híbrido"},
+    "spring":{marca:"Dacia",fuels:["Eléctrico"],nota:"el Dacia Spring solo existe eléctrico"},
+    "dokker":{marca:"Dacia",fuels:["Gasolina","Diésel"],nota:"el Dacia Dokker solo existe en gasolina o diésel"},
+    "lodgy":{marca:"Dacia",fuels:["Gasolina","Diésel"],nota:"el Dacia Lodgy solo existe en gasolina o diésel"}
+  };
+  function norm(t){return (t||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9 ]/g," ").replace(/\s+/g," ").trim();}
+  function validarCoche(){
+    var marca=norm(val("t-marca")), modelo=norm(val("t-modelo")), fuel=val("t-combustible");
+    if(fuel==="Otro") return "";
+    var clave=null;
+    Object.keys(MODELOS).forEach(function(k){if(modelo.indexOf(k)>=0)clave=k;});
+    if(!clave && (modelo==="5"||modelo.indexOf("renault 5")>=0||modelo.indexOf("r5")>=0)){
+      if(fuel!=="Eléctrico") return "Ese coche no existe: el Renault 5 actual (Renault 5 E-Tech) solo se fabrica eléctrico. Revisa el combustible o el modelo.";
+      return "";
+    }
+    if(!clave) return "";
+    var m=MODELOS[clave];
+    if(marca && marca.indexOf(norm(m.marca))<0 && (marca.indexOf("renault")>=0||marca.indexOf("dacia")>=0)){
+      return "Ese coche no existe: el "+clave.charAt(0).toUpperCase()+clave.slice(1)+" es de "+m.marca+", no de "+val("t-marca")+". Revisa la marca o el modelo.";
+    }
+    if(m.fuels.indexOf(fuel)<0){
+      return "Ese coche no existe: "+m.nota+". Revisa el combustible o el modelo y vuelve a intentarlo.";
+    }
+    return "";
+  }
   form.addEventListener("submit",function(ev){
-    ev.preventDefault(); btn.disabled=true; result.hidden=true;
+    ev.preventDefault();
+    var errorCoche=validarCoche();
+    if(errorCoche){msg.style.color="#c0392b";msg.textContent=errorCoche;result.hidden=true;
+      document.getElementById("t-combustible").focus();return;}
+    msg.style.color=""; btn.disabled=true; result.hidden=true;
     msg.textContent="Tasando tu coche…";
     leerFotos().then(function(fotos){
       var d=datos(fotos);
