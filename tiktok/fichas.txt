@@ -1,5 +1,5 @@
 COCHES EXTREMADURA - PUENTE TIKTOK (@coches.extremadur)
-Actualizado: 2026-12-16 20:01 (Europe/Madrid)
+Actualizado: 2026-12-16 20:11 (Europe/Madrid)
 Web: https://cochesextremadura.github.io/  Contacto: José Godoy, 685579374
 Fichas completas en JSON: https://cochesextremadura.github.io/tiktok/fichas.json
 
@@ -42,3 +42,5 @@ FICHAS:
 - Ref. 2511MY | DISPONIBLE | Renault Austral Techno E-Tech Full Hybrid 200 CV Rojo Deseo con techo negro brillante | 17/02/2025 | 16.429 km | Híbrido gasolina (sin enchufe) etiqueta ECO | contado 33.500 €, financiado 29.500 € (min. 6.000 EUR), Preference 28.000 € | IG 15/12/2026 14:00 https://www.instagram.com/p/Dg-GCqQDron/
 - Ref. 0491MZ | DISPONIBLE | Renault Austral Techno E-Tech Full Hybrid 200 CV Azul Rayo con techo negro | 11/03/2025 | 7.771 km | Híbrido gasolina (sin enchufe) etiqueta ECO | contado 35.000 €, financiado 31.000 € (min. 6.000 EUR), Preference 29.500 € | IG 15/12/2026 20:00 https://www.instagram.com/p/Dg-vHgwjM85/
 - Ref. 1782MZ | DISPONIBLE | Renault Austral Techno E-Tech Full Hybrid 200 CV Gris Pizarra con techo negro brillante | 24/03/2025 | 15.186 km | Híbrido gasolina (sin enchufe) etiqueta ECO | contado 35.000 €, financiado 31.000 € (min. 6.000 EUR), Preference 29.900 € | IG 16/12/2026 9:00 https://www.instagram.com/p/DhAH7EpCYg2/
+- Ref. 2657MZ | DISPONIBLE | Renault Austral Techno E-Tech Full Hybrid 200 CV Azul Rayo con techo negro | 26/03/2025 | 33.164 km | Híbrido gasolina (sin enchufe) etiqueta ECO | contado 34.000 €, financiado 30.500 € (min. 6.000 EUR), Preference 29.500 € | IG 16/12/2026 14:00 https://www.instagram.com/p/DhAwUZaE0xa/
+- Ref. 8970NK | DISPONIBLE | Renault Rafale Techno E-Tech Full Hybrid 200 CV Blanco Nacarado con techo negro | 26/02/2026 | 18.909 km | Híbrido gasolina (sin enchufe) etiqueta ECO | contado 40.900 €, financiado 37.900 € (min. 6.000 EUR), Preference 36.000 € | IG 16/12/2026 20:00 https://www.instagram.com/p/DhBTw5rDvIC/
