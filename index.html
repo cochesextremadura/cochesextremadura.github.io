@@ -572,7 +572,11 @@ footer .wrap{border-top:1px solid var(--line);padding-top:18px}
   .modal-actions .btn{font-size:14.5px;padding:13px 6px}
   footer .foot-social a{min-height:44px}
 }
-.filter-toggle,.filter-label,.filter-clear,.filter-done,.tas-short,.call-txt,.photos-link{display:none}
+.filter-toggle,.filter-label,.filter-clear,.filter-done,.tas-short,.call-txt{display:none}
+.photos-link{display:inline-flex;width:100%;min-height:52px;font-size:16px;border-radius:14px;justify-content:center}
+.bc-tag{display:inline-block;padding:3px 10px;border-radius:999px;font-size:12.5px;font-weight:900;margin:2px 0 6px}
+.bc-tag.ok{background:#e2f2e7;color:#0c7a3e}.bc-tag.orient{background:#fdf0d5;color:#8a5a00}
+.hero-cuota{margin:14px 0 0}.hero-cuota .btn{min-height:52px;font-size:16.5px;border-radius:14px}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 /* ---- móvil y tablet sencillos, sin tanto botón (14/12/2026) ----
@@ -710,6 +714,14 @@ footer .wrap{border-top:1px solid var(--line);padding-top:18px}
 .bc-chips{display:flex;flex-wrap:wrap;gap:8px}
 .bc-chip{border:1.5px solid var(--line);background:var(--chip);color:var(--ink);border-radius:999px;padding:9px 14px;font-weight:800;cursor:pointer;min-height:44px}
 .bc-chip[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.sim-ficha{border:1.5px solid var(--line);border-radius:16px;padding:14px;margin-top:14px;background:var(--surface)}
+.sim-ficha h4{margin:0 0 4px;font-size:16px}
+.sim-ficha p{margin:6px 0;color:var(--muted);font-size:14px}
+.sim-ficha .sim-cuota{font-size:26px;font-weight:900;color:var(--ink)}
+.sim-ficha label{display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:14px}
+.sim-ficha select,.sim-ficha input[type=number]{padding:10px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);width:100%}
+.sim-ficha .sim-check{flex-direction:row;align-items:center;gap:10px;font-size:15px}
+.sim-ficha .sim-check input{width:22px;height:22px;flex:0 0 auto}
 .bc-results{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-top:14px}
 .bc-result{border:1px solid var(--line);border-radius:16px;padding:16px;background:var(--surface)}
 .bc-result h4{margin:0 0 6px;font-size:16px}
@@ -783,6 +795,7 @@ footer .wrap{border-top:1px solid var(--line);padding-top:18px}
       <input id="q" type="search" placeholder="Busca: Captur, GLP, color o referencia…" aria-label="Buscar coche por modelo, color o referencia" autocomplete="off">
       <button type="submit">Buscar</button>
     </form>
+    <p class="hero-cuota"><a class="btn" href="#busca-por-cuota">Buscar por cuota, sin registrarte</a></p>
     <p class="updated" id="updated"></p>
   </div>
 </section>
@@ -906,7 +919,7 @@ footer .wrap{border-top:1px solid var(--line);padding-top:18px}
         <div class="tag">Precio Preference</div>
         <h3>Compra flexible</h3>
         <p>El precio más bajo de los tres, y no funciona como un crédito normal: pagas una entrada, cuotas reducidas durante 24, 36 o 48 meses y dejas una última cuota, el valor futuro garantizado, para el final.</p>
-        <ul><li>La cuota es baja porque no pagas todo el coche mes a mes</li><li>Al final decides: lo devuelves, lo cambias por otro o te lo quedas pagando (o refinanciando) esa cuota final</li><li>El valor futuro depende del plazo y de los km al año que contrates (10.000 o 15.000) y se fija por contrato desde el primer día</li><li>Cuota de ejemplo con protección de pagos incluida</li><li>En seminuevos, seguro a todo riesgo con franquicia gratis durante 1 año</li><li>Para simular tu cuota con tu entrada y tu plazo, regístrate con tu correo en la ficha de cada coche</li></ul>
+        <ul><li>La cuota es baja porque no pagas todo el coche mes a mes</li><li>Al final decides: lo devuelves, lo cambias por otro o te lo quedas pagando (o refinanciando) esa cuota final</li><li>El valor futuro depende del plazo y de los km al año que contrates (10.000 o 15.000) y se fija por contrato desde el primer día</li><li>Cuota de ejemplo con protección de pagos incluida</li><li>En seminuevos, seguro a todo riesgo con franquicia gratis durante 1 año</li><li>Busca por tu cuota mensual y tu entrada en «Buscar por cuota», sin registrarte</li></ul>
       </article>
     </div>
     <div class="pay-card" style="margin-top:14px">
@@ -937,7 +950,7 @@ footer .wrap{border-top:1px solid var(--line);padding-top:18px}
 
   <section class="pay" id="busca-por-cuota" aria-labelledby="bc-title">
     <h2 id="bc-title">Busca por cuota</h2>
-    <p class="sub">Dinos tu cuota máxima al mes y te enseñamos los coches que encajan, en Preference, financiación normal o ambas. El cálculo se hace en nuestro servidor con tu sesión registrada del simulador; la cuota final exacta de Preference la ves al simular en la ficha de cada coche.</p>
+    <p class="sub">Sin registrarte: dinos tu cuota al mes (por ejemplo, 200 €/mes) y tu entrada (sin entrada, 1.000 €, 2.000 € u otra cantidad) y te enseñamos los coches reales del listado que encajan o se acercan, en Preference, financiación normal o ambas. Cada resultado dice si la cuota está verificada o es una simulación orientativa.</p>
     <div class="pay-card" style="margin-top:16px">
       <div class="tag">Tu cuota, tu entrada</div>
       <h3>¿Cuánto quieres pagar al mes?</h3>
@@ -950,7 +963,7 @@ footer .wrap{border-top:1px solid var(--line);padding-top:18px}
           </select>
         </label>
         <label>Cuota máxima (€/mes)
-          <input id="bc-cuota-max" type="number" min="50" max="3000" step="10" value="250" inputmode="numeric">
+          <input id="bc-cuota-max" type="number" min="50" max="3000" step="10" value="200" inputmode="numeric">
         </label>
         <label>Plazo Preference
           <select id="bc-plazo-pref"><option value="24">24 meses</option><option value="36" selected>36 meses</option><option value="48">48 meses</option></select>
@@ -964,10 +977,10 @@ footer .wrap{border-top:1px solid var(--line);padding-top:18px}
       </div>
       <p style="font-weight:700;margin:10px 0 6px">Entrada</p>
       <div class="bc-chips" id="bc-entrada-chips" role="group" aria-label="Entrada">
-        <button type="button" class="bc-chip" data-entrada="0" aria-pressed="false">Sin entrada</button>
+        <button type="button" class="bc-chip" data-entrada="0" aria-pressed="true">Sin entrada</button>
         <button type="button" class="bc-chip" data-entrada="1000" aria-pressed="false">1.000 €</button>
         <button type="button" class="bc-chip" data-entrada="2000" aria-pressed="false">2.000 €</button>
-        <button type="button" class="bc-chip" data-entrada="3000" aria-pressed="true">3.000 €</button>
+        <button type="button" class="bc-chip" data-entrada="3000" aria-pressed="false">3.000 €</button>
         <button type="button" class="bc-chip" data-entrada="otra" aria-pressed="false">Otra cantidad</button>
       </div>
       <div class="bc-grid" id="bc-otra-wrap" hidden>
@@ -978,7 +991,29 @@ footer .wrap{border-top:1px solid var(--line);padding-top:18px}
       <button type="button" class="btn" id="bc-buscar" style="margin-top:14px">Buscar coches por mi cuota</button>
       <p id="bc-msg" role="status"></p>
       <div class="bc-results" id="bc-resultados"></div>
-      <p class="sub" style="margin-top:12px">Cuotas orientativas con protección de pagos incluida, sujetas a aprobación de la financiera. En Preference hay cuota final al terminar el plazo; su importe exacto se ve simulando en la ficha del coche. Financiación mínima 6.000 €.</p>
+      <p class="sub" style="margin-top:12px">Protección de pagos incluida y financiación mínima de 6.000 €, sujetas a aprobación de la financiera. <b>Comisión de apertura aparte</b>, separada de la cuota y del precio: su importe exacto se confirma antes de firmar. En Preference hay cuota final al terminar el plazo. Las cuotas «verificadas» salen de condiciones comprobadas; las de «simulación orientativa» son una estimación, sin promesa de financiación ni cuota cerrada.</p>
+    </div>
+  </section>
+
+
+  <section class="pay" id="novedades" aria-labelledby="nov-title">
+    <h2 id="nov-title">Avísame si entra un coche para mí</h2>
+    <p class="sub">Voluntario: déjanos tu correo y qué buscas, y te avisamos si entra un coche que encaje o hay novedades. Sin spam y con baja fácil; ningún aviso se envía sin revisarlo antes.</p>
+    <div class="pay-card" style="margin-top:16px">
+      <div class="bc-grid">
+        <label>Tu correo
+          <input id="nov-correo" type="email" autocomplete="email" placeholder="tu@correo.es">
+        </label>
+        <label>Qué buscas (modelo, cuota o presupuesto)
+          <input id="nov-busca" type="text" placeholder="Ej.: Captur GLP, unos 200 €/mes">
+        </label>
+      </div>
+      <label style="display:flex;gap:.5rem;align-items:flex-start;margin:.6rem 0">
+        <input id="nov-consent" type="checkbox" style="margin-top:.2rem">
+        <span>Quiero recibir avisos de coches que encajen con lo que busco y de novedades. Puedo darme de baja cuando quiera.</span>
+      </label>
+      <button type="button" class="btn" id="nov-enviar">Quiero que me aviséis</button>
+      <p id="nov-msg" role="status" style="font-weight:700;margin-top:10px"></p>
     </div>
   </section>
 
@@ -1044,7 +1079,7 @@ footer .wrap{border-top:1px solid var(--line);padding-top:18px}
           <li>Al final tú decides: <b>lo devuelves, lo cambias por otro o te lo quedas</b> pagando (o refinanciando) esa cuota final.</li>
           <li>Si te pasas de los kilómetros contratados o el coche vuelve con daños, hay ajustes previstos en el contrato: pregúntame antes y te lo dejo claro.</li>
         </ul>
-        <p>¿Para quién encaja? Si te gusta estrenar coche cada 2 o 3 años y no quieres sorpresas con su valor al venderlo. Si prefieres quedártelo muchos años, compáralo con la financiación normal: en la ficha de cada coche puedes registrarte para simular tu cuota.</p>
+        <p>¿Para quién encaja? Si te gusta estrenar coche cada 2 o 3 años y no quieres sorpresas con su valor al venderlo. Si prefieres quedártelo muchos años, compáralo con la financiación normal en «Buscar por cuota», sin registrarte.</p>
         <a class="blog-cta" href="#grid">Ver coches con precio Preference <span>→</span></a>
       </article>
       <article class="blog-card" id="blog-financiacion-eco">
@@ -1192,92 +1227,46 @@ footer .wrap{border-top:1px solid var(--line);padding-top:18px}
     <h2 id="d-title"></h2>
     <span class="refcode" id="d-ref"></span>
   </div>
-  <div class="view-tabs" role="group" aria-label="Ficha o registro para simular la cuota">
-    <button type="button" id="view-ficha-btn" aria-pressed="true">Ver ficha</button>
-    <button type="button" id="view-sim-btn" aria-pressed="false">Simular cuota</button>
-  </div>
   <div class="modal-body">
     <div class="view-pane" id="view-ficha">
-    <a class="btn photos-link" id="d-morephotos-2" target="_blank" rel="noopener">Ver más fotos ↗</a>
+    <a class="btn photos-link" id="d-morephotos-2" target="_blank" rel="noopener">Ver fotos ↗</a>
     <div class="estado-grande ok" id="d-estado"></div>
     <div class="kv" id="d-kv"></div>
     <div class="price-box">
       <h3>Precios según forma de pago</h3>
       <div class="prices" style="border:0;padding:0;margin:0" id="d-prices"></div>
       <div id="d-price-extra"></div>
+      <div class="sim-ficha" id="d-sim" hidden>
+        <h4>Simula tu cuota</h4>
+        <p>Cuota calculada en servidor. Protección de pagos incluida, puedes quitarla.</p>
+        <div class="bc-grid">
+          <label>Modalidad
+            <select id="sim-modalidad">
+              <option value="preference">Preference</option>
+              <option value="credito">Financiación normal</option>
+            </select>
+          </label>
+          <label>Entrada (€)
+            <input id="sim-entrada" type="number" min="0" step="100" value="0" inputmode="numeric">
+          </label>
+          <label>Plazo
+            <select id="sim-plazo"></select>
+          </label>
+          <label id="sim-km-wrap">Kilómetros al año
+            <select id="sim-km"><option value="10000" selected>10.000 km/año</option><option value="15000">15.000 km/año</option></select>
+          </label>
+        </div>
+        <div id="sim-garantia"></div>
+        <label class="sim-check" style="margin-top:10px"><input type="checkbox" id="sim-proteccion" checked> Protección de pagos incluida</label>
+        <button type="button" class="btn" id="sim-calcular" style="margin-top:12px">Calcular mi cuota</button>
+        <p id="sim-msg" role="status"></p>
+        <div id="sim-resultado"></div>
+      </div>
     </div>
     <div class="explain" id="d-explain"></div>
     <div class="gar-box"><p id="d-gar"></p></div>
     <div class="similares" id="d-similares"></div>
     <div class="trade-cta"><div><b>¿Tienes coche para entregar?</b><p>Te lo taso por WhatsApp y lo descontamos de este coche.</p></div><div class="trade-btns"><button class="btn wa" id="d-tasacion" type="button">Tasamos tu coche</button><button class="btn js-share" type="button">Compartir ficha</button></div></div>
-    </div>
-    <div class="view-pane" id="view-sim" hidden>
-    <div class="calc" id="d-calc">
-      <h3 style="margin:0" id="sim-title">Regístrate para simular tu cuota</h3>
-      <p class="calc-sub">Simula este coche con tu entrada y tu plazo: Preference a 24, 36 o 48 meses con 10.000 o 15.000 km/año, o financiación normal. Solo necesitas tu correo, sin contraseña.</p>
-      <div id="reg-step-form">
-        <div class="calc-grid">
-          <label>Nombre
-            <input id="r-nombre" type="text" autocomplete="given-name" placeholder="Tu nombre">
-          </label>
-          <label>Apellidos
-            <input id="r-apellidos" type="text" autocomplete="family-name" placeholder="Tus apellidos">
-          </label>
-          <label>Móvil
-            <input id="r-movil" type="tel" autocomplete="tel" placeholder="Tu móvil">
-          </label>
-          <label>Correo
-            <input id="r-correo" type="email" autocomplete="email" placeholder="tu@correo.es">
-          </label>
-        </div>
-        <label style="display:flex;gap:.5rem;align-items:flex-start;margin:.6rem 0">
-          <input id="r-difusion" type="checkbox" style="margin-top:.2rem">
-          <span>Quiero recibir por correo coches parecidos y bajadas de precio. Opcional, puedes darte de baja cuando quieras.</span>
-        </label>
-        <p class="note">Tus datos los usa solo José Godoy para contactarte sobre el coche que simules. Sin spam y sin cederlos a terceros. <b>Importante:</b> el correo con el código puede llegar a la carpeta de <b>spam</b> o correo no deseado; si no lo ves en la bandeja de entrada, revisa ahí.</p>
-        <button type="button" class="btn sim" id="r-pedir">Enviarme el código por correo</button>
-      </div>
-      <div id="reg-step-code" hidden>
-        <p class="note" id="r-code-msg"></p>
-        <div class="calc-grid">
-          <label>Código de 6 cifras
-            <input id="r-codigo" type="text" inputmode="numeric" autocomplete="one-time-code" placeholder="123456" maxlength="6">
-          </label>
-        </div>
-        <button type="button" class="btn sim" id="r-verificar">Confirmar código y simular</button>
-        <button type="button" class="btn" id="r-volver">Cambiar mis datos</button>
-      </div>
-      <div id="sim-step" hidden>
-        <p class="note" id="sim-hola"></p>
-        <div class="calc-grid">
-          <label>Forma de pago
-            <select id="s-tipo"></select>
-          </label>
-          <label>Entrada (€)
-            <input id="s-entrada" type="number" min="0" step="500" value="2500">
-          </label>
-          <label>Plazo
-            <select id="s-plazo"></select>
-          </label>
-          <label id="s-km-wrap">Kilómetros al año
-            <select id="s-km">
-              <option value="10000">10.000 km/año</option>
-              <option value="15000">15.000 km/año</option>
-            </select>
-          </label>
-        </div>
-        <label style="display:flex;gap:.5rem;align-items:center;margin:.6rem 0;justify-content:flex-start;width:fit-content">
-          <input id="s-proteccion" style="width:22px;height:22px;flex:0 0 auto;margin:0" type="checkbox" checked>
-          <span>Protección de pagos incluida</span>
-        </label>
-        <button type="button" class="btn sim" id="s-simular">Simular mi cuota</button>
-        <div id="s-resultado" role="status" style="margin:.8rem 0"></div>
-        <a class="btn wa" id="s-wa" target="_blank" rel="noopener" hidden>Enviar esta cuota a José por WhatsApp</a>
-      </div>
-      <p class="note" id="r-error" role="alert" style="color:#b00020"></p>
-      <p class="note" id="c-note"></p>
-      <a class="btn wa" id="c-wa" target="_blank" rel="noopener">Pedir mi cuota por WhatsApp</a>
-    </div>
     </div>
     <div class="modal-actions">
       <a class="btn" id="d-morephotos" target="_blank" rel="noopener">Pedir más fotos</a>
@@ -1294,7 +1283,7 @@ footer .wrap{border-top:1px solid var(--line);padding-top:18px}
 
 <footer>
   <div class="wrap">
-    <p>Precios con IVA incluido donde aplica, sujetos a disponibilidad: el listado se actualiza a diario y un coche puede venderse o reservarse en cualquier momento. Los precios financiado y Preference requieren financiación aprobada. En Preference, el valor futuro garantizado exacto se fija en contrato según plazo y kilómetros contratados. Las condiciones concretas se confirman en el concesionario antes de firmar. El botón «Ver más fotos» abre la galería de fotos del coche. Las fotos marcadas como «foto orientativa · pide más fotografías» son del mismo modelo y color, pero no del coche exacto: en su ficha, pide más fotografías por WhatsApp y te las mando al momento. Los ejemplos de cuota llevan la protección de pagos incluida; en seminuevos, el seguro a todo riesgo con franquicia es gratis durante 1 año. Para simular la cuota de una matrícula concreta, regístrate con tu correo: José Godoy usa tus datos solo para contactarte sobre ese coche. La garantía de cada coche es la indicada en su ficha: en los Renault señalados, 4 años desde la matriculación (mínimo 1 año), ampliable 3 años más como opción sobre lo que quede; en Dacia, 7 años desde la matriculación con los mantenimientos en el servicio oficial; en el resto, la de su ficha, con un mínimo de 1 año por ley. El Twizy es nuevo, con garantía de fábrica. Kilómetros y equipamiento según ficha de cada vehículo; consúltame cualquier detalle y te lo confirmo sobre el coche.</p>
+    <p>Precios con IVA incluido donde aplica, sujetos a disponibilidad: el listado se actualiza a diario y un coche puede venderse o reservarse en cualquier momento. Los precios financiado y Preference requieren financiación aprobada. En Preference, el valor futuro garantizado exacto se fija en contrato según plazo y kilómetros contratados. Las condiciones concretas se confirman en el concesionario antes de firmar. El botón «Ver fotos» de cada ficha abre la galería de fotos del coche. Las fotos marcadas como «foto orientativa · pide más fotografías» son del mismo modelo y color, pero no del coche exacto: en su ficha, pide más fotografías por WhatsApp y te las mando al momento. Los ejemplos de cuota llevan la protección de pagos incluida; en seminuevos, el seguro a todo riesgo con franquicia es gratis durante 1 año. En «Buscar por cuota» ves, sin registrarte, los coches que encajan con tu cuota y tu entrada: las cuotas marcadas como verificadas salen de condiciones comprobadas y las marcadas como simulación orientativa no prometen financiación ni dan la cuota por cerrada. La comisión de apertura va aparte, separada de la cuota y del precio, y su importe exacto se confirma antes de firmar. La garantía de cada coche es la indicada en su ficha: en los Renault señalados, 4 años desde la matriculación (mínimo 1 año), ampliable 3 años más como opción sobre lo que quede; en Dacia, 7 años desde la matriculación con los mantenimientos en el servicio oficial; en el resto, la de su ficha, con un mínimo de 1 año por ley. El Twizy es nuevo, con garantía de fábrica. Kilómetros y equipamiento según ficha de cada vehículo; consúltame cualquier detalle y te lo confirmo sobre el coche.</p>
     <p class="foot-seo">Coches Extremadura, tu concesionario oficial Renault y Dacia de ocasión en Badajoz. Coches de segunda mano y seminuevos en Extremadura: Renault Captur GLP, Clio híbrido, Dacia Sandero GLP y Duster de ocasión, con etiqueta ECO, financiación, compra flexible Preference y envío a domicilio en toda la península.</p>
     <p id="foot-updated"></p>
     <p class="foot-social">
@@ -1388,6 +1377,19 @@ var regDate = function(c){
   return new Date(p[0], p[1] - 1, p[2]);
 };
 var plusYears = function(d, y){ return new Date(d.getFullYear() + y, d.getMonth(), d.getDate()); };
+function garantiaHasta(c){
+  var reg = regDate(c);
+  var anos = c.brand === "Dacia" ? 7 : (c.origin === "B.B." ? 4 : 3);
+  var hasta = plusYears(reg, anos);
+  var minimo = plusYears(new Date(), 1);
+  return hasta >= minimo ? hasta : minimo;
+}
+function leQuedaTxt(hasta){
+  var meses = Math.max(0, Math.round((hasta - new Date()) / (30.44 * 24 * 3600 * 1000)));
+  var a = Math.floor(meses / 12), m = meses % 12;
+  if (!a) return m + (m === 1 ? " mes" : " meses");
+  return a + (a === 1 ? " año" : " años") + (m ? " y " + m + (m === 1 ? " mes" : " meses") : "");
+}
 function garInfo(c){
   /* Garantía en una línea, calculada desde la matriculación:
      Renault B.B. 4 años, resto de Renault 3 años (mínimo 1 año en ambos,
@@ -1399,8 +1401,8 @@ function garInfo(c){
   if (c.brand === "Dacia"){
     var hastaD = plusYears(reg, 7);
     if (hastaD >= plusYears(new Date(), 1))
-      return { short:"Garantía Dacia 7 años · hasta " + fmtDate(hastaD),
-               long:"Garantía oficial Dacia hasta el " + fmtDate(hastaD) + " (7 años desde la matriculación, con los mantenimientos en el servicio oficial)." };
+      return { short:"Le queda de garantía " + leQuedaTxt(hastaD) + " · hasta " + fmtDate(hastaD),
+               long:"Le queda de garantía " + leQuedaTxt(hastaD) + ", hasta el " + fmtDate(hastaD) + " (7 años desde la matriculación, con los mantenimientos en el servicio oficial). No hace falta extensión." };
     return { short:"Garantía Dacia mínima 1 año",
              long:"Garantía oficial Dacia con un mínimo de 1 año desde la compra (7 años desde la matriculación, con los mantenimientos en el servicio oficial)." };
   }
@@ -1468,7 +1470,7 @@ function priceExtraHtml(c){
   if (isSeminuevo(c))
     out += '<p class="price-ins">Con seguro a todo riesgo con franquicia.</p>';
   if (c.pref || c.fin)
-    out += '<button type="button" class="btn sim" id="d-sim-btn">Regístrate para simular tu cuota</button>';
+    out += '<a class="btn sim" href="#busca-por-cuota" id="d-cuota-btn">Buscar por cuota, sin registrarte</a>';
   return out;
 }
 /* Estado en el listado: vtas = disponible en ventas, demo = vehículo de
@@ -1536,11 +1538,11 @@ function cuotaLine(c){
     '<b>ahórrate ' + eur(Math.round(info.net)) + '</b> frente al contado.' +
     freeInsLine(c) + '</span></div>';
   if (c.pref) return '<div class="cuota-line alt"><span>Preference <b>' + eur(c.pref) +
-    '</b>. <b>Regístrate para simular tu cuota</b> con tu entrada y tu plazo.' +
+    '</b>. <b>Busca por tu cuota</b> con tu entrada, sin registrarte.' +
     freeInsLine(c) + '</span></div>';
   if (c.fin) return '<div class="cuota-line alt"><span>Precio financiado <b>' + eur(c.fin) + '</b>' +
     (c.fin === c.contado ? ', igual que al contado.' : '.') +
-    ' <b>Regístrate para simular tu cuota</b>.' + freeInsLine(c) + '</span></div>';
+    ' <b>Busca por tu cuota</b>, sin registrarte.' + freeInsLine(c) + '</span></div>';
   if (c.prevContado && c.prevContado > c.contado)
     return '<div class="cuota-line alt"><span><b>Bajada de precio:</b> antes ' +
       eur(c.prevContado) + ', ahora <b>' + eur(c.contado) + ' al contado</b>.' +
@@ -1588,11 +1590,10 @@ function card(c, i, eager){
       cuotaLine(c) +
       '<div class="actions">' +
         (c.photos
-          ? '<a class="btn" href="' + esc(c.photos) + '" target="_blank" rel="noopener">Ver más fotos ↗</a>'
+          ? '<a class="btn" href="' + esc(c.photos) + '" target="_blank" rel="noopener">Ver fotos ↗</a>'
           : '<button class="btn" data-detail="' + i + '">Pedir más fotos</button>') +
         '<a class="btn wa" href="' + waLink(c) + '" target="_blank" rel="noopener">WhatsApp</a>' +
-        '<button class="btn detail' + ((c.fin || c.pref) ? "" : " solo") + '" data-detail="' + i + '">Ver ficha</button>' +
-        ((c.fin || c.pref) ? '<button class="btn sim" data-sim="' + i + '">Simular cuota</button>' : "") +
+        '<button class="btn detail solo" data-detail="' + i + '">Ver ficha</button>' +
       "</div>" +
     "</div></article>";
 }
@@ -1823,44 +1824,12 @@ if (window.ResizeObserver){
 }
 syncTopbar();
 var current = null;
-function setupRegistro(c){
-  var e = EJEMPLOS[c.ref];
-  var nota = "";
-  if (e && e.p) nota = "Ejemplo: " + (e.p.e ? "entrada " + eur(e.p.e) : "sin entrada") +
-    " · " + e.p.n + " cuotas de " + eur2(e.p.q) + "/mes · cuota final " + eur(e.p.f) + ".";
-  else if (e && e.m) nota = "Ejemplo: entrada " + eur(e.m.d) + " · 36 cuotas de " + eur2(e.m.q) + "/mes.";
-  else if (c.pref || c.fin) nota = "Regístrate para simular tu cuota con tu entrada y tu plazo.";
-  document.getElementById("c-note").textContent = nota;
-  document.getElementById("c-wa").href =
-    waLink(c, "Quiero simular mi cuota para este coche. ¿Me la preparas con mi entrada y mi plazo?");
-  var tipos = "";
-  if (c.pref) tipos += '<option value="preference">Preference · compra flexible (' + eur(c.pref) + ')</option>';
-  if (c.fin) tipos += '<option value="credito">Financiación normal (' + eur(c.fin) + ')</option>';
-  document.getElementById("s-tipo").innerHTML = tipos;
-  document.getElementById("s-resultado").innerHTML = "";
-  document.getElementById("s-wa").hidden = true;
-  simError("");
-  simPlazos();
-  simMostrarPaso();
-}
 var bannerWanted = false;
 function setView(view){
-  var simOk = !!(current && (current.pref || current.fin));
-  if (view === "sim" && !simOk) view = "ficha";
-  document.getElementById("view-ficha").hidden = view !== "ficha";
-  document.getElementById("view-sim").hidden = view !== "sim";
-  document.getElementById("view-ficha-btn").setAttribute("aria-pressed", view === "ficha" ? "true" : "false");
-  var simBtn = document.getElementById("view-sim-btn");
-  simBtn.setAttribute("aria-pressed", view === "sim" ? "true" : "false");
-  simBtn.disabled = !simOk;
-  simBtn.hidden = !simOk;
-  simBtn.parentNode.style.gridTemplateColumns = simOk ? "" : "1fr";
-  detailPage.classList.toggle("sim-view", view === "sim");
-  document.getElementById("d-photobanner").hidden = !(view === "ficha" && bannerWanted);
-  try { history.replaceState(null, "", "#" + current.ref + (view === "sim" ? "-simula" : "")); } catch (err) {}
+  document.getElementById("view-ficha").hidden = false;
+  document.getElementById("d-photobanner").hidden = !bannerWanted;
+  try { history.replaceState(null, "", "#" + current.ref); } catch (err) {}
 }
-document.getElementById("view-ficha-btn").addEventListener("click", function(){ setView("ficha"); showDetailTop(); });
-document.getElementById("view-sim-btn").addEventListener("click", function(){ setView("sim"); showDetailTop(); });
 
 /* ---- Ficha explicada coche a coche ----
    Cada ficha se construye con los datos de ese coche concreto: tipo de coche,
@@ -2549,8 +2518,8 @@ function explainHtml(c){
   }
   estado += c.photos
     ? (c.orient
-        ? " La foto principal es orientativa, del mismo modelo y color, porque las fotos reales están en preparación: en «Ver más fotos» tienes la galería de este coche."
-        : " En «Ver más fotos» tienes la galería de fotos reales de este coche.")
+        ? " La foto principal es orientativa, del mismo modelo y color, porque las fotos reales están en preparación: en «Ver fotos» tienes la galería de este coche."
+        : " En «Ver fotos» tienes la galería de fotos reales de este coche.")
     : (c.orient
         ? " Las fotos reales están en preparación y la foto principal es orientativa, del mismo modelo y color: pídelas por WhatsApp y te las mando al momento."
         : " La foto principal es la real de este coche: pídelas por WhatsApp si quieres ver más fotografías.");
@@ -2732,10 +2701,7 @@ function openDetail(c, view, push, preset6000){
   document.getElementById("d-explain").innerHTML = explainHtml(c);
   document.getElementById("d-prices").innerHTML = priceRows(c);
   document.getElementById("d-price-extra").innerHTML = priceExtraHtml(c);
-  var minBtn = document.getElementById("d-sim-btn");
-  if (minBtn) minBtn.addEventListener("click", function(){
-    setView("sim"); showDetailTop();
-  });
+  if (typeof simPreparar === "function") simPreparar(c);
   var banner = document.getElementById("d-photobanner");
   var bBtn = document.getElementById("d-photobanner-btn");
   if (!c.photos && c.orient){
@@ -2757,29 +2723,27 @@ function openDetail(c, view, push, preset6000){
     document.getElementById("d-photobanner-title").textContent = "Mira las fotos reales de este coche";
     document.getElementById("d-photobanner-txt").textContent =
       "La foto principal es orientativa, del mismo modelo y color. En la galería tienes las fotografías reales de este coche.";
-    bBtn.textContent = "Ver más fotos ↗";
+    bBtn.textContent = "Ver fotos ↗";
     bBtn.href = c.photos;
   } else {
     bannerWanted = false;
   }
   var mp = document.getElementById("d-morephotos");
   var mp2 = document.getElementById("d-morephotos-2");
-  if (c.photos){ mp.href = c.photos; mp.textContent = "Ver más fotos ↗"; }
+  if (c.photos){ mp.href = c.photos; mp.textContent = "Ver fotos ↗"; }
   else { mp.href = waLink(c, "¿Me mandas más fotografías de este coche, por favor?"); mp.textContent = "Pedir más fotos"; }
   if (mp2){ mp2.href = mp.href; mp2.textContent = mp.textContent; }
   document.getElementById("d-wa").href = waLink(c);
-  document.getElementById("d-calc").style.display = (c.pref || c.fin) ? "" : "none";
-  if (c.pref || c.fin) setupRegistro(c);
   detailOpen = true;
   Array.prototype.forEach.call(listingParts, function(el){ el.hidden = true; });
   detailPage.hidden = false;
   document.title = seoTitle(c);
   setDetailMeta(c);
   if (push){
-    try { history.pushState(null, "", "#" + c.ref + (view === "sim" ? "-simula" : "")); detailPushed = true; }
+    try { history.pushState(null, "", "#" + c.ref); detailPushed = true; }
     catch (err) { detailPushed = false; }
   }
-  setView(view || "ficha");
+  setView("ficha");
   fixBlankTargets(detailPage);
   showDetailTop();
   requestAnimationFrame(function(){ if (detailOpen) showDetailTop(); });
@@ -2795,8 +2759,7 @@ function closeDetail(push){
   detailPushed = false;
   detailOpen = false;
   detailPage.hidden = true;
-  detailPage.classList.remove("sim-view");
-  Array.prototype.forEach.call(listingParts, function(el){ el.hidden = false; });
+    Array.prototype.forEach.call(listingParts, function(el){ el.hidden = false; });
   document.title = listingTitle;
   restoreMeta();
   if (push){
@@ -2806,14 +2769,13 @@ function closeDetail(push){
 }
 function routeFromHash(){
   var raw = (location.hash || "").replace("#", "");
-  var wantSim = /-simula$/.test(raw);
   var ref = raw.replace(/-simula$/, "");
   for (var i = 0; i < CARS.length; i++){
     if (CARS[i].ref === ref){
       if (detailOpen && current && current.ref === ref){
-        setView(wantSim ? "sim" : "ficha"); /* ya está abierta: no recargar ni saltar */
+        setView("ficha"); /* ya está abierta: no recargar ni saltar */
       } else {
-        openDetail(CARS[i], wantSim ? "sim" : "ficha", false);
+        openDetail(CARS[i], "ficha", false);
       }
       return;
     }
@@ -2822,8 +2784,6 @@ function routeFromHash(){
   /* anclas normales (#grid, #blog, #formas-de-pago): no tocar nada */
 }
 grid.addEventListener("click", function(e){
-  var simBtn = e.target.closest("[data-sim]");
-  if (simBtn){ openDetail(CARS[+simBtn.getAttribute("data-sim")], "sim", true); return; }
   var btn = e.target.closest("[data-detail]");
   if (btn){ openDetail(CARS[+btn.getAttribute("data-detail")], "ficha", true); return; }
   if (e.target.closest("a,button,select,input")) return;
@@ -2873,7 +2833,7 @@ window.addEventListener("popstate", routeFromHash);
     var exBox = document.querySelector(".min6000-example");
     if (exBox) exBox.hidden = true;
     var fine = document.querySelector(".min6000 .fine");
-    if (fine) fine.textContent = "Regístrate en la ficha de cada coche para simular tu cuota con tu entrada y tu plazo.";
+    if (fine) fine.textContent = "Busca por tu cuota y tu entrada, sin registrarte, en «Buscar por cuota».";
     return;
   }
   var maxDiff = Math.max.apply(null, withInfo.map(function(c){ return c.contado - c.fin; }));
@@ -2992,104 +2952,161 @@ document.querySelectorAll("[data-q]").forEach(function(btn){
     document.getElementById("listado").scrollIntoView({ behavior:"smooth" });
   });
 });
-/* ---- Registro y simulador (cálculo en servidor Apps Script; sin baremos en la web) ---- */
+/* ---- API servidor (buscador por cuota y novedades; sin baremos en la web) ---- */
 var SIM_API_URL = "https://script.google.com/macros/s/AKfycbxyC53wFuz1p6jg5rtU-Yl_OjKIiug_Me8bwbYmFdOK6WSmLNd3J2voJLCLtshVSnGK/exec";
-var simCorreo = "";
 function simToken(){ try { return localStorage.getItem("ce_sim_token") || ""; } catch(e){ return ""; } }
-function simError(msg){ document.getElementById("r-error").textContent = msg || ""; }
+function anonId(){
+  try {
+    var a = localStorage.getItem("ce_anon_id");
+    if (!a){ a = "a" + Math.random().toString(36).slice(2, 14) + Date.now().toString(36);
+      localStorage.setItem("ce_anon_id", a); }
+    return a;
+  } catch(e){ return ""; }
+}
 function simApi(datos){
-  if (!SIM_API_URL) return Promise.reject(new Error("El registro se está activando. Mientras tanto, pídele tu cuota exacta a José Godoy por WhatsApp."));
   return fetch(SIM_API_URL, {method:"POST", headers:{"Content-Type":"text/plain;charset=utf-8"},
     body: JSON.stringify(datos)}).then(function(r){ return r.json(); });
 }
-function simPlazos(){
-  var tipo = document.getElementById("s-tipo").value;
-  var plazos = tipo === "preference" ? [24,36,48] : [36,48,60,72,84,96,108,120];
-  var sel = document.getElementById("s-plazo");
-  sel.innerHTML = plazos.map(function(n){
-    return '<option value="' + n + '"' + (n === 36 ? " selected" : "") + '>' + n + ' meses</option>';
-  }).join("");
-  document.getElementById("s-km-wrap").hidden = tipo !== "preference";
-}
-function simMostrarPaso(){
-  var registrado = !!simToken();
-  document.getElementById("reg-step-form").hidden = registrado;
-  document.getElementById("reg-step-code").hidden = true;
-  document.getElementById("sim-step").hidden = !registrado;
-  document.getElementById("sim-title").textContent = registrado ? "Simula tu cuota" : "Regístrate para simular tu cuota";
-  var nombre = "";
-  try { nombre = localStorage.getItem("ce_sim_nombre") || ""; } catch(e){}
-  document.getElementById("sim-hola").textContent = registrado ?
-    ("Hola" + (nombre ? ", " + nombre : "") + ". Elige entrada y plazo y te calculo la cuota de este coche.") : "";
-}
-document.getElementById("r-pedir").addEventListener("click", function(){
-  simError("");
-  var datos = {accion:"pedirCodigo",
-    nombre: document.getElementById("r-nombre").value,
-    apellidos: document.getElementById("r-apellidos").value,
-    movil: document.getElementById("r-movil").value,
-    correo: document.getElementById("r-correo").value,
-    difusion: document.getElementById("r-difusion").checked};
-  simCorreo = datos.correo;
-  var btn = this; btn.disabled = true;
-  simApi(datos).then(function(res){
-    btn.disabled = false;
-    if (!res.ok) { simError(res.error); return; }
-    document.getElementById("reg-step-form").hidden = true;
-    document.getElementById("reg-step-code").hidden = false;
-    document.getElementById("r-code-msg").textContent = res.mensaje + " Si no lo ves en tu bandeja de entrada, revisa la carpeta de spam o correo no deseado, porque a veces llega ahí. Escríbelo aquí:";
-    document.getElementById("r-codigo").focus();
-  }).catch(function(err){ btn.disabled = false; simError(err.message); });
-});
-document.getElementById("r-volver").addEventListener("click", function(){ simError(""); simMostrarPaso(); });
-document.getElementById("r-verificar").addEventListener("click", function(){
-  simError("");
-  var btn = this; btn.disabled = true;
-  simApi({accion:"verificarCodigo", correo: simCorreo,
-    codigo: document.getElementById("r-codigo").value}).then(function(res){
-    btn.disabled = false;
-    if (!res.ok) { simError(res.error); return; }
-    try {
-      localStorage.setItem("ce_sim_token", res.token);
-      localStorage.setItem("ce_sim_nombre", res.nombre || "");
-    } catch(e){}
-    simMostrarPaso();
-  }).catch(function(err){ btn.disabled = false; simError(err.message); });
-});
-document.getElementById("s-tipo").addEventListener("change", simPlazos);
-document.getElementById("s-simular").addEventListener("click", function(){
-  if (!current) return;
-  simError("");
-  var btn = this; btn.disabled = true;
-  var datos = {accion:"simular", token: simToken(), ref: current.ref,
-    tipo: document.getElementById("s-tipo").value,
-    entrada: Number(document.getElementById("s-entrada").value) || 0,
-    plazo: Number(document.getElementById("s-plazo").value),
-    km: Number(document.getElementById("s-km").value),
-    proteccion: document.getElementById("s-proteccion").checked};
-  simApi(datos).then(function(res){
-    btn.disabled = false;
-    if (!res.ok) {
-      if (res.sesionCaducada) { try { localStorage.removeItem("ce_sim_token"); } catch(e){} simMostrarPaso(); }
-      simError(res.error); return;
-    }
-    var txt = "<b>" + eur2(res.cuota) + "/mes</b> · " + res.plazo + " cuotas · entrada " + eur(res.entrada) +
-      (res.tipo === "preference" ? " · " + res.km.toLocaleString("es-ES") + " km/año · cuota final " + eur(res.cuotaFinal) : "") +
-      " · protección de pagos " + (res.proteccion ? "incluida" : "no incluida") + ".";
-    document.getElementById("s-resultado").innerHTML = txt +
-      "<br>Cuota orientativa, sujeta a aprobación de la financiera. José te la confirma exacta sin compromiso.";
-    var wa = document.getElementById("s-wa");
-    wa.href = waLink(current, "He simulado mi cuota: " + eur2(res.cuota) + "/mes, " + res.plazo +
-      " meses, entrada " + eur(res.entrada) +
-      (res.tipo === "preference" ? ", cuota final " + eur(res.cuotaFinal) : "") +
-      ". ¿Me la confirmas?");
-    wa.hidden = false;
-  }).catch(function(err){ btn.disabled = false; simError(err.message); });
-});
 
+/* ---- Simulador de ficha con extensión de garantía (Jose 17/12/2026) ----
+   Dacia: no se ofrece extensión, se muestra cuánto le queda de garantía.
+   Renault Preference: interruptor de cobertura todo el plazo.
+   Renault normal: selector sin extensión / +1 / +2 / +3 años.
+   La cuota siempre la calcula el servidor; aquí no hay baremos. */
+var simExtAnios = 0;
+function simPlazos(){
+  var mod = document.getElementById("sim-modalidad").value;
+  var sel = document.getElementById("sim-plazo");
+  var opts = mod === "preference" ? [24,36,48] : [36,48,60,72];
+  var def = mod === "preference" ? 36 : 60;
+  sel.innerHTML = opts.map(function(n){
+    return '<option value="' + n + '"' + (n === def ? " selected" : "") + '>' + n + ' meses</option>';
+  }).join("");
+  document.getElementById("sim-km-wrap").hidden = mod !== "preference";
+}
+function simGarantiaHtml(){
+  var box = document.getElementById("sim-garantia");
+  simExtAnios = 0;
+  if (!current){ box.innerHTML = ""; return; }
+  var hasta = garantiaHasta(current);
+  if (current.brand === "Dacia"){
+    box.innerHTML = '<p><b>Le queda de garantía ' + leQuedaTxt(hasta) + ', hasta el ' +
+      fmtDate(hasta) + '</b> (7 años desde la matriculación, con los mantenimientos en el servicio oficial). No hace falta extensión.</p>';
+    return;
+  }
+  var ano = Number(String(current.reg || "").slice(0, 4)) || 0;
+  if (current.brand !== "Renault" || ano < 2022){
+    box.innerHTML = '<p>Garantía incluida hasta el ' + fmtDate(hasta) +
+      '. La extensión de este coche te la confirmo por WhatsApp.</p>';
+    return;
+  }
+  var mod = document.getElementById("sim-modalidad").value;
+  var plazo = Number(document.getElementById("sim-plazo").value) || 36;
+  if (mod === "preference"){
+    var finPref = new Date(); finPref.setMonth(finPref.getMonth() + plazo);
+    if (finPref <= hasta){
+      box.innerHTML = '<p><b>Cubierto de garantía durante todo el Preference</b> (garantía incluida hasta el ' +
+        fmtDate(hasta) + ').</p>';
+      return;
+    }
+    var hueco = Math.ceil((finPref - hasta) / (30.44 * 24 * 3600 * 1000));
+    var necesarios = Math.min(3, Math.ceil(hueco / 12));
+    simExtAnios = necesarios;
+    box.innerHTML = '<p>Garantía incluida hasta el ' + fmtDate(hasta) +
+      ' y tu Preference termina el ' + fmtDate(finPref) + '.</p>' +
+      '<label class="sim-check"><input type="checkbox" id="sim-ext-toggle"> ' +
+      '¿Quieres estar cubierto de garantía durante todo el Preference? (+' + necesarios +
+      (necesarios === 1 ? ' año' : ' años') + ' de extensión)</label>' +
+      '<p id="sim-ext-aviso">Sin extensión quedarían ' + hueco +
+      ' meses sin garantía (del ' + fmtDate(hasta) + ' al ' + fmtDate(finPref) + ').</p>';
+    document.getElementById("sim-ext-toggle").addEventListener("change", function(){
+      document.getElementById("sim-ext-aviso").textContent = this.checked
+        ? 'Con la extensión estarías cubierto hasta el ' + fmtDate(plusYears(hasta, necesarios)) + '.'
+        : 'Sin extensión quedarían ' + hueco + ' meses sin garantía (del ' + fmtDate(hasta) + ' al ' + fmtDate(finPref) + ').';
+    });
+    return;
+  }
+  box.innerHTML = '<p>Garantía incluida hasta el ' + fmtDate(hasta) + '.</p>' +
+    '<label>Extensión de garantía' +
+    '<select id="sim-ext-select">' +
+    '<option value="0" selected>Sin extensión</option>' +
+    '<option value="1">+1 año</option><option value="2">+2 años</option><option value="3">+3 años</option>' +
+    '</select></label><p id="sim-ext-aviso">Cubierto hasta el ' + fmtDate(hasta) + '.</p>';
+  document.getElementById("sim-ext-select").addEventListener("change", function(){
+    document.getElementById("sim-ext-aviso").textContent =
+      'Cubierto hasta el ' + fmtDate(plusYears(hasta, Number(this.value) || 0)) + '.';
+  });
+}
+function simExtensionElegida(){
+  if (!current || current.brand === "Dacia") return 0;
+  var mod = document.getElementById("sim-modalidad").value;
+  if (mod === "preference"){
+    var t = document.getElementById("sim-ext-toggle");
+    return t && t.checked ? simExtAnios : 0;
+  }
+  var sel = document.getElementById("sim-ext-select");
+  return sel ? Number(sel.value) || 0 : 0;
+}
+function simPreparar(c){
+  var box = document.getElementById("d-sim");
+  var usable = c && (c.pref || c.fin) && !c.reserved && !c.sold && c.model !== "Twizy";
+  box.hidden = !usable;
+  if (!usable) return;
+  var mod = document.getElementById("sim-modalidad");
+  mod.querySelector('option[value="preference"]').disabled = !c.pref;
+  mod.querySelector('option[value="credito"]').disabled = !c.fin;
+  mod.value = c.pref ? "preference" : "credito";
+  document.getElementById("sim-entrada").value = 0;
+  document.getElementById("sim-proteccion").checked = true;
+  document.getElementById("sim-msg").textContent = "";
+  document.getElementById("sim-resultado").innerHTML = "";
+  simPlazos(); simGarantiaHtml();
+}
+document.getElementById("sim-modalidad").addEventListener("change", function(){ simPlazos(); simGarantiaHtml(); });
+document.getElementById("sim-plazo").addEventListener("change", simGarantiaHtml);
+document.getElementById("sim-calcular").addEventListener("click", function(){
+  if (!current) return;
+  var msg = document.getElementById("sim-msg");
+  var box = document.getElementById("sim-resultado");
+  var mod = document.getElementById("sim-modalidad").value;
+  var ext = simExtensionElegida();
+  var datos = {accion:"simularFicha", anon: anonId(), ref: current.ref,
+    tipo: mod, entrada: Number(document.getElementById("sim-entrada").value) || 0,
+    plazo: Number(document.getElementById("sim-plazo").value),
+    km: Number(document.getElementById("sim-km").value),
+    proteccion: document.getElementById("sim-proteccion").checked,
+    extensionAnios: ext};
+  var btn = this; btn.disabled = true; msg.textContent = "Calculando tu cuota…"; box.innerHTML = "";
+  simApi(datos).then(function(res){
+    btn.disabled = false;
+    if (!res.ok){ msg.textContent = res.error || "No se ha podido calcular. Inténtalo de nuevo."; return; }
+    msg.textContent = "";
+    var hasta = garantiaHasta(current);
+    var cubierto = plusYears(hasta, res.extensionAnios || 0);
+    var garTxt = current.brand === "Dacia"
+      ? 'Le queda de garantía ' + leQuedaTxt(hasta) + ', hasta el ' + fmtDate(hasta) + '. Sin extensión, no hace falta.'
+      : (res.extensionAnios
+          ? 'Con extensión +' + res.extensionAnios + (res.extensionAnios === 1 ? ' año' : ' años') + ': cubierto hasta el ' + fmtDate(cubierto) + '.'
+          : 'Sin extensión de garantía. Garantía incluida hasta el ' + fmtDate(hasta) + '.');
+    var waTxt = "He simulado en la web: " + current.name + " (ref. " + current.ref + "), " +
+      (mod === "preference" ? "Preference" : "financiación normal") + ", " + eur2(res.cuota) + "/mes, " +
+      res.plazo + " meses, entrada " + eur(res.entrada) +
+      (mod === "preference" ? ", " + Number(res.km).toLocaleString("es-ES") + " km/año, con cuota final" : "") +
+      ", extensión de garantía " + (res.extensionAnios ? "+" + res.extensionAnios + " años" : "sin extensión") +
+      ". ¿Me lo confirmas?";
+    box.innerHTML = '<div class="sim-cuota">' + eur2(res.cuota) + '/mes</div>' +
+      '<p>' + (mod === "preference" ? "Preference" : "Financiación normal") + " · " + res.plazo + " meses" +
+      (mod === "preference" ? " · " + Number(res.km).toLocaleString("es-ES") + " km/año" : "") +
+      " · entrada " + eur(res.entrada) + " · a financiar " + eur(res.financiado) + '</p>' +
+      (mod === "preference" ? '<p>Con cuota final al terminar el plazo; su importe exacto se confirma antes de firmar.</p>' : '') +
+      '<p><b>' + esc(garTxt) + '</b></p>' +
+      (res.extensionOrientativa ? '<p>Cuota de la extensión orientativa: te la confirmo exacta antes de firmar.</p>' : '') +
+      '<a class="btn wa" href="https://wa.me/34685579374?text=' + encodeURIComponent(waTxt) + '" target="_blank" rel="noopener">Confirmar por WhatsApp</a>';
+  }).catch(function(){ btn.disabled = false; msg.textContent = "No se ha podido calcular. Inténtalo de nuevo o escríbeme por WhatsApp."; });
+});
 
 /* ---- Busca por cuota (cálculo en servidor; sin baremos ni cuota final exacta en la web) ---- */
-var bcEntrada = 3000;
+var bcEntrada = 0;
 document.querySelectorAll("#bc-entrada-chips .bc-chip").forEach(function(chip){
   chip.addEventListener("click", function(){
     document.querySelectorAll("#bc-entrada-chips .bc-chip").forEach(function(c){
@@ -3104,12 +3121,8 @@ document.getElementById("bc-buscar").addEventListener("click", function(){
   var msg = document.getElementById("bc-msg");
   var box = document.getElementById("bc-resultados");
   box.innerHTML = "";
-  if (!simToken()){
-    msg.innerHTML = 'Para buscar por cuota necesitas la misma sesión registrada del simulador: regístrate con tu correo en la ficha de cualquier coche y vuelve aquí. <a href="#grid">Ver los coches</a>';
-    return;
-  }
   var entrada = bcEntrada === null ? (Number(document.getElementById("bc-entrada-otra").value) || 0) : bcEntrada;
-  var datos = {accion:"buscarCuota", token: simToken(),
+  var datos = {accion:"buscarCuota", token: simToken(), anon: anonId(),
     modalidad: document.getElementById("bc-modalidad").value,
     entrada: entrada,
     cuotaMax: Number(document.getElementById("bc-cuota-max").value) || 0,
@@ -3137,18 +3150,45 @@ document.getElementById("bc-buscar").addEventListener("click", function(){
       var waTxt = "He buscado por cuota en la web: " + r.nombre + " (ref. " + r.ref + "), " +
         (pref ? "Preference" : "financiación normal") + ", " + eur2(r.cuota) + "/mes, " + r.plazo +
         " meses, entrada " + eur(r.entrada) + (pref ? ", " + Number(r.km).toLocaleString("es-ES") + " km/año, con cuota final" : "") +
-        ". ¿Me lo confirmas?";
-      return '<article class="bc-result"><h4>' + esc(r.nombre) + '</h4>' +
+        ", extensión de garantía no incluida en esta cuota. ¿Me lo confirmas?";
+      var etiqueta = r.orientativa
+        ? '<span class="bc-tag orient">Simulación orientativa</span>'
+        : '<span class="bc-tag ok">Cuota verificada</span>';
+      var cocheGar = CARS.filter(function(c){ return c.ref === r.ref; })[0];
+      var garantia = cocheGar
+        ? '<p><b>Extensión de garantía: no incluida en esta cuota.</b> Garantía incluida: ' +
+          esc(garInfo(cocheGar).short) + '. La extensión se elige al simular en su ficha.</p>'
+        : '<p><b>Extensión de garantía: no incluida en esta cuota.</b></p>';
+      var comision = (r.comisionApertura != null && r.comisionApertura !== "")
+        ? '<p>Comisión de apertura aparte: ' + eur(r.comisionApertura) + ', separada de la cuota y del precio.</p>'
+        : '<p>Comisión de apertura aparte, separada de la cuota y del precio; importe exacto antes de firmar.</p>';
+      return '<article class="bc-result"><h4>' + esc(r.nombre) + '</h4>' + etiqueta +
         '<div class="bc-cuota">' + eur2(r.cuota) + '/mes</div>' +
         '<p>' + (pref ? "Preference" : "Financiación normal") + " · " + r.plazo + " meses" +
         (pref ? " · " + Number(r.km).toLocaleString("es-ES") + " km/año" : "") + '</p>' +
         '<p>Precio ' + (pref ? "Preference" : "financiado") + " " + eur(r.precio) +
         " · entrada " + eur(r.entrada) + " · a financiar " + eur(r.financiado) + '</p>' +
-        (pref ? '<p>Con cuota final al terminar el plazo: la exacta, al simular en su ficha.</p>' : '<p>Sin cuota final: al terminar, el coche es 100 % tuyo.</p>') +
-        '<a class="btn detail" href="#' + esc(r.ref) + '">Ver su ficha y simular</a> ' +
+        (pref ? '<p>Con cuota final al terminar el plazo; su importe exacto se confirma antes de firmar.</p>' : '<p>Sin cuota final: al terminar, el coche es 100 % tuyo.</p>') +
+        comision + garantia +
+        (r.orientativa ? '<p>Estimación orientativa: no promete financiación ni da la cuota por cerrada.</p>' : '') +
+        '<a class="btn detail" href="#' + esc(r.ref) + '">Ver su ficha</a> ' +
         '<a class="btn wa" href="https://wa.me/34685579374?text=' + encodeURIComponent(waTxt) + '" target="_blank" rel="noopener">WhatsApp</a></article>';
     }).join("");
   }).catch(function(err){ btn.disabled = false; msg.textContent = err.message; });
+});
+
+document.getElementById("nov-enviar").addEventListener("click", function(){
+  var msg = document.getElementById("nov-msg");
+  var correo = document.getElementById("nov-correo").value.trim();
+  var busca = document.getElementById("nov-busca").value.trim();
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(correo)){ msg.textContent = "Escribe un correo válido."; return; }
+  if (!document.getElementById("nov-consent").checked){ msg.textContent = "Marca la casilla de consentimiento para que podamos avisarte."; return; }
+  var btn = this; btn.disabled = true; msg.textContent = "Guardando…";
+  simApi({accion:"novedades", correo: correo, busca: busca, consentimiento: true}).then(function(res){
+    btn.disabled = false;
+    msg.textContent = res.ok ? "Hecho. Te avisaremos si entra un coche que encaje. Puedes darte de baja cuando quieras."
+      : (res.error || "No se ha podido guardar. Inténtalo de nuevo.");
+  }).catch(function(){ btn.disabled = false; msg.textContent = "No se ha podido guardar. Inténtalo de nuevo o escríbenos por WhatsApp."; });
 });
 
 render();
