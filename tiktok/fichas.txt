@@ -1,5 +1,5 @@
 COCHES EXTREMADURA - PUENTE TIKTOK (@coches.extremadur)
-Actualizado: 2026-12-17 10:14 (Europe/Madrid)
+Actualizado: 2026-12-17 14:21 (Europe/Madrid)
 Web: https://cochesextremadura.github.io/  Contacto: José Godoy, 685579374
 Fichas completas en JSON: https://cochesextremadura.github.io/tiktok/fichas.json
 
@@ -44,4 +44,5 @@ FICHAS:
 - Ref. 1782MZ | DISPONIBLE | Renault Austral Techno E-Tech Full Hybrid 200 CV Gris Pizarra con techo negro brillante | 24/03/2025 | 15.186 km | Híbrido gasolina (sin enchufe) etiqueta ECO | contado 35.000 €, financiado 31.000 € (min. 6.000 EUR), Preference 29.900 € | IG 16/12/2026 9:00 https://www.instagram.com/p/DhAH7EpCYg2/
 - Ref. 2657MZ | DISPONIBLE | Renault Austral Techno E-Tech Full Hybrid 200 CV Azul Rayo con techo negro | 26/03/2025 | 33.164 km | Híbrido gasolina (sin enchufe) etiqueta ECO | contado 34.000 €, financiado 30.500 € (min. 6.000 EUR), Preference 29.500 € | IG 16/12/2026 14:00 https://www.instagram.com/p/DhAwUZaE0xa/
 - Ref. 8970NK | DISPONIBLE | Renault Rafale Techno E-Tech Full Hybrid 200 CV Blanco Nacarado con techo negro | 26/02/2026 | 18.909 km | Híbrido gasolina (sin enchufe) etiqueta ECO | contado 40.900 €, financiado 37.900 € (min. 6.000 EUR), Preference 36.000 € | IG 16/12/2026 20:00 https://www.instagram.com/p/DhBTw5rDvIC/
-- Ref. 1759NL | DISPONIBLE | Renault Rafale Esprit Alpine E-Tech Full Hybrid 200 CV Blanco Nacarado con techo negro | 31/03/2026 | 19.401 km (vehículo de demostración) | Híbrido gasolina (sin enchufe) etiqueta ECO | contado 42.000 €, financiado 38.500 € (min. 6.000 EUR), Preference 38.000 € | IG 17/12/2026 9:00 https://www.instagram.com/p/DhCuZQJk1g8/ | AVISO: Jose confirmó 19.401 km reales el 17/12/2026, cartel corregido aprobado. Vehículo de demostración.
+- Ref. 1759NL | DISPONIBLE | Renault Rafale Esprit Alpine E-Tech Full Hybrid 200 CV Blanco Nacarado con techo negro | 31/03/2026 | 19.401 km (vehículo de demostración) | Híbrido gasolina (sin enchufe) etiqueta ECO | contado 42.000 €, financiado 38.500 € (min. 6.000 EUR), Preference 38.000 € | IG 17/12/2026 9:00 https://www.instagram.com/p/DhCz77RE7W1/ | AVISO: Jose confirmó 19.401 km reales el 17/12/2026, cartel corregido aprobado. Vehículo de demostración.
+- Ref. 2565NP | DISPONIBLE | Dacia Sandero Stepway Essential ECO-G GLP 120 CV Gris Pizarra | 15/06/2026 | 1.000 km | GLP / gasolina (bifuel) etiqueta ECO | contado 19.900 €, financiado 16.900 € (min. 6.000 EUR), Preference 15.900 € | IG 17/12/2026 14:00 https://www.instagram.com/p/DhDPgbvE-Ai/ | AVISO: Publicado 17/12/2026 14:00. Marketplace bloqueado por Facebook (403 acceso restringido), no creado.
