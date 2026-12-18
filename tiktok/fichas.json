@@ -3,7 +3,7 @@
  "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2026-12-18 16:59 (Europe/Madrid)",
+ "actualizado": "2026-12-18 20:16 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -1076,6 +1076,32 @@
    "galeria_original_url": "https://auto.nextlane.com/public/player/9ce2e5e96603b5aef3fddc9c111be10f7a5afb99549e4446b70dfabdb5694df8a8aa2cebf2bfe0e4ef6972ef9fd952c3133e94464273710fd461ddb5b5bbc443",
    "texto_publicacion": "🚗 Renault Clio Generation TCe 90 CV gasolina Km0, Gris Pizarra. Matriculado el 30/04/2026, con 7 km. Ref. 4524NM\n\nKm0, prácticamente nuevo, con el equipamiento de serie de la versión Generation. Ideal como primer coche o para moverte a diario gastando poco.\n\n💶 Preference: 15.900 €\n💶 Financiado: 16.900 € (mínimo 6.000 €)\n💶 Contado: 19.500 €\nCon seguro todo riesgo con franquicia.\n\nTenemos muchos más coches en stock. Si estás en Extremadura, ven a verlo; si no, te mandamos tu coche a casa, en cualquier punto de la península (consultar coste de transporte).\n\n📲 José Godoy, 685579374. Concesionario oficial en Badajoz.\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#RenaultClio #Clio #CochesExtremadura #Badajoz #Seminuevos #Km0\n",
    "actualizado": "18/12/2026 (publicado a las 14:00; comprobado en el listado: disponible, sin reserva, mismos precios/km)",
+   "fotos": [],
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
+  },
+  {
+   "ref": "0150NH",
+   "estado": "disponible",
+   "aviso": "Publicado 18/12/2026 20:00 según plan aprobado por Jose. Comprobado en el listado a las 20:00: disponible, sin reserva, mismos precios/km que a las 17:00.",
+   "fecha_publicacion_instagram": "18/12/2026 20:00",
+   "instagram_url": "https://www.instagram.com/p/DhGdPq_jjnW/",
+   "coche": "Renault Captur Evolution E-Tech Full Hybrid 145 CV",
+   "color": "Blanco Nacarado con techo negro",
+   "matriculacion": "28/11/2025",
+   "km_texto": "9.752 km",
+   "km": 9752,
+   "combustible": "Híbrido gasolina",
+   "etiqueta": "ECO",
+   "precios_eur": {
+    "contado": 26000,
+    "financiado": 24000,
+    "preference": 22900,
+    "financiado_minimo": 6000
+   },
+   "cuota_ejemplo": null,
+   "galeria_original_url": "https://auto.nextlane.com/public/player/2994e27f12d24bae6d5b2cd11fa9284cbb63f502c3bf911deff1912b9a3cb2d8f3402c4cc661d1306b466f7ba1625367cda3410a840972ba267326c40db25778",
+   "texto_publicacion": "🚗 Renault Captur Evolution E-Tech Full Hybrid 145 CV, Blanco Nacarado con techo negro. Matriculado el 28/11/2025, con 9.752 km. Ref. 0150NH\n\nHíbrido con etiqueta ECO: consume muy poco en ciudad y en carretera, y en ciudad prácticamente nada; no necesitas enchufarlo. Lleva Pack Comfort bitono y retrovisores exteriores en negro, que le dan ese contraste con el techo.\n\n💶 Preference: 22.900 €\n💶 Financiado: 24.000 € (mínimo 6.000 €)\n💶 Contado: 26.000 €\nCon seguro todo riesgo con franquicia.\n\nTenemos muchos más coches en stock. Si estás en Extremadura, ven a verlo; si no, te mandamos tu coche a casa, en cualquier punto de la península (consultar coste de transporte).\n\n📲 José Godoy, 685579374. Concesionario oficial en Badajoz.\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#RenaultCaptur #CapturHibrido #EtiquetaECO #CochesExtremadura #Badajoz #Seminuevos",
+   "actualizado": "18/12/2026 (publicado a las 20:00; comprobado en el listado: disponible, sin reserva, mismos precios/km)",
    "fotos": [],
    "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   }
