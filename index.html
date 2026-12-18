@@ -1042,7 +1042,7 @@ footer .wrap{border-top:1px solid var(--line);padding-top:18px}
           <label>Combustible<select id="t-combustible"><option>Gasolina</option><option>Diésel</option><option>Híbrido</option><option>GLP</option><option>Eléctrico</option><option>Otro</option></select></label>
           <label>Estado<select id="t-estado"><option>Bueno</option><option>Muy bueno</option><option>Regular</option><option>Con avería o daños</option></select></label>
         </div>
-        <label>Fotos del coche (recomendado)<input id="t-fotos" type="file" accept="image/*" multiple></label>
+        <label>Fotos del coche (recomendado, máximo 20)<input id="t-fotos" type="file" accept="image/*" multiple></label>
         <label>Cuéntanos algo más<textarea id="t-descripcion" placeholder="Versión, extras, mantenimiento, daños…"></textarea></label>
         <p class="tas-msg" id="t-msg" role="status"></p>
         <div class="tas-result" id="t-result" hidden></div>
@@ -3218,7 +3218,7 @@ routeFromHash();
       descripcion:val("t-descripcion"),fotos:fotos||[]};
   }
   function leerFotos(){
-    var files=[].slice.call(document.getElementById("t-fotos").files||[]).slice(0,8);
+    var files=[].slice.call(document.getElementById("t-fotos").files||[]).slice(0,20);
     return Promise.all(files.map(function(f){return new Promise(function(res){
       var img=new Image(), url=URL.createObjectURL(f);
       img.onload=function(){
