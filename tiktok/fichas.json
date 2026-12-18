@@ -3,7 +3,7 @@
  "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2026-12-18 11:29 (Europe/Madrid)",
+ "actualizado": "2026-12-18 14:46 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -1050,6 +1050,32 @@
    "galeria_original_url": "https://auto.nextlane.com/public/player/f85e98b8434888f116dd9973e63fedfe74f71381bcf0fd9dcdd2f89ab56f21e57b47998a9d88b67236f612b088d24561a0ec6ef57d8df74eaf9448e41f3cd58e",
    "texto_publicacion": "🚗 Dacia Jogger Extreme Go Hybrid 140 CV, 7 plazas, Liquen Caqui. Matriculado el 29/04/2025, con 31.322 km. Ref. 1544NB\n\nHíbrido con etiqueta ECO: gasta poco en ciudad y entra en zonas de bajas emisiones. Versión Extreme Go, tope de gama, con su equipamiento de serie completo y 7 plazas reales para toda la familia.\n\n💶 Preference: 20.500 €\n💶 Financiado: 21.500 € (mínimo 6.000 €)\n💶 Contado: 23.500 €\nCon seguro todo riesgo con franquicia.\n\nTenemos muchos más coches en stock. Si estás en Extremadura, ven a verlo; si no, te mandamos tu coche a casa, en cualquier punto de la península (consultar coste de transporte).\n\n📲 José Godoy, 685579374. Concesionario oficial en Badajoz.\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#DaciaJogger #JoggerHibrido #7Plazas #EtiquetaECO #CochesExtremadura #Badajoz #Seminuevos\n",
    "actualizado": "18/12/2026 (publicado a las 9:00; comprobado en el listado: disponible, sin reserva)",
+   "fotos": [],
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
+  },
+  {
+   "ref": "4524NM",
+   "estado": "disponible",
+   "aviso": "Publicado 18/12/2026 14:00 según plan aprobado por Jose. Km0, 7 km. Marketplace no creado: cuenta con acceso restringido a Marketplace (403 el 17/12 y el 18/12 9:00), sin reintento; Jose debe revisar la restricción.",
+   "fecha_publicacion_instagram": "18/12/2026 14:00",
+   "instagram_url": "https://www.instagram.com/p/DhF0V6iE7z4/",
+   "coche": "Renault Clio Generation TCe 90 CV gasolina Km0",
+   "color": "Gris Pizarra",
+   "matriculacion": "30/04/2026",
+   "km_texto": "7 km",
+   "km": 7,
+   "combustible": "Gasolina",
+   "etiqueta": "C",
+   "precios_eur": {
+    "contado": 19500,
+    "financiado": 16900,
+    "preference": 15900,
+    "financiado_minimo": 6000
+   },
+   "cuota_ejemplo": null,
+   "galeria_original_url": "https://auto.nextlane.com/public/player/9ce2e5e96603b5aef3fddc9c111be10f7a5afb99549e4446b70dfabdb5694df8a8aa2cebf2bfe0e4ef6972ef9fd952c3133e94464273710fd461ddb5b5bbc443",
+   "texto_publicacion": "🚗 Renault Clio Generation TCe 90 CV gasolina Km0, Gris Pizarra. Matriculado el 30/04/2026, con 7 km. Ref. 4524NM\n\nKm0, prácticamente nuevo, con el equipamiento de serie de la versión Generation. Ideal como primer coche o para moverte a diario gastando poco.\n\n💶 Preference: 15.900 €\n💶 Financiado: 16.900 € (mínimo 6.000 €)\n💶 Contado: 19.500 €\nCon seguro todo riesgo con franquicia.\n\nTenemos muchos más coches en stock. Si estás en Extremadura, ven a verlo; si no, te mandamos tu coche a casa, en cualquier punto de la península (consultar coste de transporte).\n\n📲 José Godoy, 685579374. Concesionario oficial en Badajoz.\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#RenaultClio #Clio #CochesExtremadura #Badajoz #Seminuevos #Km0\n",
+   "actualizado": "18/12/2026 (publicado a las 14:00; comprobado en el listado: disponible, sin reserva, mismos precios/km)",
    "fotos": [],
    "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   }
