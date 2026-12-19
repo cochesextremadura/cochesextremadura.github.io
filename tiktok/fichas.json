@@ -3,7 +3,7 @@
  "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2026-12-19 12:19 (Europe/Madrid)",
+ "actualizado": "2026-12-19 14:21 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -1129,6 +1129,33 @@
    "foto_web_url": "https://cochesextremadura.github.io/assets/cars/vo-cb389.jpg",
    "texto_publicacion": "🚙 Dacia Bigster Journey TCe Microhíbrido 140 CV, Azul Índigo. Matriculado el 07/10/2025, con solo 8.460 km. Ref. 4339NG\n\nEl SUV grande de Dacia, para viajar en familia con espacio de sobra y sin gastar de más: el motor microhíbrido ayuda en cada arranque y en ciudad para bajar el consumo, sin tener que enchufarlo.\n\nMuy equipado: techo solar panorámico practicable de cristal, Pack Parking completo con sensores 360º, cámara multivisión y detector de ángulo muerto para aparcar sin sustos, Pack Winter Plus con asientos delanteros, volante y parabrisas calefactables para las mañanas frías, llantas de aleación de 19\" y retrovisores abatibles eléctricamente.\n\n💶 Preference: 26.000 €\n💶 Financiado: 27.000 € (mínimo 6.000 €)\n💶 Contado: 30.500 €\nCon seguro todo riesgo con franquicia (600 €, 300 € en concesionario oficial). Y en Dacia, 7 años de garantía desde la matriculación con los mantenimientos en el servicio oficial.\n\nTenemos muchos más coches en stock. Si estás en Extremadura, ven a verlo; si no, te mandamos tu coche a casa, en cualquier punto de la península (consultar coste de transporte).\n\n📲 José Godoy, 685579374. Concesionario oficial en Badajoz.\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#DaciaBigster #Bigster #Dacia #CochesExtremadura #Badajoz #Seminuevos #SUV",
    "actualizado": "19/12/2026 (publicado a las 9:00; comprobado en el listado: disponible, sin reserva)",
+   "fotos": [],
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
+  },
+  {
+   "ref": "6696NN",
+   "estado": "disponible",
+   "aviso": "Publicado 19/12/2026 14:00. Vehículo de demostración, unos 10.000 km según Jose (sin km exactos; en el listado km=1). Comprobado en listado en vivo antes de publicar: disponible, sin reserva, precios sin cambio.",
+   "fecha_publicacion_instagram": "19/12/2026 14:00",
+   "instagram_url": "https://www.instagram.com/p/DhIY9IxDAj3/",
+   "coche": "Dacia Duster Expression E-Tech Full Hybrid 140 CV",
+   "color": "Negro Nacarado",
+   "matriculacion": "29/05/2026",
+   "km_texto": "unos 10.000 km (vehículo de demostración, preguntar km exactos)",
+   "km": 10000,
+   "combustible": "Híbrido completo (gasolina)",
+   "etiqueta": "ECO",
+   "precios_eur": {
+    "contado": 25600,
+    "financiado": 23600,
+    "preference": 22600,
+    "financiado_minimo": 6000
+   },
+   "cuota_ejemplo": null,
+   "galeria_original_url": "https://auto.nextlane.com/public/player/049059f03baaefe121761742be2ee5a764e0dd4a237d9afab73504711f034db33773bf6d1303b18ebac9f64ea206fb3558ce66750f8273d36a3d5a3e5470c02e",
+   "foto_web_url": "https://cochesextremadura.github.io/assets/cars/vo-6696nn.jpg",
+   "texto_publicacion": "🚙 ¡Duster híbrido con unos 10.000 km! Dacia Duster Expression E-Tech Full Hybrid 140 CV, Negro Nacarado. Matriculado el 29/05/2026, vehículo de demostración, unos 10.000 km, pregunta por los km exactos actualizados. Ref. 6696NN\n\nHíbrido completo sin enchufar: consumo bajo en ciudad y en carretera, y en ciudad prácticamente nada. Etiqueta ECO.\n\nExtra: rueda de emergencia, para seguir si pinchas. Garantía Dacia de 7 años desde la matriculación con mantenimientos oficiales.\n\n💶 Preference: 22.600 €\n💶 Financiado: 23.600 € (mínimo 6.000 €)\n💶 Contado: 25.600 €\ncon seguro todo riesgo con franquicia (600 €, 300 € en concesionario oficial).\n\nTenemos muchos más en stock. En Extremadura, ven a verlo; fuera, te mandamos tu coche a casa, en cualquier punto de la península (consultar transporte).\n\n📲 José Godoy, 685579374. Concesionario oficial.\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#DaciaDuster #Duster #Hibrido #EtiquetaECO #CochesExtremadura #Badajoz #Seminuevos",
+   "actualizado": "19/12/2026 (publicado a las 14:00; comprobado en el listado: disponible, sin reserva)",
    "fotos": [],
    "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   }
