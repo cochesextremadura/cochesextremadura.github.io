@@ -3,7 +3,7 @@
  "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2026-12-19 09:40 (Europe/Madrid)",
+ "actualizado": "2026-12-19 12:19 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -1102,6 +1102,33 @@
    "galeria_original_url": "https://auto.nextlane.com/public/player/2994e27f12d24bae6d5b2cd11fa9284cbb63f502c3bf911deff1912b9a3cb2d8f3402c4cc661d1306b466f7ba1625367cda3410a840972ba267326c40db25778",
    "texto_publicacion": "🚗 Renault Captur Evolution E-Tech Full Hybrid 145 CV, Blanco Nacarado con techo negro. Matriculado el 28/11/2025, con 9.752 km. Ref. 0150NH\n\nHíbrido con etiqueta ECO: consume muy poco en ciudad y en carretera, y en ciudad prácticamente nada; no necesitas enchufarlo. Lleva Pack Comfort bitono y retrovisores exteriores en negro, que le dan ese contraste con el techo.\n\n💶 Preference: 22.900 €\n💶 Financiado: 24.000 € (mínimo 6.000 €)\n💶 Contado: 26.000 €\nCon seguro todo riesgo con franquicia.\n\nTenemos muchos más coches en stock. Si estás en Extremadura, ven a verlo; si no, te mandamos tu coche a casa, en cualquier punto de la península (consultar coste de transporte).\n\n📲 José Godoy, 685579374. Concesionario oficial en Badajoz.\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#RenaultCaptur #CapturHibrido #EtiquetaECO #CochesExtremadura #Badajoz #Seminuevos",
    "actualizado": "18/12/2026 (publicado a las 20:00; comprobado en el listado: disponible, sin reserva, mismos precios/km)",
+   "fotos": [],
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
+  },
+  {
+   "ref": "4339NG",
+   "estado": "disponible",
+   "aviso": "Publicado 19/12/2026 9:00. Duster 6696NNS previsto no publicado por km=1 en listado (pendiente km reales de Jose); se publicó este Bigster listo con galería completa. Comprobado en listado: disponible, sin reserva.",
+   "fecha_publicacion_instagram": "19/12/2026 9:00",
+   "instagram_url": "https://www.instagram.com/p/DhH2ri6E6tH/",
+   "coche": "Dacia Bigster Journey TCe Microhíbrido 140 CV",
+   "color": "Azul Índigo",
+   "matriculacion": "07/10/2025",
+   "km_texto": "8.460 km",
+   "km": 8460,
+   "combustible": "Gasolina microhíbrido",
+   "etiqueta": "",
+   "precios_eur": {
+    "contado": 30500,
+    "financiado": 27000,
+    "preference": 26000,
+    "financiado_minimo": 6000
+   },
+   "cuota_ejemplo": null,
+   "galeria_original_url": "https://drive.google.com/file/d/1eT00Ci5Qc5WXKkpzxBd-UQmJxiYHVNCL/view?usp=sharing",
+   "foto_web_url": "https://cochesextremadura.github.io/assets/cars/vo-cb389.jpg",
+   "texto_publicacion": "🚙 Dacia Bigster Journey TCe Microhíbrido 140 CV, Azul Índigo. Matriculado el 07/10/2025, con solo 8.460 km. Ref. 4339NG\n\nEl SUV grande de Dacia, para viajar en familia con espacio de sobra y sin gastar de más: el motor microhíbrido ayuda en cada arranque y en ciudad para bajar el consumo, sin tener que enchufarlo.\n\nMuy equipado: techo solar panorámico practicable de cristal, Pack Parking completo con sensores 360º, cámara multivisión y detector de ángulo muerto para aparcar sin sustos, Pack Winter Plus con asientos delanteros, volante y parabrisas calefactables para las mañanas frías, llantas de aleación de 19\" y retrovisores abatibles eléctricamente.\n\n💶 Preference: 26.000 €\n💶 Financiado: 27.000 € (mínimo 6.000 €)\n💶 Contado: 30.500 €\nCon seguro todo riesgo con franquicia (600 €, 300 € en concesionario oficial). Y en Dacia, 7 años de garantía desde la matriculación con los mantenimientos en el servicio oficial.\n\nTenemos muchos más coches en stock. Si estás en Extremadura, ven a verlo; si no, te mandamos tu coche a casa, en cualquier punto de la península (consultar coste de transporte).\n\n📲 José Godoy, 685579374. Concesionario oficial en Badajoz.\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#DaciaBigster #Bigster #Dacia #CochesExtremadura #Badajoz #Seminuevos #SUV",
+   "actualizado": "19/12/2026 (publicado a las 9:00; comprobado en el listado: disponible, sin reserva)",
    "fotos": [],
    "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   }
