@@ -3,7 +3,7 @@
  "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2026-12-20 09:11 (Europe/Madrid)",
+ "actualizado": "2026-12-20 11:02 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -1183,6 +1183,33 @@
    "foto_web_url": "https://cochesextremadura.github.io/assets/cars/vo-6727nl.jpg",
    "texto_publicacion": "🚙 ¡El SUV grande de Dacia! Dacia Bigster Journey E-Tech Full Hybrid 155 CV, Blanco Glaciar. Matriculado el 31/03/2026, vehículo de demostración, unos 20.000 km, pregunta por los km exactos actualizados. Ref. 6727NL\n\nHíbrido completo sin enchufar: consumo bajo en ciudad y en carretera, y en ciudad prácticamente nada. Etiqueta ECO y espacio para la familia.\n\nExtras: Pack Parking (aparcar sin golpes, cámara en fotos), Pack Invierno (mañanas frías), llantas 19\" diamantadas en negro y rueda de emergencia. Garantía Dacia 7 años desde matriculación con mantenimientos oficiales.\n\n💶 Preference: 26.300 €\n💶 Financiado: 27.300 € (mínimo 6.000 €)\n💶 Contado: 29.300 €\ncon seguro todo riesgo con franquicia.\n\nTenemos muchos más. En Extremadura, ven a verlo; fuera, te mandamos tu coche a casa, en cualquier punto de la península (consultar transporte).\n\n📲 José Godoy, 685579374. Concesionario oficial.\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio) #DaciaBigster #Bigster #Hibrido #CochesExtremadura",
    "actualizado": "19/12/2026 (publicado a las 20:00; comprobado en el listado: disponible, sin reserva)",
+   "fotos": [],
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
+  },
+  {
+   "ref": "4268NK",
+   "estado": "disponible",
+   "aviso": "Publicado 20/12/2026 9:00 en Instagram, Facebook y grupos. Comprobado en listado en vivo antes de publicar: disponible, sin reserva, precios/km sin cambio frente a anoche. Fotos RENEW del PDF «Fotos 4268NKJ.pdf» verificadas: Stepway Gris Pizarra.",
+   "fecha_publicacion_instagram": "20/12/2026 9:00",
+   "instagram_url": "https://www.instagram.com/p/DhKbgjBE41D/",
+   "coche": "Dacia Sandero Stepway Expression TCe 110 CV",
+   "color": "Gris Pizarra",
+   "matriculacion": "05/02/2026",
+   "km_texto": "17.892 km",
+   "km": 17892,
+   "combustible": "Gasolina",
+   "etiqueta": "C",
+   "precios_eur": {
+    "contado": 18300,
+    "financiado": 16300,
+    "preference": 15800,
+    "financiado_minimo": 6000
+   },
+   "cuota_ejemplo": null,
+   "galeria_original_url": "https://drive.google.com/file/d/1KVHhsLuzaw6sFsOr2A-4dgXhJQg3-6Py/view?usp=sharing",
+   "foto_web_url": "https://cochesextremadura.github.io/assets/cars/vo-4268nk.jpg",
+   "texto_publicacion": "🚙 ¡Stepway 2026, listo para ti! Dacia Sandero Stepway Expression TCe 110 CV, Gris Pizarra. Matriculado el 05/02/2026, 17.892 km. Ref. 4268NK\n\nEl Sandero con aire SUV: más alto, más práctico para el día a día y con maletero para todo. Motor gasolina 110 CV, ágil en ciudad y suficiente en carretera.\n\nExtras: pintura metalizada y pack multimedia/conectividad básico, con pantalla para conectar tu móvil y llevar tus apps y música en el coche (se ve en las fotos). Garantía Dacia 7 años desde matriculación con mantenimientos oficiales.\n\n💶 Preference: 15.800 €\n💶 Financiado: 16.300 € (mínimo 6.000 €)\n💶 Contado: 18.300 €\ncon seguro todo riesgo con franquicia.\n\nTenemos muchos más. En Extremadura, ven a verlo; fuera, te mandamos tu coche a casa, en cualquier punto de la península (consultar transporte).\n\n📲 José Godoy, 685579374. Concesionario oficial.\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio) #DaciaSandero #SanderoStepway #Stepway #CochesExtremadura",
+   "actualizado": "20/12/2026 (publicado a las 9:00; comprobado en el listado: disponible, sin reserva)",
    "fotos": [],
    "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   }
