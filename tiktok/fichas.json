@@ -3,7 +3,7 @@
  "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2026-12-20 11:02 (Europe/Madrid)",
+ "actualizado": "2026-12-20 14:16 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -1210,6 +1210,32 @@
    "foto_web_url": "https://cochesextremadura.github.io/assets/cars/vo-4268nk.jpg",
    "texto_publicacion": "🚙 ¡Stepway 2026, listo para ti! Dacia Sandero Stepway Expression TCe 110 CV, Gris Pizarra. Matriculado el 05/02/2026, 17.892 km. Ref. 4268NK\n\nEl Sandero con aire SUV: más alto, más práctico para el día a día y con maletero para todo. Motor gasolina 110 CV, ágil en ciudad y suficiente en carretera.\n\nExtras: pintura metalizada y pack multimedia/conectividad básico, con pantalla para conectar tu móvil y llevar tus apps y música en el coche (se ve en las fotos). Garantía Dacia 7 años desde matriculación con mantenimientos oficiales.\n\n💶 Preference: 15.800 €\n💶 Financiado: 16.300 € (mínimo 6.000 €)\n💶 Contado: 18.300 €\ncon seguro todo riesgo con franquicia.\n\nTenemos muchos más. En Extremadura, ven a verlo; fuera, te mandamos tu coche a casa, en cualquier punto de la península (consultar transporte).\n\n📲 José Godoy, 685579374. Concesionario oficial.\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio) #DaciaSandero #SanderoStepway #Stepway #CochesExtremadura",
    "actualizado": "20/12/2026 (publicado a las 9:00; comprobado en el listado: disponible, sin reserva)",
+   "fotos": [],
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
+  },
+  {
+   "ref": "0279NB",
+   "estado": "disponible",
+   "aviso": "Publicado 20/12/2026 14:00 en Instagram, Facebook y grupos. Comprobado en listado en vivo antes de publicar: disponible, sin reserva, precios/km sin cambio frente a las 11:30. Fotos RENEW del PDF de Drive verificadas: Jogger gris 7 plazas (25 fotos).",
+   "fecha_publicacion_instagram": "20/12/2026 14:00",
+   "instagram_url": "https://www.instagram.com/p/DhK9_kBDOtd/",
+   "coche": "Dacia Jogger Expression Eco-G GLP 100 CV 7 plazas",
+   "color": "Gris Pizarra",
+   "matriculacion": "14/05/2025",
+   "km_texto": "32.133 km",
+   "km": 32133,
+   "combustible": "GLP/gasolina",
+   "etiqueta": "ECO",
+   "precios_eur": {
+    "contado": 22400,
+    "financiado": 20400,
+    "preference": 19400,
+    "financiado_minimo": 6000
+   },
+   "cuota_ejemplo": null,
+   "galeria_original_url": "https://drive.google.com/file/d/11mCi9WBduCvTIYO-Lrck28lSELeOfMOH/view?usp=sharing",
+   "texto_publicacion": "🚙 ¡7 plazas y a gastar poco! Dacia Jogger Expression Eco-G GLP 100 CV, Gris Pizarra. Matriculado el 14/05/2025, 32.133 km. Ref. 0279NB\n\nPara la familia que no cabe en un coche normal: 7 plazas de verdad y un maletero enorme cuando no las usas todas. Y con GLP: doble depósito GLP/gasolina, etiqueta ECO y el litro de GLP cuesta mucho menos que el de gasolina, así que cada viaje sale más barato.\n\nExtras: climatizador automático (mantiene la temperatura que eliges sin estar tocando mandos), Pack City (ayudas para aparcar y moverte en ciudad, con cámara trasera que se ve en las fotos) y Pack de seguridad/asistencia (ayudas a la conducción para ir más tranquilo). Garantía Dacia 7 años desde matriculación con mantenimientos oficiales.\n\n💶 Preference: 19.400 €\n💶 Financiado: 20.400 € (mínimo 6.000 €)\n💶 Contado: 22.400 €\ncon seguro todo riesgo con franquicia.\n\nTenemos muchos más. En Extremadura, ven a verlo; fuera, te mandamos tu coche a casa, en cualquier punto de la península (consultar transporte).\n\n📲 José Godoy, 685579374. Concesionario oficial.\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio) #DaciaJogger #JoggerGLP #7Plazas #EtiquetaECO #CochesExtremadura",
+   "actualizado": "20/12/2026 (publicado a las 14:00; comprobado en el listado: disponible, sin reserva)",
    "fotos": [],
    "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   }
