@@ -3,7 +3,7 @@
  "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2026-12-19 14:21 (Europe/Madrid)",
+ "actualizado": "2026-12-20 09:11 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -1156,6 +1156,33 @@
    "foto_web_url": "https://cochesextremadura.github.io/assets/cars/vo-6696nn.jpg",
    "texto_publicacion": "🚙 ¡Duster híbrido con unos 10.000 km! Dacia Duster Expression E-Tech Full Hybrid 140 CV, Negro Nacarado. Matriculado el 29/05/2026, vehículo de demostración, unos 10.000 km, pregunta por los km exactos actualizados. Ref. 6696NN\n\nHíbrido completo sin enchufar: consumo bajo en ciudad y en carretera, y en ciudad prácticamente nada. Etiqueta ECO.\n\nExtra: rueda de emergencia, para seguir si pinchas. Garantía Dacia de 7 años desde la matriculación con mantenimientos oficiales.\n\n💶 Preference: 22.600 €\n💶 Financiado: 23.600 € (mínimo 6.000 €)\n💶 Contado: 25.600 €\ncon seguro todo riesgo con franquicia (600 €, 300 € en concesionario oficial).\n\nTenemos muchos más en stock. En Extremadura, ven a verlo; fuera, te mandamos tu coche a casa, en cualquier punto de la península (consultar transporte).\n\n📲 José Godoy, 685579374. Concesionario oficial.\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#DaciaDuster #Duster #Hibrido #EtiquetaECO #CochesExtremadura #Badajoz #Seminuevos",
    "actualizado": "19/12/2026 (publicado a las 14:00; comprobado en el listado: disponible, sin reserva)",
+   "fotos": [],
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
+  },
+  {
+   "ref": "6727NL",
+   "estado": "disponible",
+   "aviso": "Publicado 19/12/2026 20:00 en Instagram. Vehículo de demostración, unos 20.000 km según Jose (sin km exactos; en el listado km=1). Comprobado en listado en vivo antes de publicar: disponible, sin reserva, precios sin cambio. Facebook página/grupos no publicados: escrituras inciertas por reinicio del servicio, verificado que no están publicados, sin reintentar.",
+   "fecha_publicacion_instagram": "19/12/2026 20:00",
+   "instagram_url": "https://www.instagram.com/p/DhJB9LUjnEZ/",
+   "coche": "Dacia Bigster Journey E-Tech Full Hybrid 155 CV",
+   "color": "Blanco Glaciar",
+   "matriculacion": "31/03/2026",
+   "km_texto": "unos 20.000 km (vehículo de demostración, preguntar km exactos)",
+   "km": 20000,
+   "combustible": "Híbrido completo (gasolina)",
+   "etiqueta": "ECO",
+   "precios_eur": {
+    "contado": 29300,
+    "financiado": 27300,
+    "preference": 26300,
+    "financiado_minimo": 6000
+   },
+   "cuota_ejemplo": null,
+   "galeria_original_url": "https://tinyurl.com/4cw3rvbc",
+   "foto_web_url": "https://cochesextremadura.github.io/assets/cars/vo-6727nl.jpg",
+   "texto_publicacion": "🚙 ¡El SUV grande de Dacia! Dacia Bigster Journey E-Tech Full Hybrid 155 CV, Blanco Glaciar. Matriculado el 31/03/2026, vehículo de demostración, unos 20.000 km, pregunta por los km exactos actualizados. Ref. 6727NL\n\nHíbrido completo sin enchufar: consumo bajo en ciudad y en carretera, y en ciudad prácticamente nada. Etiqueta ECO y espacio para la familia.\n\nExtras: Pack Parking (aparcar sin golpes, cámara en fotos), Pack Invierno (mañanas frías), llantas 19\" diamantadas en negro y rueda de emergencia. Garantía Dacia 7 años desde matriculación con mantenimientos oficiales.\n\n💶 Preference: 26.300 €\n💶 Financiado: 27.300 € (mínimo 6.000 €)\n💶 Contado: 29.300 €\ncon seguro todo riesgo con franquicia.\n\nTenemos muchos más. En Extremadura, ven a verlo; fuera, te mandamos tu coche a casa, en cualquier punto de la península (consultar transporte).\n\n📲 José Godoy, 685579374. Concesionario oficial.\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio) #DaciaBigster #Bigster #Hibrido #CochesExtremadura",
+   "actualizado": "19/12/2026 (publicado a las 20:00; comprobado en el listado: disponible, sin reserva)",
    "fotos": [],
    "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   }
