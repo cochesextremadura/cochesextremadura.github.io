@@ -3,7 +3,7 @@
  "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2026-12-21 19:49 (Europe/Madrid)",
+ "actualizado": "2026-12-21 20:02 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -734,8 +734,8 @@
   },
   {
    "ref": "6788NN",
-   "estado": "disponible",
-   "aviso": null,
+   "estado": "reservado",
+   "aviso": "Reservado el 21/12/2026 (revision 20:00): no publicar como disponible ni con simulacion de cuota.",
    "fecha_publicacion_instagram": "14/12/2026 14:00",
    "instagram_url": "https://www.instagram.com/p/Dg7g65Xk6LI/",
    "coche": "Renault Austral Techno E-Tech Full Hybrid 200 CV",
@@ -755,7 +755,7 @@
    "galeria_original_url": "https://auto.nextlane.com/public/player/7520488fd1cc17494546fda2c95933da39137b06bbe288f1c6cd33276fe0722c96130197e5df47d9271e3682df567eff826d0ec96da06e382b2ef14a9755e035",
    "foto_web_url": "https://cochesextremadura.github.io/assets/cars/vo-6788nn.jpg.b64",
    "texto_publicacion": "Renault Austral Techno E-Tech Full Hybrid 200 CV, en Rojo Deseo con techo negro.\nMatriculado el 29/05/2026, vehículo de demostración: consultar kilómetros. Ref. 6788NN\n\nSUV familiar híbrido de 200 CV con etiqueta ECO: combina motor de gasolina y motor eléctrico, se carga solo al circular y no tienes que enchufarlo. Cambio automático, suave en ciudad y con fuerza en carretera, y un interior amplio para viajar en familia.\n\nSu equipamiento, explicado en claro:\nAcabado Techno: el acabado alto del Austral, con pantalla multimedia central vertical y cuadro de instrumentos digital, como se ve en las fotos.\nPack Family: el pack de equipamiento familiar de este coche, pensado para el uso diario con la familia.\nCarrocería bitono: Rojo Deseo con el techo en negro, el contraste que se ve en las fotos.\nFaros LED y llantas de aleación: el diseño que se ve en las fotos, con buena luz de noche.\n\nGarantía Renault de 3 años desde la matriculación, ampliable 3 años más. Y en diciembre, seguro a todo riesgo con franquicia de 300 €, 1 año gratis, al ser seminuevo de menos de 3 años.\n\nContado: 34.500 €\nFinanciado: 30.500 €, financiando un mínimo de 6.000 €\nCompra flexible Preference: 29.000 €\n\nSi eres de Extremadura, ven a verlo a Badajoz, a nuestro concesionario oficial. Si eres de fuera, te mandamos tu coche a casa, en cualquier punto de la península, consúltanos el coste del transporte.\n\n¿Quieres verlo en persona o que te hagamos un vídeo del coche? Escríbenos y te lo enseñamos sin compromiso.\n\nJosé Godoy, 685579374\n\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#Renault #Austral #Hibrido #EtiquetaECO #SUV #OcasionBadajoz #CocheOcasion #SeminuevosBadajoz",
-   "actualizado": "14/12/2026 (publicado a las 14:00; comprobado en el listado: disponible, sin reserva)",
+   "actualizado": "21/12/2026 20:00 (reservado en el listado)",
    "fotos": [],
    "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   },
