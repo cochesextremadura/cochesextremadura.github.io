@@ -3,7 +3,7 @@
  "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2026-12-21 08:29 (Europe/Madrid)",
+ "actualizado": "2026-12-21 09:29 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -1262,6 +1262,32 @@
    "galeria_original_url": "https://drive.google.com/file/d/1EQ1JJQzbJToUV8drEZmc3XsnyMBaQhu8/view?usp=sharing",
    "texto_publicacion": "¡7 plazas de verdad, híbrido y con etiqueta ECO! 🚗 Dacia Jogger Extreme Go Hybrid 140 CV · 7 plazas en verde cedro, matriculado el 19/02/2025 y con 57.075 km.\n\nHíbrido: consumo bajo en ciudad y en carretera, y en ciudad prácticamente nada. Perfecto para la familia, para viajar con todos y para el día a día sin gastar de más.\n\nEquipamiento: acabado Extreme Go, el más equipado de la gama, con su equipamiento de serie cerrado (sin extras adicionales de fábrica). Garantía Dacia de 7 años desde la matriculación con los mantenimientos oficiales.\n\nPrecios: Preference 20.500 € · Financiado 21.500 € (financiación mínima 6.000 €) · Contado 23.500 €, con seguro todo riesgo con franquicia.\n\nEste coche y muchos más disponibles. Si estás en Extremadura, ven a verlo; si estás fuera, te mandamos tu coche a casa, en cualquier punto de la península (consultar coste de transporte).\n\nJosé Godoy · 685579374\nRef. 5344MY\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#DaciaJogger #JoggerHibrido #7Plazas #EtiquetaECO #CochesExtremadura #SeminuevosBadajoz #DaciaExtremadura #CocheFamiliar",
    "actualizado": "20/12/2026 (publicado a las 20:00; comprobado en el listado: disponible, sin reserva)",
+   "fotos": [],
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
+  },
+  {
+   "ref": "1827MY",
+   "estado": "disponible",
+   "aviso": "Publicado 21/12/2026 9:00 en Instagram, Facebook y grupo compra coches; grupo Andalucía incierto por reinicio del servicio, sin reintentar. Listado 21/12 sin cambios: disponible, sin reserva, mismos precios/km. Fotos RENEW del PDF verificadas: Jogger gris pizarra 7 plazas.",
+   "fecha_publicacion_instagram": "21/12/2026 9:00",
+   "instagram_url": "https://www.instagram.com/p/DhM_sfgD_Gq/",
+   "coche": "Dacia Jogger Extreme Go Hybrid 140 CV 7 plazas",
+   "color": "Gris Pizarra",
+   "matriculacion": "25/02/2025",
+   "km_texto": "24.667 km",
+   "km": 24667,
+   "combustible": "Híbrido gasolina",
+   "etiqueta": "ECO",
+   "precios_eur": {
+    "contado": 25500,
+    "financiado": 23500,
+    "preference": 22500,
+    "financiado_minimo": 6000
+   },
+   "cuota_ejemplo": null,
+   "galeria_original_url": "",
+   "texto_publicacion": "¡Jogger híbrido de 7 plazas, sin enchufe! 🚗 Dacia Jogger Extreme Go Hybrid 140 CV · 7 plazas en gris pizarra, matriculado el 25/02/2025 y con 24.667 km.\n\nEs híbrido sin enchufe: la batería se carga sola al circular y al frenar, no tienes que enchufarlo. En ciudad gasta prácticamente nada y en carretera también mantiene un consumo bajo. Etiqueta ECO.\n\nEquipamiento: acabado Extreme Go, el más equipado de la gama, con su equipamiento de serie cerrado (sin extras adicionales de fábrica). Garantía Dacia de 7 años desde la matriculación con los mantenimientos oficiales.\n\nPrecios: Preference 22.500 € · Financiado 23.500 € (financiación mínima 6.000 €) · Contado 25.500 €. ¡Cómpralo ya y te llevas de regalo 1 año de seguro a todo riesgo con franquicia! Promoción válida hasta el 31 de este mes.\n\nEste coche y muchos más disponibles. Si estás en Extremadura, ven a verlo; si estás fuera, te mandamos tu coche a casa, en cualquier punto de la península (consultar coste de transporte).\n\nJosé Godoy · 685579374\nRef. 1827MY\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#DaciaJogger #JoggerHibrido #7Plazas #EtiquetaECO #CochesExtremadura #SeminuevosBadajoz #DaciaExtremadura #CocheFamiliar",
+   "actualizado": "21/12/2026 (publicado a las 9:00; listado sin cambios, disponible, sin reserva)",
    "fotos": [],
    "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   }
