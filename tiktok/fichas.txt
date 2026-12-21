@@ -1,5 +1,5 @@
 COCHES EXTREMADURA - PUENTE TIKTOK (@coches.extremadur)
-Actualizado: 2026-12-21 09:29 (Europe/Madrid)
+Actualizado: 2026-12-21 11:29 (Europe/Madrid)
 Web: https://cochesextremadura.github.io/  Contacto: José Godoy, 685579374
 Fichas completas en JSON: https://cochesextremadura.github.io/tiktok/fichas.json
 
@@ -26,7 +26,7 @@ INSTRUCCIONES PARA EL MUSE DE TIKTOK:
 
 FICHAS:
 - Ref. 6767NC | DISPONIBLE | Renault Clio Evolution dCi 100 CV Azul Rayo | 27/05/2025 | 23.725 km | Diésel etiqueta C | contado 19.900 €, financiado 16.900 € (min. 6.000 EUR), Preference 15.900 € | IG 11/12/2026 https://www.instagram.com/p/Dgzb3iTD1f1/
-- Ref. 0413NH | DISPONIBLE | Renault Captur Techno Eco-G GLP 100 CV Gris Casiopea con techo negro | 28/11/2025 | 7.269 km | GLP (Eco-G, GLP y gasolina) etiqueta ECO | contado 23.900 €, financiado 20.500 € (min. 6.000 EUR), Preference 19.500 € | IG 11/12/2026 https://www.instagram.com/p/DgzjTmiD3UY/
+- Ref. 0413NH | RESERVADO | Renault Captur Techno Eco-G GLP 100 CV Gris Casiopea con techo negro | 28/11/2025 | 7.269 km | GLP (Eco-G, GLP y gasolina) etiqueta ECO | contado 23.900 €, financiado 20.500 € (min. 6.000 EUR), Preference 19.500 € | IG 11/12/2026 https://www.instagram.com/p/DgzjTmiD3UY/ | AVISO: Reservado el 21/12/2026 (revision 11:30): no publicar como disponible ni con simulacion de cuota.
 - Ref. 0295MY | DISPONIBLE | Renault Captur Techno Eco-G GLP 100 CV Rojo Deseo con techo negro | 27/02/2025 | 10.837 km | GLP (Eco-G, GLP y gasolina) etiqueta ECO | contado 23.500 €, financiado 20.500 € (min. 6.000 EUR), Preference 19.500 € | IG 11/12/2026 https://www.instagram.com/p/Dgz6-fVk54k/
 - Ref. 5759NR | DISPONIBLE | Renault Captur Techno GLP 100 CV Rojo Deseo con techo negro | 31/07/2026 | consultar kilómetros (demostración) | GLP (Eco-G, GLP y gasolina) etiqueta ECO | contado 26.500 €, financiado 23.500 € (min. 6.000 EUR), Preference 22.500 € | IG 11/12/2026 20:00 https://www.instagram.com/p/Dg0fPt2DuO9/
 - Ref. 2150NL | DISPONIBLE | Renault Captur Techno TCe 90 CV Gris Casiopea con techo negro | 31/03/2026 | consultar kilómetros (demostración) | Gasolina etiqueta C | contado 23.900 €, financiado 21.500 € (min. 6.000 EUR), Preference 20.000 € | IG 12/12/2026 9:00 https://www.instagram.com/p/Dg12Na8jFaa/

@@ -3,7 +3,7 @@
  "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2026-12-21 09:29 (Europe/Madrid)",
+ "actualizado": "2026-12-21 11:29 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -80,8 +80,8 @@
   },
   {
    "ref": "0413NH",
-   "estado": "disponible",
-   "aviso": null,
+   "estado": "reservado",
+   "aviso": "Reservado el 21/12/2026 (revision 11:30): no publicar como disponible ni con simulacion de cuota.",
    "fecha_publicacion_instagram": "11/12/2026",
    "instagram_url": "https://www.instagram.com/p/DgzjTmiD3UY/",
    "coche": "Renault Captur Techno Eco-G GLP 100 CV",
@@ -100,7 +100,7 @@
    "cuota_ejemplo": null,
    "galeria_original_url": "https://auto.nextlane.com/public/player/61e8b80de1fe482d77bc9a652b39a2893ef81b95e2ae89195989475e15fe76a872ff9ab28ee4bbeeebaf2c0b24ecd0ddf66f4fafb2b2d9209a7ef6226be91097",
    "texto_publicacion": "Renault Captur Techno Eco-G GLP 100 CV, en Gris Casiopea con techo negro.\nMatriculado el 28/11/2025, con 7.269 km. GLP, con etiqueta ECO.\n\nEs un SUV compacto casi nuevo, con muy pocos kilómetros, y con GLP gastas menos en combustible y tienes etiqueta ECO para entrar en las zonas de bajas emisiones.\n\nExtras, explicados:\nPack Safety: ayudas a la conducción para ir más seguro en carretera y en ciudad.\nCarrocería bitono: el techo negro contrasta con el gris del resto del coche, se ve en las fotos y le da un aspecto más moderno.\nRetrovisores exteriores negros y eléctricos, plegables, que se ajustan desde dentro y se pliegan al aparcar.\nFaros LED, llantas de aleación y pantalla multimedia con navegación, que se ven en las fotos.\n\nContado: 23.900 €\nFinanciado: 20.500 €, mínimo 6.000 €\nCompra flexible Preference: 19.500 €\n\nLo tienes en nuestro concesionario oficial en Badajoz. Si no eres de Badajoz, también te lo podemos llevar a cualquier punto de la península, consúltanos el transporte.\n\n¿Quieres verlo en persona o que te hagamos un vídeo del coche? Escríbenos y te lo enseñamos sin compromiso.\n\nJosé Godoy, 685579374\n\nAccede a nuestra web: https://cochesextremadura.github.io/\n\n#Renault #Captur #OcasionBadajoz #CocheOcasion",
-   "actualizado": "13/12/2026 (comprobado en el listado de las 9:00: sigue listado, sin cambio de precio ni km)",
+   "actualizado": "21/12/2026 revision 11:30: pasa a reservado en el listado",
    "foto_web_url": "https://cochesextremadura.github.io/assets/cars/vo-44603.jpg.b64",
    "fotos": [
     {
