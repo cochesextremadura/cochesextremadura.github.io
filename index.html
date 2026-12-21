@@ -171,6 +171,7 @@ a{color:inherit}
   padding:9px 11px;font-size:13.5px;line-height:1.45;min-height:124px;display:flex;align-items:center}
 .cuota-line.alt{background:rgba(12,122,62,.12);background:color-mix(in srgb,var(--good) 12%,transparent);color:var(--ink)}
 .cuota-line.alt b{color:var(--ink);font-size:15px}
+.cuota-line.solo-seguro{min-height:0}
 .cuota-line .free-ins{display:block;font-size:12.5px;line-height:1.4;font-weight:800;color:var(--good);margin-top:5px}
 @media (prefers-color-scheme:dark){.cuota-line .free-ins{color:#57d38d}}
 .cuota-line b{font-size:17px;font-weight:900;font-variant-numeric:tabular-nums}
@@ -788,7 +789,7 @@ footer .wrap{border-top:1px solid var(--line);padding-top:18px}
       <a href="#tasamos">Tasamos tu coche <small>precio por WhatsApp</small></a>
     </div>
     <div class="stats">
-      <div class="stat"><b id="stat-avail">—</b><small>coches disponibles</small></div>
+      <div class="stat"><b id="stat-avail">—</b><small>coches en el listado</small></div>
       <div class="stat"><b id="stat-from">—</b><small>precio desde</small></div>
       <div class="stat"><b>Península</b><small>transporte a tu puerta</small></div>
     </div>
@@ -1517,7 +1518,7 @@ function priceExtraHtml(c){
   if (isSeminuevo(c))
     out += '<p class="price-ins">Con seguro a todo riesgo con franquicia.</p>';
   if (c.pref || c.fin)
-    out += '<a class="btn sim" href="#busca-por-cuota" id="d-cuota-btn">Buscar por cuota, sin registrarte</a>';
+    out += '<a class="btn sim" href="#busca-por-cuota" id="d-cuota-btn">Buscar por cuota</a>';
   return out;
 }
 /* Estado en el listado: vtas = disponible en ventas, demo = vehículo de
@@ -1594,12 +1595,10 @@ function cuotaLine(c){
     '/mes, protección de pagos incluida, y ' +
     '<b>ahórrate ' + eur(Math.round(info.net)) + '</b> frente al contado.' +
     freeInsLine(c) + '</span></div>';
-  if (c.pref) return '<div class="cuota-line alt"><span>Preference <b>' + eur(c.pref) +
-    '</b>. <b>Busca por tu cuota</b> con tu entrada, sin registrarte.' +
-    freeInsLine(c) + '</span></div>';
-  if (c.fin) return '<div class="cuota-line alt"><span>Precio financiado <b>' + eur(c.fin) + '</b>' +
-    (c.fin === c.contado ? ', igual que al contado.' : '.') +
-    ' <b>Busca por tu cuota</b>, sin registrarte.' + freeInsLine(c) + '</span></div>';
+  if (c.pref || c.fin){
+    var ins = freeInsLine(c);
+    return ins ? '<div class="cuota-line alt solo-seguro"><span>' + ins + '</span></div>' : "";
+  }
   if (c.prevContado && c.prevContado > c.contado)
     return '<div class="cuota-line alt"><span><b>Bajada de precio:</b> antes ' +
       eur(c.prevContado) + ', ahora <b>' + eur(c.contado) + ' al contado</b>.' +
@@ -2960,9 +2959,13 @@ window.addEventListener("popstate", routeFromHash);
     waLink(c, "Lo he visto como coche de la semana en el blog. ¿Sigue disponible?");
 })();
 
-/* stats */
+/* stats: arriba el total de coches del listado publicado, la misma cifra
+   que el contador bajo los filtros (incluye demostración, preparación,
+   reservados y vendidos recientes, que también salen en la parrilla).
+   Antes arriba salían solo los disponibles en ventas y las dos cifras
+   se contradecían (91 frente a 130). */
 var avail = CARS.filter(function(c){ return c.status === "vtas" && !c.reserved && !c.sold; });
-document.getElementById("stat-avail").textContent = avail.length;
+document.getElementById("stat-avail").textContent = CARS.length;
 document.getElementById("stat-from").textContent = eur(Math.min.apply(null, avail.map(best)));
 document.getElementById("updated").textContent = "Listado actualizado el " + UPDATED + " · se revisa cada mañana";
 document.getElementById("foot-updated").textContent = "Listado actualizado el " + UPDATED + ". Coches Extremadura · José Godoy · 685 57 93 74";
