@@ -207,6 +207,7 @@ a{color:inherit}
 .empty{padding:48px 16px;text-align:center;color:var(--muted);font-size:16px;font-weight:600}
 .grid-loading{grid-column:1/-1;padding:48px 16px;text-align:center;color:var(--muted);font-size:16px;font-weight:700}
 
+.daily{padding-top:18px}.daily h2{font-size:clamp(21px,3.4vw,28px);font-weight:900;margin:0 0 2px;letter-spacing:-.01em}.daily .sub{margin:0 0 6px;color:var(--muted,#5a6472)}
 .grid-title{font-size:clamp(21px,3.4vw,28px);font-weight:900;margin:14px 0 2px;letter-spacing:-.01em}
 .quick{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:18px 0 2px}
 .quick span{font-weight:800;color:var(--muted);font-size:14px;margin-right:2px}
@@ -800,6 +801,13 @@ footer .wrap{border-top:1px solid var(--line);padding-top:18px}
     <p class="hero-cuota"><a class="btn" href="#busca-por-cuota">Buscar por cuota, sin registrarte</a></p>
     <p class="updated" id="updated"></p>
   </div>
+</section>
+
+
+<section class="daily wrap" id="destacados-hoy" aria-labelledby="daily-title">
+  <h2 id="daily-title">Destacados de hoy</h2>
+  <p class="sub" id="daily-sub">Tres coches del listado que rotan cada día: uno barato, uno familiar o SUV y uno ECO o híbrido. Precio Preference si lo hay; si no, financiado.</p>
+  <div class="grid" id="daily-grid"></div>
 </section>
 
 <div class="filters" id="filters">
@@ -3279,6 +3287,65 @@ document.getElementById("nov-enviar").addEventListener("click", function(){
   }).catch(function(){ btn.disabled = false; msg.textContent = "No se ha podido guardar. Inténtalo de nuevo o escríbenos por WhatsApp."; });
 });
 
+
+/* ---- Destacados de hoy: rotación diaria aprobada por Jose 21/12/2026 ----
+   3 coches reales del listado, distintos cada día y sin repetir modelo:
+   uno barato, uno familiar/SUV y uno ECO/híbrido. Twizy como máximo 1 y
+   no a diario (solo 1 de cada 4 días, en el hueco barato). Reservados y
+   vendidos quedan fuera solos, porque la selección sale de CARS en cada
+   carga. El domingo la sección se llama «Los coches de la semana». */
+function dailyPicks(fecha, sinEvitarAyer){
+  var d = fecha || new Date();
+  var seed = Math.floor(Date.UTC(d.getFullYear(), d.getMonth(), d.getDate()) / 86400000);
+  var ayer = {};
+  if (!sinEvitarAyer){
+    dailyPicks(new Date(d.getFullYear(), d.getMonth(), d.getDate() - 1), true)
+      .forEach(function(x){ ayer[x.c.ref] = 1; });
+  }
+  var SUV = ["Captur","Duster","Austral","Arkana","Symbioz","Espace","Jogger","Bigster","Kadjar","Koleos","Scenic","Sandero Stepway","Rafale"];
+  var pool = CARS.map(function(c,i){ return {c:c,i:i}; }).filter(function(x){
+    var c = x.c;
+    if (c.sold || c.reserved || !c.img || !best(c)) return false;
+    if (c.status === "prep") return false;
+    if (isVan(c)) return false;
+    if (c.model !== "Twizy" && (c.km == null || c.km === 1)) return false;
+    return true;
+  }).sort(function(a,b){ return a.c.ref < b.c.ref ? -1 : 1; });
+  var usados = {}, modelos = {}, picks = [];
+  function take(lista, paso){
+    if (!lista.length) return null;
+    for (var k = 0; k < lista.length; k++){
+      var x = lista[(seed * paso + k) % lista.length];
+      if (usados[x.c.ref] || modelos[x.c.model] || ayer[x.c.ref]) continue;
+      usados[x.c.ref] = 1; modelos[x.c.model] = 1; picks.push(x); return x;
+    }
+    return null;
+  }
+  var twizy = pool.filter(function(x){ return x.c.model === "Twizy"; });
+  var barato = pool.filter(function(x){ return x.c.model !== "Twizy" && best(x.c) <= 16000; });
+  var familiar = pool.filter(function(x){ return SUV.indexOf(x.c.model) >= 0; });
+  var eco = pool.filter(function(x){ return x.c.model !== "Twizy" && (etiqueta(x.c) === "ECO" || etiqueta(x.c) === "CERO"); });
+  if (seed % 4 === 0 && twizy.length) take(twizy, 1); else take(barato, 7);
+  take(familiar, 11);
+  take(eco, 13);
+  if (picks.length < 3) take(pool, 17);
+  if (picks.length < 3) take(pool, 19);
+  return picks.slice(0, 3);
+}
+function renderDaily(){
+  var gridEl = document.getElementById("daily-grid");
+  if (!gridEl) return;
+  var hoy = new Date();
+  if (hoy.getDay() === 0){
+    document.getElementById("daily-title").textContent = "Los coches de la semana";
+    document.getElementById("daily-sub").textContent = "Los tres coches de esta semana: uno barato, uno familiar o SUV y uno ECO o híbrido. Precio Preference si lo hay; si no, financiado.";
+  }
+  var picks = dailyPicks(hoy);
+  gridEl.innerHTML = picks.map(function(x){ return card(x.c, x.i, false); }).join("");
+  fixBlankTargets(gridEl);
+}
+
+renderDaily();
 render();
 routeFromHash();
 </script>
