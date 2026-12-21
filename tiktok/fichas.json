@@ -3,7 +3,7 @@
  "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2026-12-21 11:29 (Europe/Madrid)",
+ "actualizado": "2026-12-21 15:27 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -1288,6 +1288,32 @@
    "galeria_original_url": "",
    "texto_publicacion": "¡Jogger híbrido de 7 plazas, sin enchufe! 🚗 Dacia Jogger Extreme Go Hybrid 140 CV · 7 plazas en gris pizarra, matriculado el 25/02/2025 y con 24.667 km.\n\nEs híbrido sin enchufe: la batería se carga sola al circular y al frenar, no tienes que enchufarlo. En ciudad gasta prácticamente nada y en carretera también mantiene un consumo bajo. Etiqueta ECO.\n\nEquipamiento: acabado Extreme Go, el más equipado de la gama, con su equipamiento de serie cerrado (sin extras adicionales de fábrica). Garantía Dacia de 7 años desde la matriculación con los mantenimientos oficiales.\n\nPrecios: Preference 22.500 € · Financiado 23.500 € (financiación mínima 6.000 €) · Contado 25.500 €. ¡Cómpralo ya y te llevas de regalo 1 año de seguro a todo riesgo con franquicia! Promoción válida hasta el 31 de este mes.\n\nEste coche y muchos más disponibles. Si estás en Extremadura, ven a verlo; si estás fuera, te mandamos tu coche a casa, en cualquier punto de la península (consultar coste de transporte).\n\nJosé Godoy · 685579374\nRef. 1827MY\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#DaciaJogger #JoggerHibrido #7Plazas #EtiquetaECO #CochesExtremadura #SeminuevosBadajoz #DaciaExtremadura #CocheFamiliar",
    "actualizado": "21/12/2026 (publicado a las 9:00; listado sin cambios, disponible, sin reserva)",
+   "fotos": [],
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
+  },
+  {
+   "ref": "4254MZ",
+   "estado": "disponible",
+   "aviso": "Publicado 21/12/2026 14:00 en Instagram, Facebook y grupos SOLO COCHES - ESPAÑA y VENTA SEGUNDA MANO EXTREMADURA. Listado releído en vivo antes de publicar: disponible, sin reserva, mismos precios/km del plan semanal aprobado. Fotos RENEW del PDF verificadas: Duster gris pizarra.",
+   "fecha_publicacion_instagram": "21/12/2026 14:00",
+   "instagram_url": "https://www.instagram.com/p/DhNixxAE49d/",
+   "coche": "Dacia Duster Expression Hybrid 140 CV",
+   "color": "Gris Pizarra",
+   "matriculacion": "18/03/2025",
+   "km_texto": "38.179 km",
+   "km": 38179,
+   "combustible": "Híbrido gasolina",
+   "etiqueta": "ECO",
+   "precios_eur": {
+    "contado": 24700,
+    "financiado": 22700,
+    "preference": 21700,
+    "financiado_minimo": 6000
+   },
+   "cuota_ejemplo": null,
+   "galeria_original_url": "https://drive.google.com/file/d/1hImpn7jVzlOSOkVMc5sLVz_274mKmf1_/view?usp=sharing",
+   "texto_publicacion": "¡Duster híbrido y automático, sin enchufe! 🚗 Dacia Duster Expression Hybrid 140 CV en gris pizarra, matriculado el 18/03/2025 y con 38.179 km.\n\nMotor híbrido sin enchufe, con etiqueta ECO. No hay que cargarlo: se recarga solo circulando y frenando. En ciudad el gasto es prácticamente nada y en carretera sigue siendo bajo.\n\nExtras: pintura metalizada gris pizarra y rueda de repuesto de tamaño reducido, para no quedarte tirado con un pinchazo. Garantía Dacia de 7 años desde la matriculación con los mantenimientos oficiales.\n\nPrecios: Preference 21.700 € · Financiado 22.700 € (financiación mínima 6.000 €) · Contado 24.700 €. ¡Cómpralo ya y te llevas de regalo 1 año de seguro a todo riesgo con franquicia! Promoción válida hasta el 31 de este mes.\n\nEste coche y muchos más disponibles. Si estás en Extremadura, ven a verlo; si estás fuera, te mandamos tu coche a casa, en cualquier punto de la península (consultar coste de transporte).\n\nJosé Godoy · 685579374\nRef. 4254MZ\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#DaciaDuster #DusterHibrido #EtiquetaECO #CochesExtremadura #SeminuevosBadajoz #DaciaExtremadura #SUV",
+   "actualizado": "21/12/2026 (publicado a las 14:00; listado en vivo sin cambios para este coche, disponible, sin reserva)",
    "fotos": [],
    "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   }
