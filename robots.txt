@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /tiktok/
 
 Sitemap: https://cochesextremadura.github.io/sitemap.xml
