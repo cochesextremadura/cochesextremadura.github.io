@@ -1,1 +1,1 @@
-document.querySelectorAll('img').forEach(i=>{i.onerror=()=>{fetch(i.src+'.b64').then(r=>r.text()).then(t=>{i.onerror=null;i.src='data:image/jpeg;base64,'+t.replace(/\s/g,'')}).catch(()=>i.remove())}});
+document.querySelectorAll('img').forEach(i=>{if(i.src.startsWith('http')&&!i.src.includes('/assets/cars/'))return;i.onerror=()=>{fetch(i.src+'.b64').then(r=>r.text()).then(t=>{i.onerror=null;i.src='data:image/jpeg;base64,'+t.replace(/\s/g,'')}).catch(()=>i.remove())}});
