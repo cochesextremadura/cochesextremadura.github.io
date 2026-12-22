@@ -3,7 +3,7 @@
  "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2026-12-22 17:01 (Europe/Madrid)",
+ "actualizado": "2026-12-22 20:25 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -1392,6 +1392,32 @@
    "galeria_original_url": "https://drive.google.com/file/d/1h3CbSc4tym6oFuRHw0mRuxb9nM2FjRRa/view?usp=sharing",
    "texto_publicacion": "¡Clio diésel de consumo muy bajo para hacer kilómetros! 🚗 Renault Clio Evolution dCi 100 CV en gris pizarra, matriculado el 19/05/2025 y con 25.846 km.\n\nDiésel de consumo muy bajo, pensado para hacer kilómetros gastando poco.\n\nExtras: Pack Look Plus con llantas de aleación y cristales traseros tintados, navegador Easy Link para no perderte, tarjeta manos libres para abrir y arrancar sin sacar la llave, freno eléctrico, cámara trasera para aparcar sin sustos, neumáticos todo tiempo y rueda de repuesto de emergencia. Garantía de concesionario oficial Renault desde la matriculación (origen B.B., hasta 4 años, mínimo 1), ampliable.\n\nPrecios: Preference 17.900 € · Financiado 18.900 € (financiación mínima 6.000 €) · Contado 20.900 €. ¡Cómpralo ya y te llevas de regalo 1 año de seguro a todo riesgo con franquicia! Promoción válida hasta el 31 de este mes.\n\nEste coche y muchos más disponibles. Si estás en Extremadura, ven a verlo; si estás fuera, te mandamos tu coche a casa, en cualquier punto de la península (consultar coste de transporte).\n\nJosé Godoy · 685579374\nRef. 8442NB\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#RenaultClio #ClioDiesel #CochesExtremadura #SeminuevosBadajoz #RenaultExtremadura #CocheDiesel",
    "actualizado": "22/12/2026 (publicado a las 14:00; hoja releída en vivo, disponible, sin reserva)",
+   "fotos": [],
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
+  },
+  {
+   "ref": "8929MZ",
+   "estado": "disponible",
+   "aviso": "Publicado 22/12/2026 20:00 en Instagram, Facebook página y grupo VENTA COCHES MERIDA Y COMARCA. Grupo Venta coches segunda mano incierto por reinicio del servicio, no aparece publicado, no reintentado. Hoja releída en vivo antes de publicar: disponible, sin reserva, mismos precios/km del plan semanal aprobado.",
+   "fecha_publicacion_instagram": "22/12/2026 20:00",
+   "instagram_url": "https://www.instagram.com/p/DhQwV-UjHfm/",
+   "coche": "Renault Clio Techno GLP 100 CV",
+   "color": "Gris Pizarra",
+   "matriculacion": "17/03/2025",
+   "km_texto": "42.093 km",
+   "km": 42093,
+   "combustible": "GLP/gasolina",
+   "etiqueta": "ECO",
+   "precios_eur": {
+    "contado": 19900,
+    "financiado": 17000,
+    "preference": 16000,
+    "financiado_minimo": 6000
+   },
+   "cuota_ejemplo": null,
+   "galeria_original_url": "https://drive.google.com/file/d/1aqIl4doE48IqOdLLQxQwgetYxWjzB88f/view?usp=sharing",
+   "texto_publicacion": "¡Clio GLP con etiqueta ECO y litro mucho más barato! 🚗 Renault Clio Techno GLP 100 CV en gris pizarra, matriculado el 17/03/2025 y con 42.093 km.\n\nGLP con doble depósito GLP/gasolina y etiqueta ECO: el litro de GLP cuesta mucho menos que el de gasolina, y si se acaba el GLP sigues con gasolina.\n\nExtras: Pack City con sensores delanteros y traseros y cámara trasera de aparcamiento para aparcar sin sustos, Pack Driving con luces de carretera automáticas, lector de señales de tráfico y control de crucero adaptativo para viajar más descansado, y pantalla completa con navegación. Garantía de concesionario oficial Renault desde la matriculación (origen B.B., hasta 4 años, mínimo 1), ampliable.\n\nPrecios: Preference 16.000 € · Financiado 17.000 € (financiación mínima 6.000 €) · Contado 19.900 €. ¡Cómpralo ya y te llevas de regalo 1 año de seguro a todo riesgo con franquicia! Promoción válida hasta el 31 de este mes.\n\nEste coche y muchos más disponibles. Si estás en Extremadura, ven a verlo; si estás fuera, te mandamos tu coche a casa, en cualquier punto de la península (consultar coste de transporte).\n\nJosé Godoy · 685579374\nRef. 8929MZ\nFicha completa: https://cochesextremadura.github.io/#8929MZ\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#RenaultClio #ClioGLP #EtiquetaECO #CochesExtremadura #SeminuevosBadajoz #RenaultExtremadura",
+   "actualizado": "22/12/2026 (publicado a las 20:00; hoja releída en vivo, disponible, sin reserva)",
    "fotos": [],
    "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   }
