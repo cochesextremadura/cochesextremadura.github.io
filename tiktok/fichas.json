@@ -3,7 +3,7 @@
  "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2026-12-22 09:42 (Europe/Madrid)",
+ "actualizado": "2026-12-22 14:41 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -1366,6 +1366,32 @@
    "galeria_original_url": "",
    "texto_publicacion": "¡Bigster híbrido de 155 CV con techo panorámico y cámaras 360º! 🚗 Dacia Bigster Journey Hybrid 155 CV en azul índigo, matriculado el 04/11/2025 y con 28.033 km.\n\nEs híbrido sin enchufe: la batería se carga sola al circular y al frenar, no tienes que enchufarlo. En ciudad gasta prácticamente nada y en carretera también mantiene un consumo bajo. Etiqueta ECO.\n\nExtras: techo panorámico para viajar con luz, cámaras 360º para aparcar sin sustos, Pack Parking, llantas de 19 pulgadas, diferencial optimizado y rueda de repuesto. Garantía Dacia de 7 años desde la matriculación con los mantenimientos oficiales.\n\nPrecios: Preference 27.300 € · Financiado 28.300 € (financiación mínima 6.000 €) · Contado 29.800 €. ¡Cómpralo ya y te llevas de regalo 1 año de seguro a todo riesgo con franquicia! Promoción válida hasta el 31 de este mes.\n\nEste coche y muchos más disponibles. Si estás en Extremadura, ven a verlo; si estás fuera, te mandamos tu coche a casa, en cualquier punto de la península (consultar coste de transporte).\n\nJosé Godoy · 685579374\nRef. 4464NH\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#DaciaBigster #BigsterHibrido #EtiquetaECO #CochesExtremadura #SeminuevosBadajoz #DaciaExtremadura #SUV",
    "actualizado": "22/12/2026 (publicado a las 9:00; listado 8:30 sin cambios, disponible, sin reserva)",
+   "fotos": [],
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
+  },
+  {
+   "ref": "8442NB",
+   "estado": "disponible",
+   "aviso": "Publicado 22/12/2026 14:00 en Instagram, Facebook y grupos SOLO COCHES - ESPAÑA y VENTA SEGUNDA MANO EXTREMADURA. Hoja releída en vivo antes de publicar: disponible, sin reserva, mismos precios/km del plan semanal aprobado. Fotos RENEW verificadas: Clio gris pizarra. Reserva nueva 11:30: 1874MGC (no publicado).",
+   "fecha_publicacion_instagram": "22/12/2026 14:00",
+   "instagram_url": "https://www.instagram.com/p/DhQHO8VDvMS/",
+   "coche": "Renault Clio Evolution dCi 100 CV",
+   "color": "Gris Pizarra",
+   "matriculacion": "19/05/2025",
+   "km_texto": "25.846 km",
+   "km": 25846,
+   "combustible": "Diésel",
+   "etiqueta": "",
+   "precios_eur": {
+    "contado": 20900,
+    "financiado": 18900,
+    "preference": 17900,
+    "financiado_minimo": 6000
+   },
+   "cuota_ejemplo": null,
+   "galeria_original_url": "https://drive.google.com/file/d/1h3CbSc4tym6oFuRHw0mRuxb9nM2FjRRa/view?usp=sharing",
+   "texto_publicacion": "¡Clio diésel de consumo muy bajo para hacer kilómetros! 🚗 Renault Clio Evolution dCi 100 CV en gris pizarra, matriculado el 19/05/2025 y con 25.846 km.\n\nDiésel de consumo muy bajo, pensado para hacer kilómetros gastando poco.\n\nExtras: Pack Look Plus con llantas de aleación y cristales traseros tintados, navegador Easy Link para no perderte, tarjeta manos libres para abrir y arrancar sin sacar la llave, freno eléctrico, cámara trasera para aparcar sin sustos, neumáticos todo tiempo y rueda de repuesto de emergencia. Garantía de concesionario oficial Renault desde la matriculación (origen B.B., hasta 4 años, mínimo 1), ampliable.\n\nPrecios: Preference 17.900 € · Financiado 18.900 € (financiación mínima 6.000 €) · Contado 20.900 €. ¡Cómpralo ya y te llevas de regalo 1 año de seguro a todo riesgo con franquicia! Promoción válida hasta el 31 de este mes.\n\nEste coche y muchos más disponibles. Si estás en Extremadura, ven a verlo; si estás fuera, te mandamos tu coche a casa, en cualquier punto de la península (consultar coste de transporte).\n\nJosé Godoy · 685579374\nRef. 8442NB\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#RenaultClio #ClioDiesel #CochesExtremadura #SeminuevosBadajoz #RenaultExtremadura #CocheDiesel",
+   "actualizado": "22/12/2026 (publicado a las 14:00; hoja releída en vivo, disponible, sin reserva)",
    "fotos": [],
    "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   }
