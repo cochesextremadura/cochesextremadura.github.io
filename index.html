@@ -732,6 +732,15 @@ footer .wrap{border-top:1px solid var(--line);padding-top:18px}
 .bc-result p{margin:4px 0;color:var(--muted);font-size:14px}
 .bc-result .btn{margin-top:10px}
 #bc-msg{font-weight:700;margin-top:10px}
+
+/* Galeria interna y encuadre (Jose 21/12/2026): coche entero, sin recorte */
+.card-photo img,.modal-photo img{object-fit:contain!important;object-position:50% 50%}
+#galeria-visor{position:fixed;inset:0;z-index:9999;background:rgba(10,12,14,.92);display:none;flex-direction:column}
+#galeria-visor.abierto{display:flex}
+#galeria-visor .gv-bar{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:10px 14px;color:#fff;font-weight:700}
+#galeria-visor .gv-bar a{color:#fff;text-decoration:underline;font-weight:600}
+#galeria-visor button{background:#fff;border:0;border-radius:10px;padding:8px 14px;font-weight:800;cursor:pointer}
+#galeria-visor iframe{flex:1;width:100%;border:0;background:#111}
 </style>
 <script>
 /* Fotos: en GitHub Pages las fotos viajan como texto (.jpg.b64) porque el
@@ -3508,6 +3517,37 @@ routeFromHash();
     }).catch(function(e){
       msg.textContent=e.message||"No se ha podido tasar ahora. Inténtalo de nuevo o mándanoslo por WhatsApp.";
     }).then(function(){btn.disabled=false;});
+  });
+})();
+</script>
+
+<script>
+/* Visor interno de fotos: la galeria se abre dentro de la web sin salir a
+   otra pagina. Solo fuentes de galeria conocidas (RENEW wrap360 y PLAYER
+   Nextlane/Stampyt); el resto sigue abriendo fuera como hasta ahora.
+   Siempre queda el enlace de reserva por si una fuente bloquea incrustar. */
+(function(){
+  var HOSTS={"www.wrap360.eu":1,"auto.nextlane.com":1,"stampotheque.stamp.yt":1};
+  var visor=document.createElement("div");visor.id="galeria-visor";
+  visor.setAttribute("role","dialog");visor.setAttribute("aria-label","Galería de fotos del coche");
+  visor.innerHTML='<div class="gv-bar"><span>Fotos del coche</span>'+
+    '<a id="gv-externo" target="_blank" rel="noopener">Abrir galería en ventana nueva ↗</a>'+
+    '<button type="button" id="gv-cerrar">Cerrar ✕</button></div>'+
+    '<iframe id="gv-frame" title="Galería de fotos" allowfullscreen loading="lazy"></iframe>';
+  document.body.appendChild(visor);
+  var frame=visor.querySelector("#gv-frame"), ext=visor.querySelector("#gv-externo");
+  function cerrar(){visor.classList.remove("abierto");frame.src="about:blank";document.body.style.overflow="";}
+  visor.querySelector("#gv-cerrar").addEventListener("click",cerrar);
+  document.addEventListener("keydown",function(e){if(e.key==="Escape"&&visor.classList.contains("abierto"))cerrar();});
+  document.addEventListener("click",function(e){
+    var a=e.target.closest?e.target.closest("a[href]"):null;
+    if(!a||a.id==="gv-externo")return;
+    if((a.textContent||"").indexOf("Ver fotos")<0)return;
+    var u;try{u=new URL(a.href);}catch(_){return;}
+    if(!HOSTS[u.hostname])return;
+    e.preventDefault();
+    ext.href=a.href;frame.src=a.href;
+    visor.classList.add("abierto");document.body.style.overflow="hidden";
   });
 })();
 </script>
