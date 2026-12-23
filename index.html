@@ -2990,7 +2990,7 @@ window.addEventListener("popstate", routeFromHash);
    Preference y foto real, con fecha límite el domingo de esa semana. */
 (function fillBlogWeek(){
   var pool = CARS.filter(function(c){
-    return c.status === "vtas" && !c.reserved && !c.sold && c.pref && c.fin && c.contado && c.img && !c.orient && c.km != null;
+    return c.status === "vtas" && !c.reserved && !c.sold && c.pref && c.fin && c.contado && c.img && !c.orient && c.photos && c.km != null;
   }).sort(function(a, b){ return (b.contado - b.pref) - (a.contado - a.pref); }).slice(0, 8);
   if (!pool.length) return;
   var now = new Date();
@@ -3392,7 +3392,7 @@ function dailyPicks(fecha, sinEvitarAyer){
   var SUV = ["Captur","Duster","Austral","Arkana","Symbioz","Espace","Jogger","Bigster","Kadjar","Koleos","Scenic","Sandero Stepway","Rafale"];
   var pool = CARS.map(function(c,i){ return {c:c,i:i}; }).filter(function(x){
     var c = x.c;
-    if (c.sold || c.reserved || !c.img || !best(c)) return false;
+    if (c.sold || c.reserved || !c.img || c.orient || !c.photos || !best(c)) return false;
     if (c.status === "prep") return false;
     if (isVan(c)) return false;
     if (c.model !== "Twizy" && (c.km == null || c.km === 1)) return false;
