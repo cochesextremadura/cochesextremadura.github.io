@@ -3,7 +3,7 @@
  "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2026-12-23 09:43 (Europe/Madrid)",
+ "actualizado": "2026-12-23 15:11 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -1444,6 +1444,32 @@
    "galeria_original_url": "https://drive.google.com/file/d/1F7SlL5RW1W1TqXG2oA94kGu0vb78yh-h/view?usp=sharing",
    "texto_publicacion": "¡Clio GLP con etiqueta ECO y litro mucho más barato! 🚗 Renault Clio Techno GLP 100 CV en gris pizarra, matriculado el 17/03/2025 y con 35.352 km.\n\nTiene doble depósito GLP/gasolina: el litro de GLP cuesta mucho menos que el de gasolina y, si se acaba el GLP, sigues con gasolina sin parar.\n\nCámara trasera de aparcamiento para aparcar sin sustos, ayudas a la conducción y pantalla completa con navegación.\n\nPrecios: Preference 16.000 € · Financiado 17.000 € (financiación mínima 6.000 €) · Contado 19.900 €. ¡Cómpralo ya y te llevas de regalo 1 año de seguro a todo riesgo con franquicia! Promoción válida hasta el 31 de este mes.\n\nEste coche y muchos más disponibles. Si estás en Extremadura, ven a verlo; si estás fuera, te mandamos tu coche a casa, en cualquier punto de la península (consultar coste de transporte).\n\nJosé Godoy · 685579374\nRef. 8922MZ\nFicha completa: https://cochesextremadura.github.io/#8922MZ\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#RenaultClio #ClioGLP #EtiquetaECO #CochesExtremadura #SeminuevosBadajoz #RenaultExtremadura",
    "actualizado": "23/12/2026 (publicado a las 9:00; hoja releída en vivo, disponible, sin reserva)",
+   "fotos": [],
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
+  },
+  {
+   "ref": "3470NK",
+   "estado": "disponible",
+   "aviso": "Publicado 23/12/2026 14:00 en Instagram, Facebook página y grupo VENTA SEGUNDA MANO EXTREMADURA (SOLO COCHES - ESPAÑA incierto por reinicio, sin rastro al buscar, no reintentado). Hoja releída en vivo antes de publicar: disponible, sin reserva, mismos precios/km del plan semanal aprobado.",
+   "fecha_publicacion_instagram": "23/12/2026 14:00",
+   "instagram_url": "https://www.instagram.com/p/DhSsxauDiYf/",
+   "coche": "Renault Clio Techno EDC TCe 115 CV",
+   "color": "Gris Zinc",
+   "matriculacion": "19/02/2026",
+   "km_texto": "30.595 km",
+   "km": 30595,
+   "combustible": "Gasolina",
+   "etiqueta": "",
+   "precios_eur": {
+    "contado": 22800,
+    "financiado": 21200,
+    "preference": 20200,
+    "financiado_minimo": 6000
+   },
+   "cuota_ejemplo": null,
+   "galeria_original_url": "https://drive.google.com/file/d/1eaSJje6S4-EP_w8QFyV6juacJs05r48G/view?usp=sharing",
+   "texto_publicacion": "¡Clio automático matriculado en 2026, para olvidarte del embrague! 🚗 Renault Clio Techno EDC TCe 115 CV en gris zinc, matriculado el 19/02/2026 y con 30.595 km.\n\nCambio automático EDC: suave en ciudad, cómodo en carretera y sin cambiar de marcha en los atascos.\n\nCámara trasera de aparcamiento y ayuda al aparcamiento, para aparcar sin sustos en cualquier hueco.\n\nPrecios: Preference 20.200 € · Financiado 21.200 € (financiación mínima 6.000 €) · Contado 22.800 €. ¡Cómpralo ya y te llevas de regalo 1 año de seguro a todo riesgo con franquicia! Promoción válida hasta el 31 de este mes.\n\nEste coche y muchos más disponibles. Si estás en Extremadura, ven a verlo; si estás fuera, te mandamos tu coche a casa, en cualquier punto de la península (consultar coste de transporte).\n\nJosé Godoy · 685579374\nRef. 3470NK\nFicha completa: https://cochesextremadura.github.io/#3470NK\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#RenaultClio #ClioAutomatico #CochesExtremadura #SeminuevosBadajoz #RenaultExtremadura",
+   "actualizado": "23/12/2026 (publicado a las 14:00; hoja releída en vivo, disponible, sin reserva)",
    "fotos": [],
    "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   }
