@@ -3,7 +3,7 @@
  "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2026-12-22 21:45 (Europe/Madrid)",
+ "actualizado": "2026-12-23 09:43 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -1418,6 +1418,32 @@
    "galeria_original_url": "https://www.wrap360.eu/public-access/codes/9306/sets/28884/export/gallery?api_key=cb6e2173e59d6c8cc2be42ff697944b1fd37f80e577de21fe904e1a951396747",
    "texto_publicacion": "¡Clio GLP con etiqueta ECO y litro mucho más barato! 🚗 Renault Clio Techno GLP 100 CV en gris pizarra, matriculado el 17/03/2025 y con 42.093 km.\n\nGLP con doble depósito GLP/gasolina y etiqueta ECO: el litro de GLP cuesta mucho menos que el de gasolina, y si se acaba el GLP sigues con gasolina.\n\nExtras: Pack City con sensores delanteros y traseros y cámara trasera de aparcamiento para aparcar sin sustos, Pack Driving con luces de carretera automáticas, lector de señales de tráfico y control de crucero adaptativo para viajar más descansado, y pantalla completa con navegación. Garantía de concesionario oficial Renault desde la matriculación (origen B.B., hasta 4 años, mínimo 1), ampliable.\n\nPrecios: Preference 16.000 € · Financiado 17.000 € (financiación mínima 6.000 €) · Contado 19.900 €. ¡Cómpralo ya y te llevas de regalo 1 año de seguro a todo riesgo con franquicia! Promoción válida hasta el 31 de este mes.\n\nEste coche y muchos más disponibles. Si estás en Extremadura, ven a verlo; si estás fuera, te mandamos tu coche a casa, en cualquier punto de la península (consultar coste de transporte).\n\nJosé Godoy · 685579374\nRef. 8929MZ\nFicha completa: https://cochesextremadura.github.io/#8929MZ\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#RenaultClio #ClioGLP #EtiquetaECO #CochesExtremadura #SeminuevosBadajoz #RenaultExtremadura",
    "actualizado": "22/12/2026 (publicado a las 20:00; hoja releída en vivo, disponible, sin reserva)",
+   "fotos": [],
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
+  },
+  {
+   "ref": "8922MZ",
+   "estado": "disponible",
+   "aviso": "Publicado 23/12/2026 9:00 en Instagram, Facebook página y grupos COMPRA-VENTA DE COCHES SEGUNDA MANO EN ANDALUCIA y compra coches. Hoja releída en vivo antes de publicar: disponible, sin reserva, mismos precios/km del plan semanal aprobado.",
+   "fecha_publicacion_instagram": "23/12/2026 9:00",
+   "instagram_url": "https://www.instagram.com/p/DhSJ3n-joov/",
+   "coche": "Renault Clio Techno GLP 100 CV",
+   "color": "Gris Pizarra",
+   "matriculacion": "17/03/2025",
+   "km_texto": "35.352 km",
+   "km": 35352,
+   "combustible": "GLP/gasolina",
+   "etiqueta": "ECO",
+   "precios_eur": {
+    "contado": 19900,
+    "financiado": 17000,
+    "preference": 16000,
+    "financiado_minimo": 6000
+   },
+   "cuota_ejemplo": null,
+   "galeria_original_url": "https://drive.google.com/file/d/1F7SlL5RW1W1TqXG2oA94kGu0vb78yh-h/view?usp=sharing",
+   "texto_publicacion": "¡Clio GLP con etiqueta ECO y litro mucho más barato! 🚗 Renault Clio Techno GLP 100 CV en gris pizarra, matriculado el 17/03/2025 y con 35.352 km.\n\nTiene doble depósito GLP/gasolina: el litro de GLP cuesta mucho menos que el de gasolina y, si se acaba el GLP, sigues con gasolina sin parar.\n\nCámara trasera de aparcamiento para aparcar sin sustos, ayudas a la conducción y pantalla completa con navegación.\n\nPrecios: Preference 16.000 € · Financiado 17.000 € (financiación mínima 6.000 €) · Contado 19.900 €. ¡Cómpralo ya y te llevas de regalo 1 año de seguro a todo riesgo con franquicia! Promoción válida hasta el 31 de este mes.\n\nEste coche y muchos más disponibles. Si estás en Extremadura, ven a verlo; si estás fuera, te mandamos tu coche a casa, en cualquier punto de la península (consultar coste de transporte).\n\nJosé Godoy · 685579374\nRef. 8922MZ\nFicha completa: https://cochesextremadura.github.io/#8922MZ\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#RenaultClio #ClioGLP #EtiquetaECO #CochesExtremadura #SeminuevosBadajoz #RenaultExtremadura",
+   "actualizado": "23/12/2026 (publicado a las 9:00; hoja releída en vivo, disponible, sin reserva)",
    "fotos": [],
    "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   }
