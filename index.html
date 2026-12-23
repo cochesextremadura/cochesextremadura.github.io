@@ -3300,8 +3300,12 @@ document.getElementById("bc-buscar").addEventListener("click", function(){
         if (r.modalidad === "credito") return;
         var normal = (res.resultados || []).filter(function(x){
           return x.ref === r.ref && x.modalidad === "credito"; })[0];
-        if (r.modalidad === "preference" && !normal) return;
-        if (normal){ r.modalidad = "ambas"; r.cuotaNormal = normal.cuota;
+        /* Ambas: Preference real + financiado calculable (precio en ficha).
+           Con backend viejo la cuota normal puede no venir si supera el
+           maximo: se indica disponible en ficha, sin inventar cuota. */
+        if (!(coche && (coche.fin || coche.contado))) return;
+        r.modalidad = "ambas";
+        if (normal){ r.cuotaNormal = normal.cuota;
           r.plazoNormal = normal.plazo; r.precioFinanciado = normal.precio;
           r.totalNormal = normal.totalAPagar; }
       }
@@ -3336,8 +3340,10 @@ document.getElementById("bc-buscar").addEventListener("click", function(){
       var totalTxt = pref
         ? '<p>Entrada + cuotas: <b>' + eur2(r.totalEntradaCuotas || (r.entrada + r.cuota * r.plazo)) + '</b> + cuota final al terminar el plazo (su importe exacto se confirma en su ficha, antes de firmar).</p>'
         : '<p>Total a pagar: <b>' + eur2(r.totalAPagar || (r.entrada + r.cuota * r.plazo)) + '</b> (entrada + ' + r.plazo + ' cuotas).</p>';
-      var ambasTxt = r.modalidad === "ambas"
+      var ambasTxt = r.modalidad === "ambas" && r.cuotaNormal
         ? '<p>También con financiación normal: <b>' + eur2(r.cuotaNormal) + '/mes</b> · ' + r.plazoNormal + ' meses · precio financiado ' + eur(r.precioFinanciado) + ' · total a pagar ' + eur2(r.totalNormal || (r.entrada + r.cuotaNormal * r.plazoNormal)) + '.</p>'
+        : r.modalidad === "ambas"
+        ? '<p>También disponible con financiación normal: su cuota se calcula en su ficha.</p>'
         : '';
       return '<article class="bc-result"><h4>' + esc(r.nombre) + '</h4>' + etiqueta +
         '<div class="bc-cuota">' + eur2(r.cuota) + '/mes</div>' +
