@@ -3287,6 +3287,28 @@ document.getElementById("bc-buscar").addEventListener("click", function(){
       msg.textContent = res.error || "No se ha podido buscar. Inténtalo de nuevo.";
       return;
     }
+    /* Jose 22-23/12/2026: Preference SOLO real del listado (Renault/Dacia);
+       Ambas = Preference real + normal calculable, una tarjeta por coche.
+       Escudo en web aunque el Apps Script aun no este redesplegado. */
+    var limpios = [];
+    (res.resultados || []).forEach(function(r){
+      var coche = CARS.filter(function(c){ return c.ref === r.ref; })[0];
+      var prefReal = !!(coche && coche.pref &&
+        (coche.brand === "Renault" || coche.brand === "Dacia"));
+      if ((r.modalidad === "preference" || r.modalidad === "ambas") && !prefReal) return;
+      if (datos.modalidad === "ambas"){
+        if (r.modalidad === "credito") return;
+        var normal = (res.resultados || []).filter(function(x){
+          return x.ref === r.ref && x.modalidad === "credito"; })[0];
+        if (r.modalidad === "preference" && !normal) return;
+        if (normal){ r.modalidad = "ambas"; r.cuotaNormal = normal.cuota;
+          r.plazoNormal = normal.plazo; r.precioFinanciado = normal.precio;
+          r.totalNormal = normal.totalAPagar; }
+      }
+      if (limpios.some(function(x){ return x.ref === r.ref; })) return;
+      limpios.push(r);
+    });
+    res.resultados = limpios; res.total = limpios.length;
     if (!res.resultados || !res.resultados.length){
       msg.textContent = "Ningún coche encaja con esa cuota y entrada. Sube un poco la cuota máxima o la entrada y prueba otra vez, o escríbeme por WhatsApp y te busco alternativas.";
       return;
@@ -3295,7 +3317,7 @@ document.getElementById("bc-buscar").addEventListener("click", function(){
       ? ("Te enseño las " + res.resultados.length + " cuotas más bajas de " + res.total + " opciones que encajan:")
       : (res.total + (res.total === 1 ? " opción encaja" : " opciones encajan") + " con tu cuota:");
     box.innerHTML = res.resultados.map(function(r){
-      var pref = r.modalidad === "preference";
+      var pref = r.modalidad === "preference" || r.modalidad === "ambas";
       var waTxt = "He buscado por cuota en la web: " + r.nombre + " (ref. " + r.ref + "), " +
         (pref ? "Preference" : "financiación normal") + ", " + eur2(r.cuota) + "/mes, " + r.plazo +
         " meses, entrada " + eur(r.entrada) + (pref ? ", " + Number(r.km).toLocaleString("es-ES") + " km/año, con cuota final" : "") +
@@ -3311,13 +3333,19 @@ document.getElementById("bc-buscar").addEventListener("click", function(){
           esc(garInfo(cocheGar).short) + '. La extensión se elige al simular en su ficha.</p>'
         : '<p><b>Extensión de garantía: no incluida en esta cuota.</b></p>';
       var comision = '<p>Comisión de apertura no incluida.</p>';
+      var totalTxt = pref
+        ? '<p>Entrada + cuotas: <b>' + eur2(r.totalEntradaCuotas || (r.entrada + r.cuota * r.plazo)) + '</b> + cuota final al terminar el plazo (su importe exacto se confirma en su ficha, antes de firmar).</p>'
+        : '<p>Total a pagar: <b>' + eur2(r.totalAPagar || (r.entrada + r.cuota * r.plazo)) + '</b> (entrada + ' + r.plazo + ' cuotas).</p>';
+      var ambasTxt = r.modalidad === "ambas"
+        ? '<p>También con financiación normal: <b>' + eur2(r.cuotaNormal) + '/mes</b> · ' + r.plazoNormal + ' meses · precio financiado ' + eur(r.precioFinanciado) + ' · total a pagar ' + eur2(r.totalNormal || (r.entrada + r.cuotaNormal * r.plazoNormal)) + '.</p>'
+        : '';
       return '<article class="bc-result"><h4>' + esc(r.nombre) + '</h4>' + etiqueta +
         '<div class="bc-cuota">' + eur2(r.cuota) + '/mes</div>' +
-        '<p>' + (pref ? "Preference" : "Financiación normal") + " · " + r.plazo + " meses" +
+        '<p>' + (r.modalidad === "ambas" ? "Preference y financiación normal" : pref ? "Preference" : "Financiación normal") + " · " + r.plazo + " meses" +
         (pref ? " · " + Number(r.km).toLocaleString("es-ES") + " km/año" : "") + '</p>' +
         '<p>Precio ' + (pref ? "Preference" : "financiado") + " " + eur(r.precio) +
         " · entrada " + eur(r.entrada) + " · a financiar " + eur(r.financiado) + '</p>' +
-        (pref ? '<p>Con cuota final al terminar el plazo; su importe exacto se confirma antes de firmar.</p>' : '<p>Sin cuota final: al terminar, el coche es 100 % tuyo.</p>') +
+        totalTxt + ambasTxt + (pref ? '' : '<p>Sin cuota final: al terminar, el coche es 100 % tuyo.</p>') +
         comision + garantia +
         (r.orientativa ? '<p>Estimación orientativa: no promete financiación ni da la cuota por cerrada.</p>' : '') +
         '<a class="btn detail" href="#' + esc(r.ref) + '">Ver su ficha</a> ' +
