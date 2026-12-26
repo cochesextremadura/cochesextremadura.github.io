@@ -1490,7 +1490,7 @@ function isSeminuevo(c){
   /* Seminuevo según el baremo de la financiera: en la práctica, coches
      matriculados desde 2023. Solo esos llevan el seguro a todo riesgo
      gratis durante 1 año con la financiación. */
-  return !!(c.reg && c.reg >= "2023-01-01" && (c.fin || c.pref));
+  return !!(c.ref !== "3547NB" && c.reg && c.reg >= "2023-01-01" && (c.fin || c.pref)); /* Duo 3547NBW: sin seguro gratuito (Jose 16/12/2026, e61136b8) */
 }
 function freeInsLine(c){
   return isSeminuevo(c)
