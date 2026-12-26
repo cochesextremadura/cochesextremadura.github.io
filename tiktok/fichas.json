@@ -3,7 +3,7 @@
  "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2026-12-26 14:18 (Europe/Madrid)",
+ "actualizado": "2026-12-26 17:01 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -1674,6 +1674,31 @@
    "cuota_ejemplo": null,
    "galeria_original_url": "https://auto.nextlane.com/public/player/8d920a33973518005bff62fff6727e895c0674d71bce047418aa6a89bb1d7e6d4f0f97dd2f5c0a0801348368d2f9acdd21828343e4cc3e94f34153361aa0ddd2",
    "texto_publicacion": "El familiar diésel para cargar de todo y gastar muy poco.\n\nRenault Megane Sport Tourer Equilibre dCi de 115 CV, en blanco, matriculado el 20/01/2023 y con 82.396 km.\n\nSu motor diésel es perfecto si haces kilómetros: consumo muy bajo en carretera y un maletero enorme para la familia, las maletas o el trabajo.\n\nFinanciado 14.900 € (financiación mínima 6.000 €) · Contado 16.900 €.\n\nGarantía de concesionario oficial Renault, mínimo 1 año y ampliable.\n\nEste y muchos más disponibles. En Extremadura, ven a verlo; fuera, te mandamos tu coche a casa, en cualquier punto de la península (consultar transporte).\n\nFicha completa: https://cochesextremadura.github.io/#2770MD\n\nJosé Godoy · 685579374\nRef. 2770MD\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#RenaultMegane #MeganeSportTourer #Diesel #Familiar #CochesExtremadura #SeminuevosBadajoz",
+   "fotos": [],
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
+  },
+  {
+   "ref": "9081MX",
+   "estado": "disponible",
+   "aviso": "Publicado 26/12/2026 14:00 en Instagram, Facebook página y grupos Venta coches segunda mano y VENTA COCHES MERIDA Y COMARCA. Hoja releída 26/12 14:00: disponible, sin reserva, mismos precios/km del plan aprobado; ningún publicado desaparecido.",
+   "fecha_publicacion_instagram": "26/12/2026 14:00",
+   "instagram_url": "https://www.instagram.com/p/Dhaawz3k2cu/",
+   "coche": "Renault Espace Techno E-Tech Full Hybrid 200 CV 7 plazas",
+   "color": "Gris Pizarra",
+   "matriculacion": "27/01/2025",
+   "km_texto": "69.298 km",
+   "km": 69298,
+   "combustible": "Híbrido",
+   "etiqueta": "ECO",
+   "precios_eur": {
+    "contado": 34000,
+    "financiado": 31000,
+    "preference": 29500,
+    "financiado_minimo": 6000
+   },
+   "cuota_ejemplo": null,
+   "galeria_original_url": "https://www.wrap360.eu/public-access/codes/9822/sets/30446/export/gallery?api_key=cb6e2173e59d6c8cc2be42ff697944b1fd37f80e577de21fe904e1a951396747",
+   "texto_publicacion": "Siete plazas híbridas para que viaje toda la familia.\n\nRenault Espace Techno E-Tech Full Hybrid de 200 CV, en gris pizarra, matriculado el 27/01/2025 y con 69.298 km.\n\nEs híbrido sin enchufe: la batería se carga sola al circular y al frenar, no tienes que enchufarlo. En ciudad gasta prácticamente nada y en carretera también mantiene un consumo bajo. Etiqueta ECO.\n\nCámara trasera, pantalla multimedia avanzada y ayudas a la conducción para viajar más seguro y relajado.\n\nPreference 29.500 € · Financiado 31.000 € (financiación mínima 6.000 €) · Contado 34.000 €.\n\nGarantía de concesionario oficial Renault desde su matriculación, con hasta 4 años en total y mínimo 1 año, ampliable.\n\n¡Cómpralo ya y te llevas de regalo 1 año de seguro a todo riesgo con franquicia! Promoción válida hasta el 31 de este mes.\n\nEste y muchos más disponibles. En Extremadura, ven a verlo; fuera, te mandamos tu coche a casa, en cualquier punto de la península (consultar transporte).\n\nFicha completa: https://cochesextremadura.github.io/#9081MX\n\nJosé Godoy · 685579374\nRef. 9081MX\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#RenaultEspace #Espace #Hibrido #7Plazas #EtiquetaECO #CochesExtremadura #SeminuevosBadajoz",
    "fotos": [],
    "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   }
