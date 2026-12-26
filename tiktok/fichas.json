@@ -3,7 +3,7 @@
  "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2026-12-26 08:29 (Europe/Madrid)",
+ "actualizado": "2026-12-26 14:18 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -1649,6 +1649,31 @@
    "cuota_ejemplo": null,
    "galeria_original_url": "https://auto.nextlane.com/public/player/a131e98e6b8992db7ca15606f39e0b5df50b2830e5985bcc9d55b89773543cec92708ff0bf1cec37ed54e1a89a8185aba2e5f80290d21964652886f11ee69692",
    "texto_publicacion": "200 CV híbridos para viajar sin pensar en el consumo.\n\nRenault Austral Techno E-Tech Full Hybrid de 200 CV, en negro brillante, matriculado el 13/04/2023 y con 43.000 km.\n\nEs híbrido sin enchufe: la batería se carga sola al circular y al frenar, no tienes que enchufarlo. En ciudad gasta prácticamente nada y en carretera también mantiene un consumo bajo. Etiqueta ECO.\n\nCámara trasera para aparcar con confianza y rueda de emergencia.\n\nFinanciado 24.000 € (financiación mínima 6.000 €) · Contado 26.500 €.\n\nGarantía de concesionario oficial Renault, mínimo 1 año y ampliable.\n\nEste y muchos más disponibles. En Extremadura, ven a verlo; fuera, te mandamos tu coche a casa, en cualquier punto de la península (consultar transporte).\n\nFicha completa: https://cochesextremadura.github.io/#7045MG\n\nJosé Godoy · 685579374\nRef. 7045MG\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#RenaultAustral #Hibrido #EtiquetaECO #CochesExtremadura #SeminuevosBadajoz #SUV\n",
+   "fotos": [],
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
+  },
+  {
+   "ref": "2770MD",
+   "estado": "disponible",
+   "aviso": "Publicado 26/12/2026 9:00 en Instagram, Facebook página y grupos SOLO COCHES - ESPAÑA y VENTA SEGUNDA MANO EXTREMADURA. Hoja releída 26/12 9:00: disponible, sin reserva, mismos precios/km del plan aprobado; ningún publicado desaparecido.",
+   "fecha_publicacion_instagram": "26/12/2026 9:00",
+   "instagram_url": "https://www.instagram.com/p/DhZ4EH9jGv4/",
+   "coche": "Renault Megane Sport Tourer Equilibre dCi 115 CV",
+   "color": "Blanco",
+   "matriculacion": "20/01/2023",
+   "km_texto": "82.396 km",
+   "km": 82396,
+   "combustible": "Diésel",
+   "etiqueta": null,
+   "precios_eur": {
+    "contado": 16900,
+    "financiado": 14900,
+    "preference": null,
+    "financiado_minimo": 6000
+   },
+   "cuota_ejemplo": null,
+   "galeria_original_url": "https://auto.nextlane.com/public/player/8d920a33973518005bff62fff6727e895c0674d71bce047418aa6a89bb1d7e6d4f0f97dd2f5c0a0801348368d2f9acdd21828343e4cc3e94f34153361aa0ddd2",
+   "texto_publicacion": "El familiar diésel para cargar de todo y gastar muy poco.\n\nRenault Megane Sport Tourer Equilibre dCi de 115 CV, en blanco, matriculado el 20/01/2023 y con 82.396 km.\n\nSu motor diésel es perfecto si haces kilómetros: consumo muy bajo en carretera y un maletero enorme para la familia, las maletas o el trabajo.\n\nFinanciado 14.900 € (financiación mínima 6.000 €) · Contado 16.900 €.\n\nGarantía de concesionario oficial Renault, mínimo 1 año y ampliable.\n\nEste y muchos más disponibles. En Extremadura, ven a verlo; fuera, te mandamos tu coche a casa, en cualquier punto de la península (consultar transporte).\n\nFicha completa: https://cochesextremadura.github.io/#2770MD\n\nJosé Godoy · 685579374\nRef. 2770MD\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#RenaultMegane #MeganeSportTourer #Diesel #Familiar #CochesExtremadura #SeminuevosBadajoz",
    "fotos": [],
    "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   }
