@@ -3,7 +3,7 @@
  "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2026-12-28 11:29 (Europe/Madrid)",
+ "actualizado": "2026-12-28 15:06 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -1805,14 +1805,14 @@
   {
    "ref": "2222AA",
    "estado": "disponible",
-   "aviso": "Publicado 28/12/2026 9:00 en Instagram verificado. Facebook pagina: tarjeta de permiso denegada (approval_id connector-attempt-f5a2bd2862833a4881f7ea1c513a28b1508a038bcdac2e078c7e99e4edfdfc2c), no publicado y sin reintento; grupos no intentados para no generar mas tarjetas. Hoja releida en vivo 28/12 9:00: disponible, sin reserva, 6.100 EUR contado, 10 km; sin altas/bajas frente a anoche, ningun publicado desaparecido. Twizy nuevo, varias unidades, sin seguro de regalo.",
+   "aviso": "Corregido 28/12/2026: Twizy NUEVO, varias unidades, sin km ni mencion a matricula. Instagram corregido verificado; Facebook pagina y grupos publicados con texto corregido.",
    "fecha_publicacion_instagram": "28/12/2026 9:00",
-   "instagram_url": "https://www.instagram.com/p/DhfBhKODKFy/",
+   "instagram_url": "https://www.instagram.com/p/DhfEYnCDFgC/",
    "coche": "Renault Twizy Life 45 E-Tech 100% eléctrico NUEVO",
    "color": "Blanco Extrem",
-   "matriculacion": "15/01/2025",
-   "km_texto": "10 km",
-   "km": 10,
+   "matriculacion": null,
+   "km_texto": "NUEVO",
+   "km": null,
    "combustible": "Eléctrico",
    "etiqueta": "CERO",
    "precios_eur": {
@@ -1823,7 +1823,32 @@
    },
    "cuota_ejemplo": null,
    "galeria_original_url": "https://tinyurl.com/2bwjdeey",
-   "texto_publicacion": "¿Has pedido ya tu regalo de Reyes? Este Twizy nuevo cabe en cualquier sitio y se mueve por ciudad sin gastar gasolina. Renault Twizy Life 45 E-Tech 100% eléctrico en blanco, matriculado el 15/01/2025 y con solo 10 km: varias unidades nuevas disponibles, etiqueta CERO y se puede conducir con carnet B o de moto. Se carga en un enchufe normal, ideal para trayectos cortos y aparcar donde otros ni lo intentan. Contado 6.100 €. https://cochesextremadura.github.io/#2222AA — tenemos muchos más. En Extremadura ven a verlo; fuera, te lo mandamos a casa, a cualquier punto de la península. José Godoy, 685579374. Ref. 2222AA\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#RenaultTwizy #Twizy #Electrico #EtiquetaCERO #CochesExtremadura #SeminuevosBadajoz",
+   "texto_publicacion": "¿Has pedido ya tu regalo de Reyes? Este Twizy nuevo cabe en cualquier sitio y se mueve por ciudad sin gastar gasolina. Renault Twizy Life 45 E-Tech 100% eléctrico en blanco, NUEVO, varias unidades disponibles, etiqueta CERO y se puede conducir con carnet B o de moto. Autonomía hasta 100 km en ciudad y carga completa en 3 h 30 en un enchufe normal, ideal para trayectos cortos y aparcar donde otros ni lo intentan. Contado 6.100 €. https://cochesextremadura.github.io/#2222AA — tenemos muchos más. En Extremadura ven a verlo; fuera, te lo mandamos a casa, a cualquier punto de la península. José Godoy, 685579374. Ref. 2222AA\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)",
+   "fotos": [],
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
+  },
+  {
+   "ref": "4219NK",
+   "estado": "disponible",
+   "aviso": "Publicado 28/12/2026 14:00 en Instagram, Facebook pagina y 2 grupos, verificado. Hoja releida en vivo 28/12 14:00: disponible sin reserva, mismos precios/km del plan; sin cambios frente a las 9:00 salvo correccion de matricula de la Trafic ya registrada a las 11:30; ningun publicado desaparecido. Seguro de regalo hasta el 31/12/2026.",
+   "fecha_publicacion_instagram": "28/12/2026 14:00",
+   "instagram_url": "https://www.instagram.com/p/DhfkMyQjImi/",
+   "coche": "Dacia Sandero Stepway Expression TCe 110 CV",
+   "color": "gris pizarra",
+   "matriculacion": "05/02/2026",
+   "km_texto": "17.899 km",
+   "km": 17899,
+   "combustible": "Gasolina",
+   "etiqueta": null,
+   "precios_eur": {
+    "contado": 18300,
+    "financiado": 16300,
+    "preference": 15800,
+    "financiado_minimo": 6000
+   },
+   "cuota_ejemplo": null,
+   "galeria_original_url": "https://drive.google.com/file/d/10DNCTTAk495bacInIfvnEUKeJLLrlNuw/view?usp=sharing",
+   "texto_publicacion": "Regálate este Stepway: alto, práctico y de 2026. Dacia Sandero Stepway Expression TCe 110 CV en gris pizarra, matriculado el 05/02/2026 y con 17.899 km, con multimedia y conectividad para llevar el móvil siempre a mano. Preference 15.800 €, financiado 16.300 € (mínimo 6.000 €). ¡Cómpralo ya y te llevas de regalo 1 año de seguro a todo riesgo con franquicia! Promoción válida hasta el 31/12/2026. https://cochesextremadura.github.io/#4219NK — tenemos muchos más. En Extremadura ven a verlo; fuera, te lo mandamos a casa, a cualquier punto de la península. José Godoy, 685579374. Ref. 4219NK\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#DaciaSandero #SanderoStepway #Stepway #CochesExtremadura #SeminuevosBadajoz #CocheSeminuevo",
    "fotos": [],
    "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   }
