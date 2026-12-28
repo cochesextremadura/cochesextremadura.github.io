@@ -3,7 +3,7 @@
  "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2026-12-28 08:37 (Europe/Madrid)",
+ "actualizado": "2026-12-28 08:54 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -1664,7 +1664,7 @@
    "km_texto": "82.396 km",
    "km": 82396,
    "combustible": "Diésel",
-   "etiqueta": null,
+   "etiqueta": "C",
    "precios_eur": {
     "contado": 16900,
     "financiado": 14900,
