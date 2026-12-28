@@ -3,7 +3,7 @@
  "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2026-12-28 20:06 (Europe/Madrid)",
+ "actualizado": "2026-12-28 21:34 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -1849,6 +1849,31 @@
    "cuota_ejemplo": null,
    "galeria_original_url": "https://drive.google.com/file/d/10DNCTTAk495bacInIfvnEUKeJLLrlNuw/view?usp=sharing",
    "texto_publicacion": "Regálate este Stepway: alto, práctico y de 2026. Dacia Sandero Stepway Expression TCe 110 CV en gris pizarra, matriculado el 05/02/2026 y con 17.899 km, con multimedia y conectividad para llevar el móvil siempre a mano. Preference 15.800 €, financiado 16.300 € (mínimo 6.000 €). ¡Cómpralo ya y te llevas de regalo 1 año de seguro a todo riesgo con franquicia! Promoción válida hasta el 31/12/2026. https://cochesextremadura.github.io/#4219NK — tenemos muchos más. En Extremadura ven a verlo; fuera, te lo mandamos a casa, a cualquier punto de la península. José Godoy, 685579374. Ref. 4219NK\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#DaciaSandero #SanderoStepway #Stepway #CochesExtremadura #SeminuevosBadajoz #CocheSeminuevo",
+   "fotos": [],
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
+  },
+  {
+   "ref": "7463NB",
+   "estado": "disponible",
+   "aviso": "Publicado 28/12/2026 20:00 en Instagram, Facebook pagina y 2 grupos, verificado. Hoja releida en vivo 28/12 antes de publicar: disponible sin reserva, 23.993 km, financiado 21.300, Preference 20.600 (contado 23.300 omitido en cartel/texto por plan). Seguro de regalo hasta el 31/12/2026. Stepway 2565NPD desaparecido del listado estando reservado: vendido, no ofrecer.",
+   "fecha_publicacion_instagram": "28/12/2026 20:00",
+   "instagram_url": "https://www.instagram.com/p/DhgNMzHDif4/",
+   "coche": "Renault Captur Techno GLP 100 CV",
+   "color": "Azul Rayo techo negro",
+   "matriculacion": "15/05/2025",
+   "km_texto": "23.993 km",
+   "km": 23993,
+   "combustible": "GLP / gasolina (bifuel)",
+   "etiqueta": "ECO",
+   "precios_eur": {
+    "contado": 23300,
+    "financiado": 21300,
+    "preference": 20600,
+    "financiado_minimo": 6000
+   },
+   "cuota_ejemplo": null,
+   "galeria_original_url": "https://drive.google.com/file/d/1vZzFndMXBFdoCMUq0bT52YD6PAp50apu/view?usp=sharing",
+   "texto_publicacion": "Un SUV que reposta por mucho menos. Captur Techno GLP 100 CV en azul rayo con techo negro, matriculado el 15/05/2025 y con 23.993 km: doble depósito GLP/gasolina y etiqueta ECO, repostar GLP cuesta mucho menos por litro que la gasolina y si se acaba sigues con gasolina. Cámara trasera, barras de techo y rueda de repuesto. Preference 20.600 €, financiado 21.300 € (mínimo 6.000 €). ¡Cómpralo ya y te llevas de regalo 1 año de seguro a todo riesgo con franquicia! Promoción válida hasta el 31/12/2026. https://cochesextremadura.github.io/#7463NB — tenemos muchos más. En Extremadura ven a verlo; fuera, te lo mandamos a casa, a cualquier punto de la península. José Godoy, 685579374. Ref. 7463NB\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#RenaultCaptur #CapturGLP #GLP #EtiquetaECO #CochesExtremadura #SeminuevosBadajoz #CocheSeminuevo",
    "fotos": [],
    "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   }
