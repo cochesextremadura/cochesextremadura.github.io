@@ -3,7 +3,7 @@
  "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2026-12-28 08:54 (Europe/Madrid)",
+ "actualizado": "2026-12-28 11:29 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -1799,6 +1799,31 @@
    "cuota_ejemplo": null,
    "galeria_original_url": "https://drive.google.com/file/d/1E88ZkkeiTx0GuGTRVu1bXiFjfoBP_P8C/view?usp=sharing",
    "texto_publicacion": "El SUV híbrido que se encarga de casi todo.\n\nRenault Symbioz Techno E-Tech Full Hybrid de 160 CV, en gris zinc, matriculado el 09/02/2026 y con solo 12.012 km.\n\nAutomático e híbrido: en ciudad gasta prácticamente nada y en carretera también mantiene un consumo bajo. Etiqueta ECO.\n\nCámaras de asistencia y radar de distancia para conducir más seguro, conectividad ampliada y rueda de repuesto.\n\nPreference 29.000 € · Financiado 29.500 € (financiación mínima 6.000 €) · Contado 31.900 €.\n\nGarantía de concesionario oficial Renault desde su matriculación, con hasta 4 años en total y mínimo 1 año, ampliable.\n\n¡Cómpralo ya y te llevas de regalo 1 año de seguro a todo riesgo con franquicia! Promoción válida hasta el 31 de este mes.\n\nEste y muchos más disponibles. En Extremadura, ven a verlo; fuera, te mandamos tu coche a casa, en cualquier punto de la península (consultar transporte).\n\nFicha completa: https://cochesextremadura.github.io/#7606NK\n\nJosé Godoy · 685579374\nRef. 7606NK\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#RenaultSymbioz #Symbioz #Hibrido #EtiquetaECO #CochesExtremadura #SeminuevosBadajoz #SUV",
+   "fotos": [],
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
+  },
+  {
+   "ref": "2222AA",
+   "estado": "disponible",
+   "aviso": "Publicado 28/12/2026 9:00 en Instagram verificado. Facebook pagina: tarjeta de permiso denegada (approval_id connector-attempt-f5a2bd2862833a4881f7ea1c513a28b1508a038bcdac2e078c7e99e4edfdfc2c), no publicado y sin reintento; grupos no intentados para no generar mas tarjetas. Hoja releida en vivo 28/12 9:00: disponible, sin reserva, 6.100 EUR contado, 10 km; sin altas/bajas frente a anoche, ningun publicado desaparecido. Twizy nuevo, varias unidades, sin seguro de regalo.",
+   "fecha_publicacion_instagram": "28/12/2026 9:00",
+   "instagram_url": "https://www.instagram.com/p/DhfBhKODKFy/",
+   "coche": "Renault Twizy Life 45 E-Tech 100% eléctrico NUEVO",
+   "color": "Blanco Extrem",
+   "matriculacion": "15/01/2025",
+   "km_texto": "10 km",
+   "km": 10,
+   "combustible": "Eléctrico",
+   "etiqueta": "CERO",
+   "precios_eur": {
+    "contado": 6100,
+    "financiado": null,
+    "preference": null,
+    "financiado_minimo": 6000
+   },
+   "cuota_ejemplo": null,
+   "galeria_original_url": "https://tinyurl.com/2bwjdeey",
+   "texto_publicacion": "¿Has pedido ya tu regalo de Reyes? Este Twizy nuevo cabe en cualquier sitio y se mueve por ciudad sin gastar gasolina. Renault Twizy Life 45 E-Tech 100% eléctrico en blanco, matriculado el 15/01/2025 y con solo 10 km: varias unidades nuevas disponibles, etiqueta CERO y se puede conducir con carnet B o de moto. Se carga en un enchufe normal, ideal para trayectos cortos y aparcar donde otros ni lo intentan. Contado 6.100 €. https://cochesextremadura.github.io/#2222AA — tenemos muchos más. En Extremadura ven a verlo; fuera, te lo mandamos a casa, a cualquier punto de la península. José Godoy, 685579374. Ref. 2222AA\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#RenaultTwizy #Twizy #Electrico #EtiquetaCERO #CochesExtremadura #SeminuevosBadajoz",
    "fotos": [],
    "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   }
