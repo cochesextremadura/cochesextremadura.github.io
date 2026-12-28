@@ -3,7 +3,7 @@
  "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2026-12-28 15:06 (Europe/Madrid)",
+ "actualizado": "2026-12-28 20:06 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -977,8 +977,8 @@
   },
   {
    "ref": "2565NP",
-   "estado": "reservado",
-   "aviso": "Publicado 17/12/2026 14:00. Marketplace bloqueado por Facebook (403 acceso restringido), no creado. RESERVADO el 22/12/2026 (revisión 17:00): no ofrecer como disponible ni con simulación.",
+   "estado": "vendido",
+   "aviso": "Publicado 17/12/2026 14:00. Marketplace bloqueado por Facebook (403 acceso restringido), no creado. RESERVADO el 22/12/2026 (revisión 17:00): no ofrecer como disponible ni con simulación. VENDIDO el 28/12/2026 (revision 20:00, desaparece del listado estando reservado): no ofrecer como disponible ni reservado, sin simulacion. En web marcado VENDIDO 3 dias, retirar 31/12/2026 17:00.",
    "fecha_publicacion_instagram": "17/12/2026 14:00",
    "instagram_url": "https://www.instagram.com/p/DhDPgbvE-Ai/",
    "coche": "Dacia Sandero Stepway Essential ECO-G GLP 120 CV",
@@ -1579,8 +1579,8 @@
   },
   {
    "ref": "3547NB",
-   "estado": "disponible",
-   "aviso": "Publicado 25/12/2026 9:00 en Instagram. Facebook página y grupos inciertos por reinicios del servicio, sin reintento. Listado 25/12 8:30: disponible, sin reserva, mismos precios/km del plan aprobado.",
+   "estado": "reservado",
+   "aviso": "Publicado 25/12/2026 9:00 en Instagram. Facebook página y grupos inciertos por reinicios del servicio, sin reintento. Listado 25/12 8:30: disponible, sin reserva, mismos precios/km del plan aprobado. RESERVADO el 28/12/2026 (revision 20:00): no ofrecer como disponible ni con simulacion.",
    "fecha_publicacion_instagram": "25/12/2026 9:00",
    "instagram_url": "https://www.instagram.com/p/DhXTT3yjkgZ/",
    "coche": "Mobilize Duo 80 Evo eléctrico",
