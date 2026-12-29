@@ -3,7 +3,7 @@
  "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2026-12-29 20:00 (Europe/Madrid)",
+ "actualizado": "2026-12-29 21:52 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -1924,6 +1924,31 @@
    "cuota_ejemplo": null,
    "galeria_original_url": "https://tinyurl.com/384dnjtf",
    "texto_publicacion": "200 CV híbridos y un consumo que no parece de un SUV: eso es lo que enamora de este Austral. Techno E-Tech Full Hybrid automático, etiqueta ECO, blanco con techo negro, matriculado el 30/05/2023 y con 65.248 km, con cámara trasera para aparcar sin sudar. Potencia cuando la pides, gasto contenido cada día. Financiado 24.000 € (mínimo 6.000 €), contado 26.500 €. https://cochesextremadura.github.io/#6768MH — tenemos muchos más. En Extremadura ven a verlo; fuera, te lo mandamos a casa, a cualquier punto de la península. José Godoy, 685579374. Ref. 6768MH Precios y datos orientativos, pueden variar o contener errores. Confirma las condiciones finales antes de reservar.",
+   "fotos": [],
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
+  },
+  {
+   "ref": "7536NB",
+   "estado": "disponible",
+   "aviso": "Publicado 29/12/2026 20:00 en Instagram, Facebook pagina y 2 grupos, verificado. Listado en vivo 29/12 antes de publicar: disponible sin reserva, 23.887 km, contado 19.900, financiado 16.900, Preference 15.900. Proxima entrada, foto orientativa, sin galeria real en el listado: pedir fotos reales por WhatsApp. Seguro de regalo hasta 31/12/2026.",
+   "fecha_publicacion_instagram": "29/12/2026 20:00",
+   "instagram_url": "https://www.instagram.com/p/Dhixt0tD8RX/",
+   "coche": "Renault Clio Evolution dCi 100 CV",
+   "color": "Rojo Deseo",
+   "matriculacion": "16/04/2025",
+   "km_texto": "23.887 km",
+   "km": 23887,
+   "combustible": "Diésel",
+   "etiqueta": null,
+   "precios_eur": {
+    "contado": 19900,
+    "financiado": 16900,
+    "preference": 15900,
+    "financiado_minimo": 6000
+   },
+   "cuota_ejemplo": null,
+   "galeria_original_url": null,
+   "texto_publicacion": "Si tu vida es hacer kilómetros, este diésel te va a caer bien desde el primer depósito. Clio Evolution dCi de 100 CV en rojo deseo, matriculado el 16/04/2025 y con 23.887 km, de consumo muy bajo para viajar sin estar mirando la aguja. Próxima entrada, foto orientativa: pide las fotos reales por WhatsApp y te las mando. Preference 15.900 €, financiado 16.900 € (mínimo 6.000 €). ¡Cómpralo ya y te llevas de regalo 1 año de seguro a todo riesgo con franquicia! Promoción válida hasta el 31/12/2026. https://cochesextremadura.github.io/#7536NB — tenemos muchos más. En Extremadura ven a verlo; fuera, te lo mandamos a casa, a cualquier punto de la península. José Godoy, 685579374. Ref. 7536NB Precios y datos orientativos, pueden variar o contener errores. Confirma las condiciones finales antes de reservar.",
    "fotos": [],
    "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   }
