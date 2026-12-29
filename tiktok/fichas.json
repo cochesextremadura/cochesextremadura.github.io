@@ -3,7 +3,7 @@
  "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2026-12-29 08:57 (Europe/Madrid)",
+ "actualizado": "2026-12-29 14:53 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -1810,7 +1810,7 @@
    "instagram_url": "https://www.instagram.com/p/DhfEYnCDFgC/",
    "coche": "Renault Twizy Life 45 E-Tech 100% eléctrico NUEVO",
    "color": "Blanco Extrem",
-   "matriculacion": null,
+   "matriculacion": "Nuevo",
    "km_texto": "NUEVO",
    "km": null,
    "combustible": "Eléctrico",
@@ -1839,7 +1839,7 @@
    "km_texto": "17.899 km",
    "km": 17899,
    "combustible": "Gasolina",
-   "etiqueta": null,
+   "etiqueta": "C",
    "precios_eur": {
     "contado": 18300,
     "financiado": 16300,
@@ -1899,6 +1899,31 @@
    "cuota_ejemplo": null,
    "galeria_original_url": null,
    "texto_publicacion": "¿Te imaginas no volver a tocar un embrague en la ciudad? Este Clio Techno automático EDC de 115 CV hace los atascos llevaderos y aparcar, un juego: cámara trasera y ayuda al aparcamiento. Gris zinc, matriculado el 19/02/2026 y con solo 13.748 km. Y ahora por 20.500 € Preference, financiado 21.500 € (mínimo 6.000 €), contado 23.100 €. ¡Cómpralo ya y te llevas de regalo 1 año de seguro a todo riesgo con franquicia! Promoción válida hasta el 31/12/2026. https://cochesextremadura.github.io/#3436NK — tenemos muchos más. En Extremadura ven a verlo; fuera, te lo mandamos a casa, a cualquier punto de la península. José Godoy, 685579374. Ref. 3436NK Precios y datos orientativos, pueden variar o contener errores. Confirma las condiciones finales antes de reservar.",
+   "fotos": [],
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
+  },
+  {
+   "ref": "6768MH",
+   "estado": "disponible",
+   "aviso": "Publicado 29/12/2026 14:00 en Instagram, Facebook pagina y 2 grupos, verificado. Listado en vivo 29/12 antes de publicar: disponible sin reserva, 65.248 km, contado 26.500, financiado 24.000, sin Preference. Sin seguro de regalo: matriculado 30/05/2023, mas de 3 anos. Galeria real propia verificada (Austral blanco techo negro); banda superior de estudio recortada en fotos de redes.",
+   "fecha_publicacion_instagram": "29/12/2026 14:00",
+   "instagram_url": "https://www.instagram.com/p/DhiI9tYDpsH/",
+   "coche": "Renault Austral Techno E-Tech Full Hybrid 200 CV automatico",
+   "color": "Blanco con techo negro",
+   "matriculacion": "30/05/2023",
+   "km_texto": "65.248 km",
+   "km": 65248,
+   "combustible": "Hibrido gasolina",
+   "etiqueta": "ECO",
+   "precios_eur": {
+    "contado": 26500,
+    "financiado": 24000,
+    "preference": null,
+    "financiado_minimo": 6000
+   },
+   "cuota_ejemplo": null,
+   "galeria_original_url": "https://tinyurl.com/384dnjtf",
+   "texto_publicacion": "200 CV híbridos y un consumo que no parece de un SUV: eso es lo que enamora de este Austral. Techno E-Tech Full Hybrid automático, etiqueta ECO, blanco con techo negro, matriculado el 30/05/2023 y con 65.248 km, con cámara trasera para aparcar sin sudar. Potencia cuando la pides, gasto contenido cada día. Financiado 24.000 € (mínimo 6.000 €), contado 26.500 €. https://cochesextremadura.github.io/#6768MH — tenemos muchos más. En Extremadura ven a verlo; fuera, te lo mandamos a casa, a cualquier punto de la península. José Godoy, 685579374. Ref. 6768MH Precios y datos orientativos, pueden variar o contener errores. Confirma las condiciones finales antes de reservar.",
    "fotos": [],
    "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   }
