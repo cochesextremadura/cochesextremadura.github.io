@@ -3,7 +3,7 @@
  "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2026-12-28 21:34 (Europe/Madrid)",
+ "actualizado": "2026-12-29 08:57 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -1874,6 +1874,31 @@
    "cuota_ejemplo": null,
    "galeria_original_url": "https://drive.google.com/file/d/1vZzFndMXBFdoCMUq0bT52YD6PAp50apu/view?usp=sharing",
    "texto_publicacion": "Un SUV que reposta por mucho menos. Captur Techno GLP 100 CV en azul rayo con techo negro, matriculado el 15/05/2025 y con 23.993 km: doble depósito GLP/gasolina y etiqueta ECO, repostar GLP cuesta mucho menos por litro que la gasolina y si se acaba sigues con gasolina. Cámara trasera, barras de techo y rueda de repuesto. Preference 20.600 €, financiado 21.300 € (mínimo 6.000 €). ¡Cómpralo ya y te llevas de regalo 1 año de seguro a todo riesgo con franquicia! Promoción válida hasta el 31/12/2026. https://cochesextremadura.github.io/#7463NB — tenemos muchos más. En Extremadura ven a verlo; fuera, te lo mandamos a casa, a cualquier punto de la península. José Godoy, 685579374. Ref. 7463NB\nAccede a nuestra web: cochesextremadura.github.io (enlace en la bio)\n\n#RenaultCaptur #CapturGLP #GLP #EtiquetaECO #CochesExtremadura #SeminuevosBadajoz #CocheSeminuevo",
+   "fotos": [],
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
+  },
+  {
+   "ref": "3436NK",
+   "estado": "disponible",
+   "aviso": "Publicado 29/12/2026 9:00 en Instagram, Facebook pagina y 2 grupos, verificado, solo con cartel: la galeria enlazada en el listado es de otro coche (PDF Fotos 3285NKR, Clio azul rayo), no usar esas fotos ni publicar en TikTok hasta tener galeria propia del 3436NKR (Clio gris zinc). Listado 29/12 8:30: disponible sin reserva, 13.748 km, contado 23.100, financiado 21.500, Preference 20.500. Seguro de regalo hasta el 31/12/2026.",
+   "fecha_publicacion_instagram": "29/12/2026 9:00",
+   "instagram_url": "https://www.instagram.com/p/DhhlJR4D0vm/",
+   "coche": "Renault Clio Techno EDC TCe 115 CV automatico",
+   "color": "Gris Zinc",
+   "matriculacion": "19/02/2026",
+   "km_texto": "13.748 km",
+   "km": 13748,
+   "combustible": "Gasolina",
+   "etiqueta": "",
+   "precios_eur": {
+    "contado": 23100,
+    "financiado": 21500,
+    "preference": 20500,
+    "financiado_minimo": 6000
+   },
+   "cuota_ejemplo": null,
+   "galeria_original_url": null,
+   "texto_publicacion": "¿Te imaginas no volver a tocar un embrague en la ciudad? Este Clio Techno automático EDC de 115 CV hace los atascos llevaderos y aparcar, un juego: cámara trasera y ayuda al aparcamiento. Gris zinc, matriculado el 19/02/2026 y con solo 13.748 km. Y ahora por 20.500 € Preference, financiado 21.500 € (mínimo 6.000 €), contado 23.100 €. ¡Cómpralo ya y te llevas de regalo 1 año de seguro a todo riesgo con franquicia! Promoción válida hasta el 31/12/2026. https://cochesextremadura.github.io/#3436NK — tenemos muchos más. En Extremadura ven a verlo; fuera, te lo mandamos a casa, a cualquier punto de la península. José Godoy, 685579374. Ref. 3436NK Precios y datos orientativos, pueden variar o contener errores. Confirma las condiciones finales antes de reservar.",
    "fotos": [],
    "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   }
