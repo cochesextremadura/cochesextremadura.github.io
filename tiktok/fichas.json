@@ -3,7 +3,7 @@
  "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2026-12-30 17:01 (Europe/Madrid)",
+ "actualizado": "2026-12-30 20:26 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -2001,6 +2001,31 @@
    "galeria_original_url": "https://cochesextremadura.github.io/#1192ND",
    "texto_publicacion": "Solo 5.751 km, automático y con etiqueta ECO: ¿cuánto tardas en encontrar otro así? Austral Techno microhíbrido de 160 CV en azul rayo con techo negro, matriculado el 30/06/2025, con cámara trasera y llantas específicas que le dan ese punto que se mira dos veces. Preference 27.400 €, financiado 27.900 € (mínimo 6.000 €). ¡Cómpralo ya y te llevas de regalo 1 año de seguro a todo riesgo con franquicia! Promoción válida hasta el 31/12/2026. https://cochesextremadura.github.io/#1192ND — tenemos muchos más. En Extremadura ven a verlo; fuera, te lo mandamos a casa, a cualquier punto de la península. José Godoy, 685579374. Ref. 1192ND Precios y datos orientativos, pueden variar o contener errores. Confirma las condiciones finales antes de reservar.",
    "actualizado": "30/12/2026 14:00",
+   "fotos": [],
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
+  },
+  {
+   "ref": "9435NB",
+   "estado": "disponible",
+   "aviso": "Publicado 30/12/2026 20:00 en Instagram, Facebook pagina y 2 grupos, verificado. Listado en vivo 30/12 antes de publicar (123 coches): disponible sin reserva, 15.468 km, contado 19.800, financiado 17.900, Preference 16.900. Proxima entrada, foto orientativa, sin galeria real en el listado: pedir fotos reales por WhatsApp. Sin seguro de regalo: Jose mando quitarlo el 30/12/2026.",
+   "fecha_publicacion_instagram": "30/12/2026 20:00",
+   "instagram_url": "https://www.instagram.com/p/DhlWnWPjBNE/",
+   "coche": "Renault Clio Techno GLP 100 CV",
+   "color": "Gris Pizarra",
+   "matriculacion": "29/04/2025",
+   "km_texto": "15.468 km",
+   "km": 15468,
+   "combustible": "GLP/gasolina",
+   "etiqueta": "ECO",
+   "precios_eur": {
+    "contado": 19800,
+    "financiado": 17900,
+    "preference": 16900,
+    "financiado_minimo": 6000
+   },
+   "cuota_ejemplo": null,
+   "galeria_original_url": null,
+   "texto_publicacion": "Próxima entrada y de las que vuelan: un Clio GLP para gastar mucho menos sin renunciar a nada. Techno GLP de 100 CV en gris pizarra, matriculado el 29/04/2025 y con 15.468 km: doble depósito GLP/gasolina y etiqueta ECO: repostar GLP te cuesta mucho menos por litro que la gasolina, y si un día se acaba el GLP, sigues con gasolina sin quedarte tirado. Cámara trasera para aparcar a la primera. Foto orientativa: pide las fotos reales por WhatsApp. Preference 16.900 €, financiado 17.900 € (mínimo 6.000 €). https://cochesextremadura.github.io/#9435NB — tenemos muchos más. En Extremadura ven a verlo; fuera, te lo mandamos a casa, a cualquier punto de la península. José Godoy, 685579374. Ref. 9435NB Precios y datos orientativos, pueden variar o contener errores. Confirma las condiciones finales antes de reservar.",
    "fotos": [],
    "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   }
