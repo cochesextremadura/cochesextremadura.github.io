@@ -3,7 +3,7 @@
  "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2026-12-29 21:52 (Europe/Madrid)",
+ "actualizado": "2026-12-30 09:13 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -1004,7 +1004,7 @@
   {
    "ref": "1761NL",
    "estado": "vendido",
-   "aviso": "Publicado 17/12/2026 20:00. Marketplace bloqueado por Facebook (403 acceso restringido), no creado. Reservado el 29/12/2026 (revision 17:00): no publicar como disponible ni con simulacion de cuota. VENDIDO el 29/12/2026 (revision 20:00, desaparece del listado estando reservado): no ofrecer como disponible ni reservado, sin simulacion. En web marcado VENDIDO 3 dias, retirar 01/01/2027 17:00.",
+   "aviso": "VENDIDO: desaparecio del listado el 29/12/2026 (revision 20:00, estaba reservado). No anunciar como disponible en TikTok. Gracias por confiar; tenemos muchos mas.",
    "fecha_publicacion_instagram": "17/12/2026 20:00",
    "instagram_url": "https://www.instagram.com/p/DhD4qLuDoNb/",
    "coche": "Dacia Duster Extreme E-Tech Full Hybrid 140 CV",
@@ -1949,6 +1949,31 @@
    "cuota_ejemplo": null,
    "galeria_original_url": null,
    "texto_publicacion": "Si tu vida es hacer kilómetros, este diésel te va a caer bien desde el primer depósito. Clio Evolution dCi de 100 CV en rojo deseo, matriculado el 16/04/2025 y con 23.887 km, de consumo muy bajo para viajar sin estar mirando la aguja. Próxima entrada, foto orientativa: pide las fotos reales por WhatsApp y te las mando. Preference 15.900 €, financiado 16.900 € (mínimo 6.000 €). ¡Cómpralo ya y te llevas de regalo 1 año de seguro a todo riesgo con franquicia! Promoción válida hasta el 31/12/2026. https://cochesextremadura.github.io/#7536NB — tenemos muchos más. En Extremadura ven a verlo; fuera, te lo mandamos a casa, a cualquier punto de la península. José Godoy, 685579374. Ref. 7536NB Precios y datos orientativos, pueden variar o contener errores. Confirma las condiciones finales antes de reservar.",
+   "fotos": [],
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
+  },
+  {
+   "ref": "2242NB",
+   "estado": "disponible",
+   "aviso": "Publicado 30/12/2026 9:00 en Instagram, Facebook pagina y 2 grupos, verificado. Listado en vivo 30/12 antes de publicar: disponible sin reserva, 15.441 km, contado 23.300, financiado 21.300, Preference 20.600. Seguro de regalo hasta 31/12/2026.",
+   "fecha_publicacion_instagram": "30/12/2026 9:00",
+   "instagram_url": "https://www.instagram.com/p/DhkLKyaDqYh/",
+   "coche": "Renault Captur Techno GLP 100 CV",
+   "color": "Gris Casiopea con techo negro",
+   "matriculacion": "21/05/2025",
+   "km_texto": "15.441 km",
+   "km": 15441,
+   "combustible": "GLP/gasolina",
+   "etiqueta": "ECO",
+   "precios_eur": {
+    "contado": 23300,
+    "financiado": 21300,
+    "preference": 20600,
+    "financiado_minimo": 6000
+   },
+   "cuota_ejemplo": null,
+   "galeria_original_url": "https://drive.google.com/file/d/1RzNuZurTQ-DueSB41xkE422SSU2yj7bS/view?usp=sharing",
+   "texto_publicacion": "Regálate este Captur GLP y empieza a reírte cada vez que pases por una gasolinera. Techno GLP de 100 CV en gris casiopea con techo negro, matriculado el 21/05/2025 y con solo 15.441 km: doble depósito GLP/gasolina y etiqueta ECO: repostar GLP te cuesta mucho menos por litro que la gasolina, y si un día se acaba el GLP, sigues con gasolina sin quedarte tirado. Cámara trasera, barras de techo y rueda de repuesto, listo para tu día a día y para escaparte. Preference 20.600 €, financiado 21.300 € (mínimo 6.000 €). ¡Cómpralo ya y te llevas de regalo 1 año de seguro a todo riesgo con franquicia! Promoción válida hasta el 31/12/2026. https://cochesextremadura.github.io/#2242NB — tenemos muchos más. En Extremadura ven a verlo; fuera, te lo mandamos a casa, a cualquier punto de la península. José Godoy, 685579374. Ref. 2242NB Precios y datos orientativos, pueden variar o contener errores. Confirma las condiciones finales antes de reservar.",
    "fotos": [],
    "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   }
