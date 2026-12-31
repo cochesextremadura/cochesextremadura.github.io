@@ -3,7 +3,7 @@
  "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2026-12-31 16:59 (Europe/Madrid)",
+ "actualizado": "2026-12-31 20:51 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -2076,6 +2076,31 @@
    "cuota_ejemplo": null,
    "galeria_original_url": "https://cochesextremadura.github.io/#3326NK",
    "texto_publicacion": "Último día del año: ¿lo cierras en automático o sigues peleando con el embrague en cada atasco? Este Clio Techno EDC de 115 CV en azul rayo, matriculado el 19/02/2026 y con solo 13.395 km, se conduce fácil en ciudad y va despierto en carretera. Cámara trasera y ayuda al aparcamiento para meterlo donde quieras sin sudar. Preference 20.600 €, financiado 21.600 € (mínimo 6.000 €), contado 23.200 €. ¡Cómpralo ya y te llevas de regalo 1 año de seguro a todo riesgo con franquicia, sin pagar nada del seguro! Promoción que sigue en enero de 2027. https://cochesextremadura.github.io/#3326NK — tenemos muchos más. En Extremadura ven a verlo; fuera, te lo mandamos a casa, a cualquier punto de la península. José Godoy, 685579374. Ref. 3326NK Precios y datos orientativos, pueden variar o contener errores. Confirma las condiciones finales antes de reservar.",
+   "fotos": [],
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
+  },
+  {
+   "ref": "2790MZ",
+   "estado": "disponible",
+   "aviso": "Publicado 31/12/2026 20:00 en Instagram, Facebook pagina y 2 grupos, verificado. Listado releido hoy 31/12 20:00 (124 coches, sin cambios frente a las 19:11): disponible sin reserva, 38.411 km, contado 32.000, financiado 28.500, Preference 28.000. Cartel festivo v2 «Esta noche, las uvas. Mañana, el Austral» con castillo extremeño. Seguro de regalo elegible, sigue en enero de 2027.",
+   "fecha_publicacion_instagram": "31/12/2026 20:00",
+   "instagram_url": "https://www.instagram.com/p/Dhn7XY8jOBw/",
+   "coche": "Renault Austral Techno E-Tech Full Hybrid 200 CV",
+   "color": "Gris Pizarra con techo negro brillante",
+   "matriculacion": "26/03/2025",
+   "km_texto": "38.411 km",
+   "km": 38411,
+   "combustible": "Híbrido",
+   "etiqueta": "ECO",
+   "precios_eur": {
+    "contado": 32000,
+    "financiado": 28500,
+    "preference": 28000,
+    "financiado_minimo": 6000
+   },
+   "cuota_ejemplo": null,
+   "galeria_original_url": "https://drive.google.com/file/d/1vwuKA6D7vDnZvNef4QpjQDvj6VCy7Gjr/view?usp=sharing",
+   "texto_publicacion": "Regálate este Austral híbrido y empieza 2027 conduciendo como toca. Techno E-Tech Full Hybrid de 200 CV en gris pizarra con techo negro, matriculado el 26/03/2025 y con 38.411 km: automático, etiqueta ECO y consumo bajo en ciudad y en carretera. Cámara trasera y asientos y volante calefactables para las mañanas frías. Preference 28.000 €, financiado 28.500 € (mínimo 6.000 €). ¡Cómpralo ya y te llevas de regalo 1 año de seguro a todo riesgo con franquicia, sin pagar nada del seguro! Promoción que sigue en enero de 2027. https://cochesextremadura.github.io/#2790MZ — tenemos muchos más. En Extremadura ven a verlo; fuera, te lo mandamos a casa, a cualquier punto de la península. José Godoy, 685579374. Ref. 2790MZ Precios y datos orientativos, pueden variar o contener errores. Confirma las condiciones finales antes de reservar.",
    "fotos": [],
    "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   }
