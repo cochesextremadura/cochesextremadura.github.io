@@ -3,7 +3,7 @@
  "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2027-01-01 12:16 (Europe/Madrid)",
+ "actualizado": "2027-01-01 16:37 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -2126,6 +2126,31 @@
    "cuota_ejemplo": null,
    "galeria_original_url": null,
    "texto_publicacion": "Estrena tu seminuevo en 2027 con un diésel de los que se olvidan de la gasolinera. Próxima entrada: Clio Evolution dCi de 100 CV en gris pizarra, matriculado el 25/04/2025 y con 20.131 km, consumo muy bajo para hacer kilómetros sin pensar en repostar. Foto orientativa: pide las fotos reales por WhatsApp. Preference 15.900 €, financiado 16.900 € (mínimo 6.000 €). ¡Cómpralo ya y te llevas de regalo 1 año de seguro a todo riesgo con franquicia, sin pagar nada del seguro! Promoción válida en enero de 2027. https://cochesextremadura.github.io/#7648NB — tenemos muchos más. En Extremadura ven a verlo; fuera, te lo mandamos a casa, a cualquier punto de la península. José Godoy, 685579374. Ref. 7648NB Precios y datos orientativos, pueden variar o contener errores. Confirma las condiciones finales antes de reservar.",
+   "fotos": [],
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
+  },
+  {
+   "ref": "1085NK",
+   "estado": "disponible",
+   "aviso": "Publicado 01/01/2027 14:00 en Instagram, Facebook pagina y 2 grupos, verificado. Listado releido hoy 01/01 14:00: disponible sin reserva (reservados 3547NBW/2972MNN/0413NHX/1755NLZ/6788NNS), 27.321 km, contado 24.800, financiado 22.800, Preference 22.100, sin cambios frente a las 8:30 y ningun publicado desaparecido. Galeria RENEW verificada de 25 fotos, Captur gris casiopea techo negro. Cartel festivo v2 con puente romano. Seguro de regalo elegible, valido en enero de 2027.",
+   "fecha_publicacion_instagram": "01/01/2027 14:00",
+   "instagram_url": "https://www.instagram.com/p/Dhp3MvVD-JT/",
+   "coche": "Renault Captur Techno GLP 100 CV",
+   "color": "Gris Casiopea con techo negro",
+   "matriculacion": "10/02/2026",
+   "km_texto": "27.321 km",
+   "km": 27321,
+   "combustible": "GLP/gasolina",
+   "etiqueta": "ECO",
+   "precios_eur": {
+    "contado": 24800,
+    "financiado": 22800,
+    "preference": 22100,
+    "financiado_minimo": 6000
+   },
+   "cuota_ejemplo": null,
+   "galeria_original_url": "https://drive.google.com/file/d/1leqSlZDjjjqSzX7M8MYReL1xMUgCucrQ/view?usp=sharing",
+   "texto_publicacion": "Primer día del año, primera decisión buena: estrenar seminuevo en 2027 repostando por mucho menos. Captur Techno GLP de 100 CV en gris casiopea con techo negro, matriculado el 10/02/2026 y con 27.321 km: doble depósito GLP/gasolina y etiqueta ECO: repostar GLP te cuesta mucho menos por litro que la gasolina, y si un día se acaba el GLP, sigues con gasolina sin quedarte tirado. Cámara trasera, multimedia avanzado, neumáticos todo tiempo y rueda de repuesto. Preference 22.100 €, financiado 22.800 € (mínimo 6.000 €). ¡Cómpralo ya y te llevas de regalo 1 año de seguro a todo riesgo con franquicia, sin pagar nada del seguro! Promoción válida en enero de 2027. https://cochesextremadura.github.io/#1085NK — tenemos muchos más. En Extremadura ven a verlo; fuera, te lo mandamos a casa, a cualquier punto de la península. José Godoy, 685579374. Ref. 1085NK Precios y datos orientativos, pueden variar o contener errores. Confirma las condiciones finales antes de reservar.",
    "fotos": [],
    "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   }
