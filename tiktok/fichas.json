@@ -3,7 +3,7 @@
  "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2026-12-31 20:51 (Europe/Madrid)",
+ "actualizado": "2027-01-01 12:16 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -2101,6 +2101,31 @@
    "cuota_ejemplo": null,
    "galeria_original_url": "https://drive.google.com/file/d/1vwuKA6D7vDnZvNef4QpjQDvj6VCy7Gjr/view?usp=sharing",
    "texto_publicacion": "Regálate este Austral híbrido y empieza 2027 conduciendo como toca. Techno E-Tech Full Hybrid de 200 CV en gris pizarra con techo negro, matriculado el 26/03/2025 y con 38.411 km: automático, etiqueta ECO y consumo bajo en ciudad y en carretera. Cámara trasera y asientos y volante calefactables para las mañanas frías. Preference 28.000 €, financiado 28.500 € (mínimo 6.000 €). ¡Cómpralo ya y te llevas de regalo 1 año de seguro a todo riesgo con franquicia, sin pagar nada del seguro! Promoción que sigue en enero de 2027. https://cochesextremadura.github.io/#2790MZ — tenemos muchos más. En Extremadura ven a verlo; fuera, te lo mandamos a casa, a cualquier punto de la península. José Godoy, 685579374. Ref. 2790MZ Precios y datos orientativos, pueden variar o contener errores. Confirma las condiciones finales antes de reservar.",
+   "fotos": [],
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
+  },
+  {
+   "ref": "7648NB",
+   "estado": "disponible",
+   "aviso": "Publicado 01/01/2027 9:00 en Instagram, Facebook pagina y 2 grupos, verificado. Listado releido hoy 01/01 8:30 (123 coches, sin cambios frente al 31/12 20:00): disponible sin reserva, 20.131 km, contado 19.900, financiado 16.900, Preference 15.900. Proxima entrada, foto orientativa, sin galeria real en el listado: pedir fotos reales por WhatsApp. Cartel festivo v2 con Monfrague. Seguro de regalo elegible, valido en enero de 2027.",
+   "fecha_publicacion_instagram": "01/01/2027 9:00",
+   "instagram_url": "https://www.instagram.com/p/DhpUPIfjkgy/",
+   "coche": "Renault Clio Evolution dCi 100 CV",
+   "color": "Gris Pizarra",
+   "matriculacion": "25/04/2025",
+   "km_texto": "20.131 km",
+   "km": 20131,
+   "combustible": "Diésel",
+   "etiqueta": "C",
+   "precios_eur": {
+    "contado": 19900,
+    "financiado": 16900,
+    "preference": 15900,
+    "financiado_minimo": 6000
+   },
+   "cuota_ejemplo": null,
+   "galeria_original_url": null,
+   "texto_publicacion": "Estrena tu seminuevo en 2027 con un diésel de los que se olvidan de la gasolinera. Próxima entrada: Clio Evolution dCi de 100 CV en gris pizarra, matriculado el 25/04/2025 y con 20.131 km, consumo muy bajo para hacer kilómetros sin pensar en repostar. Foto orientativa: pide las fotos reales por WhatsApp. Preference 15.900 €, financiado 16.900 € (mínimo 6.000 €). ¡Cómpralo ya y te llevas de regalo 1 año de seguro a todo riesgo con franquicia, sin pagar nada del seguro! Promoción válida en enero de 2027. https://cochesextremadura.github.io/#7648NB — tenemos muchos más. En Extremadura ven a verlo; fuera, te lo mandamos a casa, a cualquier punto de la península. José Godoy, 685579374. Ref. 7648NB Precios y datos orientativos, pueden variar o contener errores. Confirma las condiciones finales antes de reservar.",
    "fotos": [],
    "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   }
