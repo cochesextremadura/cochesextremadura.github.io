@@ -734,8 +734,23 @@ footer .wrap{border-top:1px solid var(--line);padding-top:18px}
 .bc-result .btn{margin-top:10px}
 #bc-msg{font-weight:700;margin-top:10px}
 
-/* Galeria interna y encuadre (Jose 21/12/2026): coche entero, sin recorte */
-.card-photo img,.modal-photo img{object-fit:contain!important;object-position:50% 50%}
+/* Galeria interna y encuadre (Jose 21/12/2026 y 02/01/2027): TODAS las
+   fotos encuadradas completas, coche entero sin recorte en destacados,
+   catalogo, ficha, similares, coche de la semana y proximas entradas.
+   Mismo marco 4/3 y misma altura; si la foto es panoramica (wrap360) las
+   bandas se rellenan con la misma foto desenfocada (--pb), nunca cortando
+   el coche con cover. */
+.card-photo,.modal-photo,.sim-card .sim-photo,.blog-week-photo{position:relative;background:#ececea;overflow:hidden}
+.card-photo::before,.modal-photo::before,.sim-card .sim-photo::before,.blog-week-photo::before{
+  content:"";position:absolute;inset:-28px;background-image:var(--pb,none);
+  background-size:cover;background-position:50% 50%;filter:blur(24px) brightness(.97)}
+.card-photo img,.modal-photo img,.sim-card .sim-photo img,.blog-week-photo img{
+  position:relative;z-index:1;width:100%;height:100%;display:block;
+  object-fit:contain!important;object-position:50% 50%}
+.sim-card .sim-photo{display:block}
+.blog-week-photo a{position:relative;z-index:1;display:block;height:100%}
+#d-photo{position:relative;z-index:1;height:100%}
+#pe-grid .card>img{width:100%;aspect-ratio:4/3;object-fit:contain;object-position:50% 50%;background:#ececea;display:block}
 #galeria-visor{position:fixed;inset:0;z-index:9999;background:rgba(10,12,14,.92);display:none;flex-direction:column}
 #galeria-visor.abierto{display:flex}
 #galeria-visor .gv-bar{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:10px 14px;color:#fff;font-weight:700}
@@ -768,7 +783,11 @@ footer .wrap{border-top:1px solid var(--line);padding-top:18px}
     var src = img.getAttribute("src") || "";
     if (src.indexOf("assets/cars/") === -1 || !/\.jpg($|\?)/.test(src)) return;
     img.dataset.b64 = "1";
-    loadB64(src.split("?")[0]).then(function(u){ img.src = u; }).catch(function(){});
+    loadB64(src.split("?")[0]).then(function(u){
+      img.src = u;
+      var wrap = img.closest(".card-photo,.modal-photo,.sim-photo,.blog-week-photo");
+      if (wrap) wrap.style.setProperty("--pb", 'url("' + u + '")');
+    }).catch(function(){});
   }, true);
 })();
 </script>
@@ -1653,7 +1672,7 @@ function card(c, i, eager){
   if (c.color) specs.push([c.color, "spec-extra"]);
   specs.push([garInfo(c).short, "spec-extra"]);
   return '<article class="card brand-' + (c.brand === "Dacia" ? "dacia" : "renault") + '" data-card="' + i + '">' +
-    '<div class="card-photo">' + photoHtml(c, eager) +
+    '<div class="card-photo"' + (c.img ? ' style="--pb:url(&quot;' + esc(c.img) + '&quot;)"' : "") + '>' + photoHtml(c, eager) +
       '<div class="badges-tl">' +
         (c.destacado ? '<span class="badge-dest">★ Destacado</span>' : "") +
         (c.isNew ? '<span class="badge-new">Nuevo</span>' : "") +
@@ -2753,7 +2772,7 @@ function similaresHtml(c){
     var price = x.pref || x.fin || x.contado;
     var lbl = x.pref ? "Preference" : (x.fin ? "Financiado" : "Al contado");
     return '<a class="sim-card brand-' + (x.brand === "Dacia" ? "dacia" : "renault") + '" href="#' + esc(x.ref) + '">' +
-      '<span class="sim-photo">' + photoHtml(x, false) +
+      '<span class="sim-photo"' + (x.img ? ' style="--pb:url(&quot;' + esc(x.img) + '&quot;)"' : "") + '>' + photoHtml(x, false) +
         (x.reserved ? '<span class="badge-res">Reservado</span>' : "") + "</span>" +
       '<span class="sim-body"><b>' + esc(x.name) + "</b>" +
       "<span>" + (x.isNew || x.model === "Twizy" ? "Nuevo" : "Matriculado " + fmtReg(x)) +
@@ -2798,6 +2817,7 @@ function openDetail(c, view, push, preset6000){
   document.getElementById("detail-shell").className =
     "detail-shell brand-" + (c.brand === "Dacia" ? "dacia" : "renault");
   document.getElementById("d-photo").innerHTML = photoHtml(c, true);
+  document.getElementById("d-photo-wrap").style.setProperty("--pb", c.img ? 'url("' + c.img + '")' : "none");
   document.getElementById("d-model").textContent = c.brand + " " + c.model;
   document.getElementById("d-title").textContent = c.name;
   document.getElementById("d-ref").textContent = "Ref. " + c.ref;
@@ -3032,6 +3052,7 @@ window.addEventListener("popstate", routeFromHash);
     "<div><small>Al contado</small><b>" + eur(c.contado) + "</b></div>";
   var img = document.getElementById("blog-week-img");
   img.src = c.img;
+  img.closest(".blog-week-photo").style.setProperty("--pb", 'url("' + c.img + '")');
   img.alt = c.name + " " + (c.color || "");
   document.getElementById("blog-week-photo-link").href = "#" + c.ref;
   document.getElementById("blog-week-ficha").href = "#" + c.ref; var bwf=document.getElementById("blog-week-fotos"); if(bwf){ if(c.photos){ bwf.href=c.photos; bwf.hidden=false; } else { bwf.hidden=true; } }
