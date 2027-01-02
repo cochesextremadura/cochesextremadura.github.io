@@ -3,7 +3,7 @@
  "tiktok": "@coches.extremadur",
  "web": "https://cochesextremadura.github.io/",
  "contacto": "José Godoy, 685579374",
- "actualizado": "2027-01-02 09:54 (Europe/Madrid)",
+ "actualizado": "2027-01-02 18:41 (Europe/Madrid)",
  "reglas": [
   "Sin referencia a Marcesa: solo concesionario oficial (en Badajoz).",
   "Contacto en todo el contenido: José Godoy, 685579374.",
@@ -2201,6 +2201,31 @@
    "cuota_ejemplo": null,
    "galeria_original_url": "https://drive.google.com/file/d/1uqqXFMBTRc-8d1j6U_P5Yf2BvZT5KQIH/view?usp=sharing",
    "texto_publicacion": "¿Has pedido ya tu regalo de Reyes? Este Captur GLP se apunta solo en la carta. Techno GLP de 100 CV en gris casiopea con techo negro, matriculado el 10/02/2026 y con 26.994 km: doble depósito GLP/gasolina y etiqueta ECO: repostar GLP te cuesta mucho menos por litro que la gasolina, y si un día se acaba el GLP, sigues con gasolina sin quedarte tirado. Cámara trasera, multimedia avanzado, neumáticos todo tiempo y rueda de repuesto. Preference 22.100 €, financiado 22.800 € (mínimo 6.000 €). ¡Cómpralo ya y te llevas de regalo 1 año de seguro a todo riesgo con franquicia, sin pagar nada del seguro! Promoción válida en enero de 2027. https://cochesextremadura.github.io/#1120NK — tenemos muchos más. En Extremadura ven a verlo; fuera, te lo mandamos a casa, a cualquier punto de la península. José Godoy, 685579374. Ref. 1120NK Precios y datos orientativos, pueden variar o contener errores. Confirma las condiciones finales antes de reservar.",
+   "fotos": [],
+   "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
+  },
+  {
+   "ref": "0456NK",
+   "estado": "disponible",
+   "aviso": "Publicado 02/01/2027 14:00 en Instagram verificado; Facebook pagina y grupos pendientes: tarjeta de permiso denegada, no reintentado. Listado releido hoy 02/01 14:00: disponible sin reserva, 5.217 km, contado 21.500, financiado 19.900, Preference 18.900, sin altas ni bajas frente a las 9:00 y ningun publicado desaparecido. Proxima entrada, foto orientativa, sin galeria real en el listado: pedir fotos reales por WhatsApp. Cartel nuevo Trujillo Plaza Mayor al amanecer con luces de Reyes. Seguro de regalo elegible, valido en enero de 2027.",
+   "fecha_publicacion_instagram": "02/01/2027 14:00",
+   "instagram_url": "https://www.instagram.com/p/DhscATVDyLl/",
+   "coche": "Renault Clio Techno GLP 100 CV",
+   "color": "Gris Zinc",
+   "matriculacion": "23/02/2026",
+   "km_texto": "5.217 km",
+   "km": 5217,
+   "combustible": "GLP",
+   "etiqueta": "ECO",
+   "precios_eur": {
+    "contado": 21500,
+    "financiado": 19900,
+    "preference": 18900,
+    "financiado_minimo": 6000
+   },
+   "cuota_ejemplo": null,
+   "galeria_original_url": null,
+   "texto_publicacion": "Próxima entrada con solo 5.217 km: casi estrenarlo tú, repostando por mucho menos. Clio Techno GLP 100 CV en gris zinc, matriculado el 23/02/2026: doble depósito GLP/gasolina y etiqueta ECO, repostar GLP te cuesta mucho menos por litro que la gasolina y si se acaba sigues con gasolina. Cámara trasera, ayudas a la conducción y multimedia. Foto orientativa: pide las fotos reales por WhatsApp. Preference 18.900 €, financiado 19.900 € (mínimo 6.000 €). ¡Cómpralo ya y te llevas de regalo 1 año de seguro a todo riesgo con franquicia, sin pagar nada del seguro! Promoción válida en enero de 2027. https://cochesextremadura.github.io/#0456NK — tenemos muchos más. En Extremadura ven a verlo; fuera, te lo mandamos a casa, a cualquier punto de la península. José Godoy, 685579374. Ref. 0456NK Precios y datos orientativos, pueden variar o contener errores. Confirma las condiciones finales antes de reservar.",
    "fotos": [],
    "fotos_nota": "Fotos reales sin portada/poster: galeria_original_url (completa) y foto_web_url (principal de la web, JPG en base64). fotos[] solo en fichas antiguas, mismo sistema de descarga."
   }
